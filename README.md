@@ -69,10 +69,4 @@ python3 tools/resolve.py                   # or --only pkgi, --strict
 python3 -m unittest discover -s tests
 ```
 
-`tools/seed.py` built the first `sources.json` from PKG Manager's curated list and the webMAN seed in `ps3-resources-seed/`. Running it again overwrites hand edits and sync additions. Its `OVERRIDES` holds hand corrections, such as following ManaGunZ's nightly builds.
-
 `tools/pkgfile.py` is copied from `pkg-manager-ps3/tools/homebrew-catalog.py`. With the PS3 keys in `~/.config/pkg-manager/keys.txt` (or `PKGM_KEYS_FILE`), the resolver can also read PARAM.SFO and the icon from retail-signed packages. Add `--icons DIR --icon-base-url URL` to export icons as cover pictures.
-
-## Reference
-
-`ps3-resources-seed/` holds the scripts that mapped webMAN MOD's 157 packages back to their authors (`REVIEW.md` lists every match). The webMAN catalog itself is [wm_apps.xml](https://github.com/aldostools/webMAN-MOD/blob/master/_Projects_/updater/pkgfiles/USRDIR/xml/wm_apps.xml), and aldostools' file storage is [aldostools/Resources](https://github.com/aldostools/Resources).
