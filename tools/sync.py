@@ -6,10 +6,11 @@ Upstreams:
              a changed download URL is followed; packages webMAN dropped are marked, never deleted.
   topics     GitHub repositories tagged ps3-homebrew (and the other --topic values) whose releases carry a
              .pkg. New ones are added with status "review".
-  brewology  Pages of store.brewology.com that you saved from your browser into inbox/brewology/
-             (list pages such as /ps3/apps/?page=2, or app pages). Brewology blocks scripted requests with a
-             Cloudflare check, so this tool never fetches it. Apps are matched to their GitHub repos and new
-             ones are added with status "review".
+  brewology  inbox/brewology/brewology.json, saved by tools/brewology-export.js in your browser (Brewology
+             blocks scripted requests with a Cloudflare check, so this tool never fetches it). Apps are matched
+             to our sources; new ones follow the author's GitHub release when the store page links one
+             (active), otherwise the package Brewology hosts (review). Its icons are saved to catalog/icons/brewology/. Without an export,
+             pages saved by hand into inbox/brewology/ are read instead (new apps then wait for review).
 
 Nothing with status "review" is published: set it to "active" in sources.json after a look.
 A summary of every change is written to catalog/sync-report.md.
@@ -17,6 +18,7 @@ A summary of every change is written to catalog/sync-report.md.
 usage: sync.py [--only webman,topics,brewology] [--dry-run]
 """
 import argparse
+import base64
 import datetime
 import glob
 import html
@@ -26,8 +28,9 @@ import re
 import sys
 
 import pkgfile
-from catalog_lib import (BREWOLOGY_CATEGORY, CATALOG, ROOT, SOURCES, WEBMAN_CATEGORY, asset_pattern,
-                         find_source, load_sources, norm_name, save_sources, slug, unique_id)
+from catalog_lib import (BREWOLOGY_CATEGORY, BREWOLOGY_EXPORT, BREWOLOGY_ICONS, CATALOG, ROOT, SOURCES,
+                         WEBMAN_CATEGORY, asset_pattern, brewology_slug, find_source, load_brewology, load_sources,
+                         norm_name, save_sources, slug, unique_id)
 
 WM_APPS = ("https://raw.githubusercontent.com/aldostools/webMAN-MOD/master/"
            "_Projects_/updater/pkgfiles/USRDIR/xml/wm_apps.xml")
@@ -234,7 +237,149 @@ def find_repo(app, log):
     return None
 
 
-def sync_brewology(sources, changes, inbox, log):
+def brewology_package(app):
+    """The file to install from a Brewology app: its first .pkg (Brewology lists the main file first)."""
+    return next((f for f in app.get("files") or [] if f.get("file", "").lower().endswith(".pkg")), None)
+
+
+def save_brewology_icons(export, icons_dir, log):
+    """Write the icons embedded in the export to icons_dir/<slug>.png; True when any was written."""
+    wrote = 0
+    for name, app in export["apps"].items():
+        data = app.pop("icon_png", None)
+        if not data:
+            continue
+        try:
+            png = base64.b64decode(data)
+        except ValueError:
+            continue
+        if png[:8] != b"\x89PNG\r\n\x1a\n":
+            log(f"brewology: {name} icon is not a PNG; skipped")
+            continue
+        os.makedirs(icons_dir, exist_ok=True)
+        with open(os.path.join(icons_dir, name + ".png"), "wb") as f:
+            f.write(png)
+        wrote += 1
+    if wrote:
+        log(f"brewology: {wrote} icons saved to {icons_dir}")
+    return wrote > 0
+
+
+def sync_brewology_export(sources, changes, export, log):
+    """Link Brewology apps to our sources and add the ones we do not carry."""
+    apps = export["apps"]
+    taken = {s["id"] for s in sources}
+    # content IDs of our sources: the list's, or the one the last resolve read from the package
+    by_cid = {s["content_id"]: s for s in sources if s.get("content_id")}
+    try:
+        with open(os.path.join(CATALOG, "index.json"), encoding="utf-8") as f:
+            resolved = {a["id"]: a.get("content_id") for a in json.load(f).get("apps", [])}
+    except (OSError, ValueError):
+        resolved = {}
+    for src in sources:
+        if resolved.get(src["id"]):
+            by_cid.setdefault(resolved[src["id"]], src)
+    # a content ID several sources share (webMAN's add-ons are all UP0001-INSTALLER_00-...) names no one app
+    counts = {}
+    for src in sources:
+        for cid in {src.get("content_id"), resolved.get(src["id"])} - {None, ""}:
+            counts[cid] = counts.get(cid, 0) + 1
+    by_cid = {cid: src for cid, src in by_cid.items() if counts.get(cid, 0) == 1}
+    by_name = {norm_name(s["name"]): s for s in sources}
+
+    def exact(name, app):
+        """The source an app is: already linked, same repo and file, or same download."""
+        pkg, repo = brewology_package(app), app.get("repo")
+        # a repo can hold several apps (aldostools/webMAN-MOD): the repo matches only with the same file
+        same_repo = [x for x in sources if repo and (x.get("github") or {}).get("repo", "").lower() == repo.lower()]
+        by_repo = find_source(sources, repo=repo, asset=pkg["file"]) if repo and pkg else None
+        if by_repo is None and len(same_repo) == 1 and not (same_repo[0]["github"].get("asset") and pkg):
+            by_repo = same_repo[0]
+        return find_source(sources, origin=f"brewology:{name}") or by_repo \
+            or (pkg and find_source(sources, url=pkg["console_url"]))
+
+    # exact matches first, so a looser one (a shared content ID, a similar name) cannot take their source
+    strong = {name: exact(name, app) for name, app in apps.items()}
+    claimed = {id(src): name for name, src in strong.items() if src}
+    for name, app in sorted(apps.items()):
+        origin = f"brewology:{name}"
+        pkg = brewology_package(app)
+        repo = app.get("repo")
+        s = strong[name]
+        if not s:
+            for loose in ((pkg and pkg.get("content_id") and by_cid.get(pkg["content_id"])),
+                          by_name.get(norm_name(app["name"]))):
+                if loose and claimed.get(id(loose), name) == name and brewology_slug(loose) in (None, name):
+                    s = loose
+                    break
+        if s and brewology_slug(s) not in (None, name):
+            s = None                    # already the source of a different Brewology app
+        if s:
+            claimed[id(s)] = name
+        if s:
+            if origin not in s.setdefault("origins", []):
+                s["origins"].append(origin)
+                changes.append(("brewology", "linked", s["id"], app["name"]))
+            if "brewology" in s.get("upstream_gone", []):
+                s["upstream_gone"].remove("brewology")
+                if not s["upstream_gone"]:
+                    del s["upstream_gone"]
+                changes.append(("brewology", "back", s["id"], "listed on Brewology again"))
+            if repo and not s.get("github") and s.get("candidate_repo", "").lower() != repo.lower():
+                s["candidate_repo"] = repo
+                changes.append(("brewology", "repo", s["id"], f"Brewology links {repo}"))
+            continue
+        if not pkg:
+            continue                    # themes, plugins and zips: PKG Manager installs packages only
+        category = BREWOLOGY_CATEGORY.get((app.get("category") or "").lower(), "Other")
+        extra = {"developer": app.get("author"), "brewology": {"slug": name, "file": asset_pattern(pkg["file"])}}
+        info = pkgfile.github(f"/repos/{repo}") if repo else None
+        names, release = pkg_assets(repo) if info else ([], None)
+        if names:
+            # the author's release comes first; Brewology's copy is the fallback
+            e = review_entry(repo, info, names, release, taken, origin, name=app["name"], category=category,
+                             extra=extra)
+            e["status"], e["confidence"] = "active", "brewology"
+            if len(names) > 1:
+                e["status"] = "review"
+            changes.append(("brewology", "added", e["id"], f"{app['name']} -> {repo}"))
+        else:
+            # only on Brewology: held for review until its console download is trusted
+            e = {"id": unique_id(slug(app["name"]), taken), "name": app["name"], "category": category,
+                 "status": "review", "confidence": "brewology", "origins": [origin], "added": TODAY, **extra}
+            if not pkg.get("hosted"):
+                e["note"] = ("Brewology's file redirects to another host and no GitHub repo is linked. "
+                             "Add a github or url source to publish it.")
+            elif not pkg.get("content_id"):
+                e["note"] = "Brewology's package header could not be read (no content ID)."
+            else:
+                e["note"] = "Only on Brewology. Set status to active to publish Brewology's copy."
+            e = {k: v for k, v in e.items() if v}
+            taken.add(e["id"])
+            changes.append(("brewology", "added", e["id"], f"{app['name']} (Brewology package)"))
+        sources.append(e)
+        by_name[norm_name(e["name"])] = e
+    for s in sources:
+        name = (s.get("brewology") or {}).get("slug")
+        if name and name not in apps and "brewology" not in s.get("upstream_gone", []):
+            s.setdefault("upstream_gone", []).append("brewology")
+            changes.append(("brewology", "dropped", s["id"], "no longer on Brewology"))
+
+
+def sync_brewology(sources, changes, inbox, log, icons_dir=None, write=True):
+    export_path = os.path.join(inbox, os.path.basename(BREWOLOGY_EXPORT))
+    export = load_brewology(export_path)
+    if export:
+        if len(export["apps"]) < 100:   # a broken export must not mark everything as dropped
+            raise RuntimeError(f"{export_path} lists only {len(export['apps'])} apps; not syncing")
+        log(f"brewology: {len(export['apps'])} apps exported {export.get('exported', '?')}")
+        icons_dir = icons_dir or os.path.join(CATALOG, "icons", BREWOLOGY_ICONS)
+        if write and save_brewology_icons(export, icons_dir, log):
+            with open(export_path, "w", encoding="utf-8") as f:     # the icons now live in catalog/icons
+                json.dump(export, f, indent=1, ensure_ascii=False)
+                f.write("\n")
+        sync_brewology_export(sources, changes, export, log)
+        return
     files = sorted(glob.glob(os.path.join(inbox, "*.htm*")))
     if not files:
         log(f"brewology: no saved pages in {inbox}")
@@ -311,7 +456,8 @@ def main():
     steps = {"webman": lambda: sync_webman(sources, changes, open(args.wm_apps, encoding="utf-8").read()
                                            if args.wm_apps else None),
              "topics": lambda: sync_topics(sources, changes, args.topic or TOPICS, log),
-             "brewology": lambda: sync_brewology(sources, changes, args.brewology_inbox, log)}
+             "brewology": lambda: sync_brewology(sources, changes, args.brewology_inbox, log,
+                                                 write=not args.dry_run)}
     for name in args.only.split(","):
         try:
             steps[name.strip()]()

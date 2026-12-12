@@ -3,7 +3,11 @@
 
 For each active source:
   github  -> the newest release of the author's repo (or a pinned/rolling tag) and the asset matching its pattern
+  brewology -> the package Brewology hosts, from inbox/brewology/brewology.json (content ID, SHA-256 and size
+             come from the export: nothing is fetched from Brewology); also the fallback for github
   url     -> a fixed file (aldostools' copies, other hosts); also the fallback when the github lookup fails
+Apps listed on Brewology also get its download counts, its "New this week" and "Most downloaded this month"
+ranks, and its icon as the cover when their package has no ICON0.PNG.
 Each package header is read with two small range requests for the content ID, PARAM.SFO and icon; results are
 cached in catalog/cache.json by file, so unchanged files are not read again.
 
@@ -22,15 +26,17 @@ import re
 import sys
 
 import pkgfile
-from catalog_lib import CATALOG, CATEGORIES, SOURCES, console_only, load_sources
+from catalog_lib import (BREWOLOGY_ICONS, CATALOG, CATEGORIES, SOURCES, brewology_slug, console_only,
+                         load_brewology, load_sources)
 
 GH_DOWNLOAD = re.compile(r"^https://github\.com/([^/]+/[^/]+)/releases/download/([^/]+)/([^/?#]+)$")
 CACHE = os.path.join(CATALOG, "cache.json")
 
 
 class Resolver:
-    def __init__(self, cache):
+    def __init__(self, cache, brewology=None):
         self.cache = cache
+        self.brewology = brewology or {"apps": {}}
         self.releases = {}
         self.repos = {}
 
@@ -86,10 +92,10 @@ class Resolver:
         return [a for a in pkgs if re.search(pattern, a["name"])] if pattern else pkgs
 
     # --- package header ------------------------------------------------------------------------------------
-    def package_meta(self, url, size, stamp, want_icon):
+    def package_meta(self, url, size, stamp, want_icon, need_icon_bytes=False):
         key = f"{url}|{size}|{stamp}"
         hit = self.cache.get(key)
-        if hit and (hit.get("icon") is not None or not want_icon):
+        if hit and (hit.get("icon") is not None or not want_icon) and not (need_icon_bytes and hit.get("icon")):
             return hit, None
         reader = pkgfile.RangeReader(url, size)
         pkg = pkgfile.Package(reader)
@@ -134,8 +140,29 @@ def pinned_kind(src):
     return "mirror" if src.get("confidence") in ("none", "guess") else "pinned"
 
 
+def brewology_facts(r, src):
+    """File facts of the package Brewology hosts for a source, from the export; raises ValueError."""
+    name, pattern = src["brewology"]["slug"], src["brewology"].get("file")
+    app = r.brewology["apps"].get(name)
+    if not app:
+        raise ValueError(f"brewology {name}: not in the export" if r.brewology["apps"] else "no Brewology export")
+    files = [f for f in app.get("files") or [] if f.get("file", "").lower().endswith(".pkg")
+             and (not pattern or re.search(pattern, f["file"]))]
+    if not files:
+        raise ValueError(f"brewology {name}: no .pkg matches {pattern!r}")
+    f = files[0]
+    if not f.get("hosted"):
+        raise ValueError(f"brewology {name}: {f['file']} is not hosted on Brewology")
+    if not f.get("content_id"):
+        raise ValueError(f"brewology {name}: {f['file']} has no content ID in the export")
+    return {"via": "brewology", "file": f["file"], "url": f.get("console_url") or f["url"], "size": f["size"],
+            "stamp": f.get("sha256", ""), "published": app.get("date", ""), "sha256": f.get("sha256", ""),
+            "notes_url": f"https://store.brewology.com/ps3/{name}/", "content_id": f["content_id"],
+            "version": f.get("version") or app.get("version", "")}
+
+
 def resolve_one(r, src, icons_dir):
-    """-> (url, file facts) for one source; follows github, then falls back to the fixed url."""
+    """-> (url, file facts) for one source; follows github, then Brewology's copy, then the fixed url."""
     gh, problem = src.get("github"), None
     if gh:
         try:
@@ -153,8 +180,18 @@ def resolve_one(r, src, icons_dir):
             raise
         except Exception as e:
             problem = str(e)
-            if not src.get("url"):
+            if not src.get("url") and not src.get("brewology"):
                 raise
+    if src.get("brewology"):
+        try:
+            facts = brewology_facts(r, src)
+            if problem:
+                facts["via"] = "fallback"
+            return facts, problem
+        except ValueError as e:
+            problem = (problem + "; " if problem else "") + str(e)
+            if not src.get("url"):
+                raise ValueError(problem)
     url = src["url"]
     m = GH_DOWNLOAD.match(url)
     if m:   # a GitHub release file: ask the API, which gives size, date and digest without downloading
@@ -177,28 +214,56 @@ def resolve_one(r, src, icons_dir):
             "stamp": modified, "published": "", "sha256": "", "notes_url": ""}, problem
 
 
+def brewology_fields(export, store):
+    """Brewology's counts and home page ranks for an app: what PKG Manager needs for its sections."""
+    app = export["apps"].get(store) if store else None
+    if not app:
+        return {}
+    out = {"store_url": f"https://store.brewology.com/ps3/{store}/"}
+    if app.get("downloads"):
+        out["downloads"] = app["downloads"]
+    if store in export.get("new_week", []):
+        out["new_rank"] = export["new_week"].index(store) + 1
+    top = [t["slug"] for t in export.get("month_top", [])]
+    if store in top:
+        out["month_rank"] = top.index(store) + 1
+        if export["month_top"][top.index(store)].get("downloads"):
+            out["month_downloads"] = export["month_top"][top.index(store)]["downloads"]
+    if app.get("date"):
+        out["store_date"] = app["date"]
+    return out
+
+
 def build(src, r, icons_dir, icon_base_url):
     facts, problem = resolve_one(r, src, icons_dir)
     meta, icon = {}, None
-    try:
-        meta, icon = r.package_meta(facts["url"], facts["size"], facts["stamp"], icons_dir is not None)
-    except pkgfile.RateLimited:
-        raise
-    except Exception as e:
-        problem = (problem + "; " if problem else "") + f"package header unreadable: {e}"
+    if facts.get("content_id"):     # Brewology's copy: the export read the header, nothing to fetch
+        meta = {"content_id": facts["content_id"]}
+    else:
+        try:
+            # covers are named by source (title IDs repeat: multiMAN and the covers packs share BLES80608)
+            missing = bool(icons_dir) and src.get("package_icon") is not False and \
+                not os.path.exists(os.path.join(icons_dir, src["id"] + ".png"))
+            meta, icon = r.package_meta(facts["url"], facts["size"], facts["stamp"], icons_dir is not None, missing)
+        except pkgfile.RateLimited:
+            raise
+        except Exception as e:
+            problem = (problem + "; " if problem else "") + f"package header unreadable: {e}"
     content_id = meta.get("content_id") or src.get("content_id") or ""
     if not re.match(r"^[A-Z0-9]{6}-[A-Z0-9_]{9}_\d{2}-[A-Z0-9_]{1,16}$", content_id):
         raise ValueError(f"no usable content ID (header {meta.get('content_id')!r}, list {src.get('content_id')!r})")
     title_id = content_id[7:16]
-    if icon and icons_dir:
+    if icon and icons_dir and src.get("package_icon") is not False:
         os.makedirs(icons_dir, exist_ok=True)
-        with open(os.path.join(icons_dir, title_id + ".png"), "wb") as f:
+        with open(os.path.join(icons_dir, src["id"] + ".png"), "wb") as f:
             f.write(icon)
 
     sfo_ver = re.sub(r"^0(\d)", r"\1", meta.get("app_ver") or "")
     file_ver = re.search(r"[vV_\-]?(\d+(?:\.\d+)+)", facts["file"])
     file_ver = file_ver.group(1) if file_ver else ""
-    if facts.get("rolling") or src.get("version_from") == "sfo":
+    if facts.get("version"):
+        version = facts["version"]
+    elif facts.get("rolling") or src.get("version_from") == "sfo":
         version = sfo_ver or tag_version(facts.get("tag", ""))
     else:
         version = tag_version(facts.get("tag", "")) or file_ver or sfo_ver
@@ -223,8 +288,19 @@ def build(src, r, icons_dir, icon_base_url):
         entry["sha256"] = facts["sha256"]
     if facts["published"]:
         entry["release_date"] = facts["published"][:10]
+    if src.get("package_icon") is False:     # the package's icon is blank: use the fallbacks below
+        icon, meta = None, {**meta, "icon": False}
     if icon_base_url and (icon or meta.get("icon")):
-        entry["cover_url"] = icon_base_url.rstrip("/") + "/" + title_id + ".png"
+        entry["cover_url"] = icon_base_url.rstrip("/") + "/" + src["id"] + ".png"
+    if icon_base_url and not entry.get("cover_url") and src.get("cover_from") and icons_dir and \
+            os.path.exists(os.path.join(icons_dir, src["cover_from"] + ".png")):
+        # a package with no icon of its own (webMAN's add-on installers) shows its parent app's
+        entry["cover_url"] = f"{icon_base_url.rstrip('/')}/{src['cover_from']}.png"
+    store = brewology_slug(src)
+    if store and icon_base_url and not entry.get("cover_url") and icons_dir and \
+            os.path.exists(os.path.join(icons_dir, BREWOLOGY_ICONS, store + ".png")):
+        entry["cover_url"] = f"{icon_base_url.rstrip('/')}/{BREWOLOGY_ICONS}/{store}.png"
+    entry.update(brewology_fields(r.brewology, store))
     entry = {k: v for k, v in entry.items() if v not in ("", None)}
     detail = {"id": src["id"], "name": src["name"], "category": entry["homebrew_category"], "version": version,
               "via": facts["via"], "repo": repo, "tag": facts.get("tag"), "file": facts["file"],
@@ -233,6 +309,28 @@ def build(src, r, icons_dir, icon_base_url):
               "notes_url": facts["notes_url"] or None, "prerelease": facts.get("prerelease", False),
               "console_only": console_only(src), "confidence": src.get("confidence"), "origins": src.get("origins", []), "problem": problem}
     return facts["url"], entry, {k: v for k, v in detail.items() if v not in (None, "", [])}
+
+
+def one_cover_each(data, icons_dir, icon_base_url, log):
+    """Entries whose covers are the same picture (forks, firmware builds, an app's update) would show twice in
+    the grid: the most downloaded keeps it and the others show PKG Manager's stub (category glyph and name)."""
+    import hashlib
+    base = (icon_base_url or "").rstrip("/") + "/"
+    groups = {}
+    for url, e in data.items():
+        c = e.get("cover_url", "")
+        if not (icons_dir and c.startswith(base)):
+            continue
+        path = os.path.join(icons_dir, c[len(base):])
+        if os.path.isfile(path):
+            groups.setdefault(hashlib.sha256(open(path, "rb").read()).hexdigest(), []).append(url)
+    for urls in groups.values():
+        if len(urls) < 2:
+            continue
+        urls.sort(key=lambda u: (-data[u].get("downloads", 0), len(data[u]["name"]), data[u]["name"].lower()))
+        for u in urls[1:]:
+            del data[u]["cover_url"]
+            log(f"note  {data[u]['name']}: same cover as {data[urls[0]]['name']}; shows the stub")
 
 
 def main():
@@ -259,7 +357,7 @@ def main():
     cache = {}
     if os.path.exists(CACHE):
         cache = json.load(open(CACHE, encoding="utf-8"))
-    r = Resolver(cache)
+    r = Resolver(cache, load_brewology())
     log = lambda m: print(m, file=sys.stderr)
 
     data, apps, failed = {}, [], []
@@ -281,6 +379,7 @@ def main():
         flag = f"  ({detail['problem']})" if detail.get("problem") else ""
         log(f"{detail['via']:<8} {src['id']:<28} {entry.get('version', ''):<16} {entry['size']:>11}{flag}")
 
+    one_cover_each(data, args.icons, args.icon_base_url, log)
     data = dict(sorted(data.items(), key=lambda kv: kv[1]["name"].lower()))
     os.makedirs(args.output_dir, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
@@ -295,6 +394,13 @@ def main():
         json.dump({"generated": now, "counts": counts, "failed": failed, "apps": apps}, f, indent=1,
                   ensure_ascii=False)
         f.write("\n")
+    if args.icons and not args.only:    # covers no entry uses any more (renamed or removed sources)
+        used = {e["cover_url"].rsplit("/", 1)[-1] for e in data.values() if e.get("cover_url")}
+        used |= {f["id"] + ".png" for f in failed}     # kept: without the PS3 keys a retail icon cannot be read again
+        for name in os.listdir(args.icons):
+            if name.endswith(".png") and name not in used and os.path.isfile(os.path.join(args.icons, name)):
+                os.remove(os.path.join(args.icons, name))
+                log(f"icon {name}: no longer used; removed")
     if not args.only:   # a partial run must not drop other files' cache entries
         live = {f"{a['url']}|{a['size']}|" for a in apps}
         cache = {k: v for k, v in cache.items() if any(k.startswith(p) for p in live)}

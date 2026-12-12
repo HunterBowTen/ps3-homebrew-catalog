@@ -15,9 +15,41 @@
 "min_fw": "3.00",
 "icon": true
 },
+"https://github.com/AcidGunner/Larry-with-a-Magic-Scarf/releases/download/v0.05a/LWaMC-PlayStation3.pkg|15476000|2025-11-27T14:10:25Z": {
+"content_id": "IV0000-LWMC00000_00-LARRYWITHASCARFJ",
+"debug": true,
+"sfo_title": "Larry with a Magic Scarf (JAM)",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.2/NFS3-v1.3.2-PS3-NFS300001-nodata.pkg|3917952|2026-12-11T20:32:20Z": {
+"content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
+"debug": true,
+"sfo_title": "Need for Speed III: Hot Pursuit",
+"app_ver": "01.32",
+"min_fw": "3.55",
+"icon": true
+},
+"https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg|3131152|2026-12-07T13:38:07Z": {
+"content_id": "UP0001-NFSSE0001_00-NFSSEPS3NATIVE01",
+"debug": true,
+"sfo_title": "The Need for Speed: Special Edition",
+"app_ver": "01.65",
+"min_fw": "3.55",
+"icon": true
+},
 "https://github.com/C2V4ZA/ORBIT/releases/download/v1.5.1/Orbit-PS3-1.5.1.pkg|2385504|2026-12-04T13:46:15Z": {
 "content_id": "UP0001-ORB000001_00-0000000000000000",
 "debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
+},
+"https://github.com/Calyps0man/RSX_Diagnostics/releases/download/SYS_diagnostics_1.12/PS3_System_Diagnostics_1.12_Test.pkg|599536|2026-11-19T18:34:41Z": {
+"content_id": "UP0001-SYSD00001_00-SYSTEMDIAGNO0001",
+"debug": true,
 "sfo_title": "",
 "app_ver": "",
 "min_fw": "",
@@ -30,6 +62,14 @@
 "app_ver": "",
 "min_fw": "",
 "icon": false
+},
+"https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.0-beta2/moonlight-ps3-20261210_162814.pkg|1136128|2026-12-10T13:32:36Z": {
+"content_id": "UP0001-MNLT00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Moonlight PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
 },
 "https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.1.0/movian-next.pkg|7872048|2026-12-03T09:09:16Z": {
 "content_id": "UP0001-HTSS00004_00-0000000000000000",
@@ -47,6 +87,54 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/DropSonic0/segasonic-port-ps3/releases/download/releases/SEGASONIC.pkg|2224512|2026-10-31T17:05:22Z": {
+"content_id": "UP0001-SEGASONIC_00-0000000000000000",
+"debug": true,
+"sfo_title": "SEGASONIC T",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/DropSonic0/th06/releases/download/Releases/TOUHOU-KOUMAYOU-PS3.pkg|7590128|2026-07-29T23:50:29Z": {
+"content_id": "UP0001-TH06PORT0_00-0000000000000000",
+"debug": true,
+"sfo_title": "東方紅�",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Erob19qw3e/Orbital-ps3/releases/download/orbital2/Orbital-PS3-v0.28.pkg|3890160|2026-10-17T22:27:12Z": {
+"content_id": "UP0001-P3ORBIT01_00-0000000000000000",
+"debug": false,
+"sfo_title": "Orbital - Spaceflight PS3 0.28",
+"app_ver": "01.28",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Gabarsolon/ps3-240p/releases/download/v1.6.1/CRT-Toolset-1.6.1.pkg|379136|2026-11-21T17:51:31Z": {
+"content_id": "UP0001-PS240P001_00-PS3240PSWITCH001",
+"debug": false,
+"sfo_title": "CRT Toolset",
+"app_ver": "01.82",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Gadega/Nebulega/releases/download/v0.2.0-alpha/Nebulega.pkg|9871088|2026-11-28T21:46:12Z": {
+"content_id": "UP0001-SMGP00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Super Mario Galaxy (PS3 port test)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Gadega/duskdega/releases/download/v0.1.0-beta/Duskdega.pkg|9497520|2026-11-28T07:56:20Z": {
+"content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
+"debug": true,
+"sfo_title": "Dusklight",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/Ganitzsh/ps3-savesync/releases/download/v0.1.0/savesync.gnpdrm.pkg|805648|2026-04-30T08:10:56Z": {
 "content_id": "UP0001-NP0SVSYNC_00-0000000000000000",
 "debug": false,
@@ -54,6 +142,22 @@
 "app_ver": "01.00",
 "min_fw": "3.40",
 "icon": true
+},
+"https://github.com/Joonie86/Rebug-Toolbox/releases/download/2.03.06/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg.946.v02.03.06_brewology_com.pkg|1137712|2021-07-04T02:11:17Z": {
+"content_id": "UP0001-RBGTLBOX2_00-0000000000000000",
+"debug": true,
+"sfo_title": "★ R",
+"app_ver": "02.02",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/Kur1oR3iko/bibilabu/releases/download/v1.0.1beta/bibilabu-PS3-1.0.1beta-fw3.55.pkg|10419104|2026-11-17T15:00:20Z": {
+"content_id": "UP0001-WILIPRB01_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/download/v4.000/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg|1215792|2026-01-04T15:41:58Z": {
 "content_id": "UP0001-LBPCSPPHB_00-0000000000000000",
@@ -68,6 +172,14 @@
 "debug": true,
 "sfo_title": "AIR PS3",
 "app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/MattyKen619/Conker-PS3-Port/releases/download/2.0/ConkersBadFurDay_PS3_2.0.pkg|6757520|2026-11-27T21:05:39Z": {
+"content_id": "UP0001-CNKR00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Conker's Bad Fur Day",
+"app_ver": "02.00",
 "min_fw": "1.80",
 "icon": true
 },
@@ -87,6 +199,30 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/Mayo1970/halo-ce-ps3/releases/download/0.4/halo_ps3.pkg|5356960|2026-11-15T18:03:59Z": {
+"content_id": "UP0001-HALOCE000_00-0000000000000000",
+"debug": true,
+"sfo_title": "Halo: Combat Evolved",
+"app_ver": "00.40",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/MontyMcK/JellyFin-PS3/releases/download/V2.3-beta/JellyFin-PS3.pkg|789952|2026-07-28T06:49:57Z": {
+"content_id": "UP0001-JFPS30000_00-0000000000000000",
+"debug": true,
+"sfo_title": "Jellyfin PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Sessim/movebeat-ps3/releases/download/v0.2.1/movebeat.pkg|1547680|2026-10-20T10:48:06Z": {
+"content_id": "UP0001-MOVEBEAT1_00-0000000000000000",
+"debug": true,
+"sfo_title": "MoveBeat",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/Tha14/qDNSm/releases/download/v1.5.2/qDNSm-Installer.pkg|524448|2026-12-01T21:33:50Z": {
 "content_id": "UP0001-NPUB72381_00-0000000000000000",
 "debug": true,
@@ -100,6 +236,14 @@
 "debug": true,
 "sfo_title": "TEE Media Player PS3 V0.0.2",
 "app_ver": "00.02",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/download/v1.0.0/TEE-PS3-Benchmark-v1.0.0.pkg|2626528|2026-11-22T04:15:18Z": {
+"content_id": "UP0001-TEEBENCH1_00-0000000000000000",
+"debug": true,
+"sfo_title": "TEE PS3 Benchmark",
+"app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
 },
@@ -119,11 +263,27 @@
 "min_fw": "4.75",
 "icon": true
 },
+"https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/download/v1.0.0/TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg|1871328|2026-11-22T17:52:04Z": {
+"content_id": "HB0001-TEEW00001_00-TEEWITCHPS300001",
+"debug": true,
+"sfo_title": "TEE Witch V1.0.0",
+"app_ver": "01.00",
+"min_fw": "4.75",
+"icon": true
+},
 "https://github.com/Tomi1451/ps3-dashboard/releases/download/latest/PS_Dashboard.pkg|2528784|2026-11-18T10:30:52Z": {
 "content_id": "UP0001-PSDB00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "PS Dashboard",
 "app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/VTSTech/vLaunchSELF/releases/download/1.0.1/vLaunchSELF.pkg|160960|2026-08-20T00:05:04Z": {
+"content_id": "UP0001-VTSTECH02_00-0000000000000000",
+"debug": true,
+"sfo_title": "vLaunchSELF PS3",
+"app_ver": "01.01",
 "min_fw": "1.80",
 "icon": true
 },
@@ -189,14 +349,6 @@
 "sfo_title": "MM Covers Update Installer PS2-PSX",
 "app_ver": "",
 "min_fw": "3.40",
-"icon": true
-},
-"https://github.com/aldostools/Resources/releases/download/Addons/BootGallery.pkg|16866128|2026-11-29T16:47:45Z": {
-"content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
-"debug": true,
-"sfo_title": "Boot Gallery",
-"app_ver": "01.00",
-"min_fw": "1.80",
 "icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/Addons/CELL.pkg|10767952|2026-11-13T10:18:31Z": {
@@ -679,6 +831,30 @@
 "min_fw": "3.40",
 "icon": true
 },
+"https://github.com/animekai/Mapper-PS3/releases/download/v1.0/MapperPS3.pkg|2162768|2026-11-22T22:55:24Z": {
+"content_id": "UP0001-MAPPERPS3_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS3 Controller Mapper",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/animekai/OpenLara-PS3-Port/releases/download/v1.0/OpenLara_PS3_v0.1_1203-1707.pkg|3562736|2026-12-03T22:50:26Z": {
+"content_id": "UP0001-OPENLARA0_00-0000000000000000",
+"debug": true,
+"sfo_title": "OpenLara PS3 Port v0.1 (1203-1707)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/animekai/UFOTESTER-DEADPIXELPS3/releases/download/v0.1-1127-2225/Test-Fixers_PS3_v0.1_1127-2225.pkg|167872|2026-11-28T03:33:22Z": {
+"content_id": "UP0001-TESTFIX01_00-0000000000000000",
+"debug": true,
+"sfo_title": "UFO TESTER & DEAD PIXEL PS3 v0.1 (1127-2225)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/bjornwiberg/psx-ripper/releases/download/v1.4.4/psxripper-1.4.4.pkg|920240|2026-11-10T13:48:12Z": {
 "content_id": "UP0001-PSXR00001_00-0000000000000000",
 "debug": true,
@@ -687,11 +863,27 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/blckbearx/SMW-PS3/releases/download/1.8_r12/Super_Mario_War-1.8_r12.pkg|21850608|2025-11-26T02:40:13Z": {
+"content_id": "UP0001-SMW00PS33_00-0000000000000000",
+"debug": true,
+"sfo_title": "Super Mario War",
+"app_ver": "18.12",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/bucanero/ArtemisPS3/releases/download/r6.4/ArtemisPS3-GUI.pkg|7219376|2025-02-23T23:23:03Z": {
 "content_id": "UP0001-ARTPS3001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Artemis PS3",
 "app_ver": "00.64",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/bucanero/ansiview-ps3/releases/download/v0.5.0/ansiview-ps3.pkg|4356032|2020-05-16T01:06:24Z": {
+"content_id": "UP0001-NP0ANSIVW_00-0000000000000000",
+"debug": true,
+"sfo_title": "ANSi View",
+"app_ver": "00.50",
 "min_fw": "3.40",
 "icon": true
 },
@@ -751,6 +943,14 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg|14099376|2026-12-09T20:41:30Z": {
+"content_id": "UP0001-CCLE00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "Celeste Classic",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/ez2torta/NotDC-PS3/releases/download/0.2/notdc_aw_ps3.pkg|3698432|2026-12-06T20:02:18Z": {
 "content_id": "UP0001-NOTDCAW01_00-0000000000000000",
 "debug": true,
@@ -759,10 +959,42 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/ez2torta/cvs2-ps3/releases/download/ps3-v0.4-exp/cvs2_arcade.pkg|2032848|2026-12-03T20:23:00Z": {
+"content_id": "UP0001-CVS2NAT01_00-0000000000000000",
+"debug": true,
+"sfo_title": "CvS2 Naomi Arcade JP",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/ez2torta/kof02um-ps3/releases/download/ps3-release-2026-12-06-r9/kof02um-ps3-1080-r9.pkg|27335248|2026-12-06T02:45:06Z": {
+"content_id": "UP0001-KOF0J2108_00-0000000000000000",
+"debug": true,
+"sfo_title": "KOF2002UM PS3 release (r9)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.09-beta/pcsx-rearmed-ps3-v1.09_beta.pkg|18703760|2026-12-09T08:55:07Z": {
 "content_id": "UP0001-PCSR00002_00-0000000000000001",
 "debug": true,
 "sfo_title": "Another PCSX-ReARMed for PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.1/outrunners-v1.1.pkg|671808|2026-12-06T10:48:53Z": {
+"content_id": "UP0001-OUTR00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "OutRunners PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3/releases/download/v0.2-beta/ps2-widescreen-manager-v0.2-beta.pkg|5069824|2026-11-23T04:36:33Z": {
+"content_id": "UP0001-PS2W00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "PS2 Widescreen Manager",
 "app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
@@ -775,11 +1007,43 @@
 "min_fw": "1.90",
 "icon": true
 },
+"https://github.com/hmderdoc/avatar_chat_ps3/releases/download/v0.3.0-alpha.2/avatar_chat_ps3_v0.3.0-alpha.2.pkg|933104|2026-11-03T05:03:02Z": {
+"content_id": "UP0001-AVCH00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Avatar Chat",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/jhonathanc/iperf/releases/download/iperf-ps3/iperf3.pkg|334912|2026-12-11T17:24:42Z": {
+"content_id": "UP0001-IPERF0003_00-0000000000000000",
+"debug": false,
+"sfo_title": "iperf3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/jmgk77/BARULANDIA.PS3/releases/download/v3/BARULANDIA.PS3.pkg|4039872|2020-11-15T01:24:00Z": {
+"content_id": "UP0001-SDL20BARU_00-0000000000000000",
+"debug": true,
+"sfo_title": "Barulandia",
+"app_ver": "00.01",
+"min_fw": "1.50",
+"icon": true
+},
 "https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.6/JellyFin-PS3.pkg|5575424|2026-12-04T00:02:35Z": {
 "content_id": "UP0001-JFPS30000_00-0000000000000000",
 "debug": false,
 "sfo_title": "JellyFin [PS]",
 "app_ver": "03.66",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/kadorna1/DevilutionX-ps3/releases/download/ps3-port-2026.11.06/devilutionx-ps3-gnpdrm.pkg|17725824|2026-11-06T14:41:36Z": {
+"content_id": "UP0001-DEVILUT00_00-0000000000000000",
+"debug": false,
+"sfo_title": "DevilutionX",
+"app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
 },
@@ -789,6 +1053,22 @@
 "sfo_title": "Novuss (LNF)",
 "app_ver": "01.00",
 "min_fw": "1.80",
+"icon": true
+},
+"https://github.com/khant735/PS3-PSU-Manager/releases/download/stage6v-phase2-run-61/ps3psumanager.pkg|3184944|2026-11-15T16:21:47Z": {
+"content_id": "UP0001-PSU000001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS2 .psu Save Manager v1.64",
+"app_ver": "01.64",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/lmirel/ps3_kara/releases/download/v0.2/UP0001-KARA01010_00-1010101010101010.pkg|2909616|2020-05-24T17:49:32Z": {
+"content_id": "UP0001-KARA01010_00-1010101010101010",
+"debug": true,
+"sfo_title": "KARA a Karaoke Game",
+"app_ver": "01.00",
+"min_fw": "4.00",
 "icon": true
 },
 "https://github.com/lucasdaddiego/ps3-health/releases/download/v2.4.0/PS3-Health-v2.4.0.pkg|530704|2026-10-29T18:36:48Z": {
@@ -895,6 +1175,22 @@
 "min_fw": "4.75",
 "icon": true
 },
+"https://github.com/richard1222/Atari4PS3/releases/download/v1.0.1/Atari4PS3-v1.0.1.pkg|14136528|2026-11-14T22:32:52Z": {
+"content_id": "UP0001-ATAR00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "Atari4PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/richard1222/BootGallery/releases/download/v1.00/BootGallery-v1.00.pkg|16866128|2026-11-26T20:27:41Z": {
+"content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
+"debug": true,
+"sfo_title": "Boot Gallery",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/richard1222/BrewStore/releases/download/v1.03/BrewStore-v1.03.pkg|2290016|2026-11-30T17:56:15Z": {
 "content_id": "UP0001-STOR00001_00-BREWSTORE0000001",
 "debug": true,
@@ -908,6 +1204,14 @@
 "debug": true,
 "sfo_title": "Controller Tester",
 "app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/richard1222/DreamShelf/releases/download/v0.1.9/DreamShelf-v0.1.9.pkg|20176192|2026-11-25T17:56:46Z": {
+"content_id": "UP0001-THMS00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "DreamShelf",
+"app_ver": "01.09",
 "min_fw": "1.80",
 "icon": true
 },
@@ -959,10 +1263,26 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex.pkg|10568992|2026-03-30T23:07:10Z": {
+"content_id": "UP0001-OSPX00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "OpenSupaplex",
+"app_ver": "07.22",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/spookyjbp/air-ps3-visualizer/releases/download/v1.0.0/air-ps3-visualizer-1.0.0.pkg|3384320|2026-11-16T21:36:43Z": {
 "content_id": "UP0001-AIRPLAY03_00-0000000000000000",
 "debug": true,
 "sfo_title": "AIR PS3 Visualizer",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/stingziz0u/CellBandicoot/releases/download/0.1/cellbandicoot-0.1.pkg|696352|2026-12-08T17:25:26Z": {
+"content_id": "UP0001-CRASH1PS3_00-0000000000000000",
+"debug": false,
+"sfo_title": "CellBandicoot",
 "app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
@@ -1015,6 +1335,38 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/stingziz0u/mk64-ps3/releases/download/1.2/mk64-1.2.pkg|737424|2026-11-20T15:58:50Z": {
+"content_id": "UP0001-MK64PS300_00-0000000000000000",
+"debug": false,
+"sfo_title": "mk64-ps3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/stingziz0u/re3-PS3/releases/download/v1.6.3alpha/re3-ps3-1.6.3-alpha.pkg|3178992|2026-11-30T00:48:10Z": {
+"content_id": "UP0001-RE3PS3000_00-0000000000000000",
+"debug": false,
+"sfo_title": "re3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.5alpha/res-ps3-1.5.5-alpha.pkg|3955152|2026-12-11T05:36:26Z": {
+"content_id": "UP0001-RESPS3000_00-0000000000000000",
+"debug": false,
+"sfo_title": "reLCS",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg|3464064|2026-11-30T00:49:48Z": {
+"content_id": "UP0001-REVCPS300_00-0000000000000000",
+"debug": false,
+"sfo_title": "reVC",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/stingziz0u/rott-ps3/releases/download/v1.1/rott-ps3-1.1.pkg|33291744|2026-10-26T08:35:40Z": {
 "content_id": "UP0001-RISETRIAD_00-0000000000000000",
 "debug": false,
@@ -1047,10 +1399,42 @@
 "min_fw": "4.20",
 "icon": true
 },
+"https://github.com/theheroGAC/2ship2harkinian/releases/download/1.01/2Ship2Harkinian-PS3.pkg|12996080|2026-12-04T19:41:50Z": {
+"content_id": "UP0001-SH2HPS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "2Ship2Harkinian PS3",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": true
+},
 "https://github.com/theheroGAC/CPC4PS3/releases/download/1.00/CPC4PS3.pkg|2520528|2026-11-14T13:53:31Z": {
 "content_id": "UP0001-CPC4PS300_00-0000000000000000",
 "debug": true,
 "sfo_title": "CPC4PS3",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/theheroGAC/Cannonball-PS3/releases/download/1.01/Cannonball_PS3.pkg|2329296|2026-12-04T16:40:20Z": {
+"content_id": "UP0001-CNBLPS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "Cannonball PS3",
+"app_ver": "01.05",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/theheroGAC/Gamesonic-Manager/releases/download/3.96/Gamesonic.Manager.v3.96.pkg|2777952|2019-04-07T17:18:38Z": {
+"content_id": "UP0001-GAMEMNGR1_00-0000000000000000",
+"debug": true,
+"sfo_title": "Gamesonic Manager v3.96",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": true
+},
+"https://github.com/theheroGAC/Lighthouse-PS3/releases/download/1.00/BanjoKazooie-PS3.pkg|10009344|2026-12-06T17:45:42Z": {
+"content_id": "UP0001-BKPS30000_00-0000000000000000",
+"debug": true,
+"sfo_title": "Banjo-Kazooie PS3",
 "app_ver": "01.00",
 "min_fw": "3.40",
 "icon": true
@@ -1087,11 +1471,27 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/theheroGAC/perfect_dark/releases/download/1.00/PerfectDark-PS3.pkg|1840896|2026-11-28T08:22:00Z": {
+"content_id": "UP0001-PDRKPS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "Perfect Dark PS3",
+"app_ver": "01.15",
+"min_fw": "3.40",
+"icon": true
+},
 "https://github.com/theheroGAC/picodrive-PS3/releases/download/1.02-PS3/PicoDrive.pkg|4101456|2026-10-31T12:23:36Z": {
 "content_id": "UP0001-PICO00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "PicoDrive",
 "app_ver": "01.02",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/tpolasek/dragonfly-quake-ps3/releases/download/1.0.0/dragonfly-quake.pkg|717824|2026-07-02T02:07:45Z": {
+"content_id": "UP0000-CHQK00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "Dragonfly Quake",
+"app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
 },
@@ -1103,11 +1503,35 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/trashy12-boop/PS3ME/releases/download/V01.23/PS3ME_01.23_XMB_Heartbeat.pkg|9855808|2026-11-01T05:11:10Z": {
+"content_id": "UP0001-PS3ME0001_00-0000000000000001",
+"debug": false,
+"sfo_title": "PS3ME - Experimental",
+"app_ver": "01.23",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/trashy12-boop/Puffle3/releases/download/V1.08/Puffle3_01.08_v4.pkg|7996640|2026-11-08T18:09:38Z": {
 "content_id": "UP0001-RFLP00001_00-0000000000000000",
 "debug": false,
 "sfo_title": "Puffle 3 Emulator",
 "app_ver": "01.08",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio/releases/download/v3.2.3/JellyFin-PS3.pkg|3032928|2026-10-19T01:47:43Z": {
+"content_id": "UP0001-JFPS30000_00-0000000000000000",
+"debug": true,
+"sfo_title": "Jellyfin PS3",
+"app_ver": "03.23",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/vortigauntlet/PS3-Moonlight/releases/download/v2.0.0/Moonlight-PS3-2.0.0.pkg|943424|2026-10-06T19:23:23Z": {
+"content_id": "UP0001-MNLT00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Moonlight PS3",
+"app_ver": "02.00",
 "min_fw": "1.80",
 "icon": true
 },

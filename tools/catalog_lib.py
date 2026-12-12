@@ -6,6 +6,8 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(ROOT, "catalog")
 SOURCES = os.path.join(CATALOG, "sources.json")
+BREWOLOGY_EXPORT = os.path.join(ROOT, "inbox", "brewology", "brewology.json")
+BREWOLOGY_ICONS = "brewology"      # catalog/icons/brewology/<slug>.png
 
 # PKG Manager's Homebrew tab groups (source/store/catalog.cpp kHomebrewGroups).
 CATEGORIES = ("Utilities", "Media", "Emulators", "Games", "Other")
@@ -18,7 +20,7 @@ WEBMAN_CATEGORY = {"app": "Other", "tool": "Utilities", "mgr": "Utilities", "pla
 # Brewology section / JSON-LD applicationCategory -> category
 BREWOLOGY_CATEGORY = {"apps": "Utilities", "utilitiesapplication": "Utilities", "emulators": "Emulators",
                       "games": "Games", "gameapplication": "Games", "multimediaapplication": "Media",
-                      "dev": "Utilities"}
+                      "dev": "Utilities", "multiman-plugins": "Other", "multiman-themes": "Other"}
 
 
 CONSOLE_ONLY_ORIGIN = re.compile(r"^webman:(mod|xmb)\d")
@@ -35,6 +37,23 @@ def console_only(source):
     text = " ".join([source.get("name", ""), (source.get("url") or "").rsplit("/", 1)[-1],
                      (source.get("github") or {}).get("asset", "")])
     return bool(CONSOLE_ONLY_NAME.search(text))
+
+
+def load_brewology(path=BREWOLOGY_EXPORT):
+    """The export tools/brewology-export.js saves, or None when there is none."""
+    try:
+        with open(path, encoding="utf-8") as f:
+            doc = json.load(f)
+    except (OSError, ValueError):
+        return None
+    return doc if isinstance(doc.get("apps"), dict) else None
+
+
+def brewology_slug(source):
+    """The Brewology store slug of a source, from its brewology field or its origins."""
+    if (source.get("brewology") or {}).get("slug"):
+        return source["brewology"]["slug"]
+    return next((o[10:] for o in source.get("origins", []) if o.startswith("brewology:")), None)
 
 
 def load_sources(path=SOURCES):
