@@ -1,0 +1,1482 @@
+{
+"https://download.prologica.org/packages/ps3/lifewithplaystation-latest.pkg|228829424|Sun, 20 Sep 2026 00:30:30 GMT": {
+"content_id": "IP9100-NPIA00002_00-0000111122223333",
+"debug": true,
+"sfo_title": "Life with PlayStation®",
+"app_ver": "01.30",
+"min_fw": "3.00",
+"icon": null
+},
+"https://download.prologica.org/packages/ps3/lifewithplaystation-update.pkg|2956640|Sun, 20 Sep 2026 00:30:03 GMT": {
+"content_id": "IP9100-NPIA00002_00-0000111122223333",
+"debug": true,
+"sfo_title": "Life with PlayStation®",
+"app_ver": "01.30",
+"min_fw": "3.00",
+"icon": null
+},
+"https://github.com/C2V4ZA/ORBIT/releases/download/v1.5.1/Orbit-PS3-1.5.1.pkg|2385504|2026-12-04T13:46:15Z": {
+"content_id": "UP0001-ORB000001_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/Calyps0man/ppsspp/releases/download/ppsspp_for_ps3_0.2_313/PPSSPP_PS3_build_313_HEN-experimental.pkg|35068432|2026-10-29T08:01:53Z": {
+"content_id": "UP0001-PPSSPP001_00-PPSSPPPS3FR00313",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.1.0/movian-next.pkg|7872048|2026-12-03T09:09:16Z": {
+"content_id": "UP0001-HTSS00004_00-0000000000000000",
+"debug": true,
+"sfo_title": "Movian Next",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Cruyfford/PS3-FileManager/releases/download/latest/FileManager.pkg|4296352|2026-12-05T07:17:48Z": {
+"content_id": "UP0001-CRPK00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "File Manager",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Ganitzsh/ps3-savesync/releases/download/v0.1.0/savesync.gnpdrm.pkg|805648|2026-04-30T08:10:56Z": {
+"content_id": "UP0001-NP0SVSYNC_00-0000000000000000",
+"debug": false,
+"sfo_title": "SaveSync",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/download/v4.000/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg|1215792|2026-01-04T15:41:58Z": {
+"content_id": "UP0001-LBPCSPPHB_00-0000000000000000",
+"debug": true,
+"sfo_title": "LittleBigPatcher for Custom Servers (PS3 Homebrew)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/MKWorldWide/ps3-airplay/releases/download/v1.0.0/ps3-airplay-receiver-1.0.0.pkg|3906640|2026-11-08T09:38:59Z": {
+"content_id": "UP0001-AIRPLAY02_00-0000000000000000",
+"debug": true,
+"sfo_title": "AIR PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.0/ioquake3_ps3.pkg|1448256|2026-11-04T21:52:58Z": {
+"content_id": "UP0001-IOQ3PS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "ioQuake3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Mayo1970/NotDC-PS3/releases/download/0.8.3/notdc_ps3.pkg|3633600|2026-11-01T16:52:20Z": {
+"content_id": "UP0001-NOTDC0000_00-0000000000000000",
+"debug": true,
+"sfo_title": "NotDC",
+"app_ver": "00.83",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Tha14/qDNSm/releases/download/v1.5.2/qDNSm-Installer.pkg|524448|2026-12-01T21:33:50Z": {
+"content_id": "UP0001-NPUB72381_00-0000000000000000",
+"debug": true,
+"sfo_title": "qDNSm installer",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg|442656|2026-10-01T01:08:59Z": {
+"content_id": "HB0001-TEECRPMX1_00-TEECELLRPMAX0001",
+"debug": true,
+"sfo_title": "TEE Remote Play - PC Games on PS3 v1.1.0",
+"app_ver": "01.00",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/TheErsysEnding/TEE-Vanced-PS3/releases/download/v4.0.0/TEE-Vanced-PS3-V4-HEN-CFW.pkg|1594160|2026-11-29T19:53:27Z": {
+"content_id": "HB0001-TEEV00001_00-TEEVANCEDPS30001",
+"debug": true,
+"sfo_title": "TEE Vanced PS3 V4",
+"app_ver": "01.74",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/Tomi1451/ps3-dashboard/releases/download/latest/PS_Dashboard.pkg|2528784|2026-11-18T10:30:52Z": {
+"content_id": "UP0001-PSDB00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS Dashboard",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Zarh/ManaGunZ/releases/download/nightly/FileManager_v1.42_nightly_4a11fa4.pkg|12630816|2024-01-23T23:06:51Z": {
+"content_id": "EP0001-FILEMANAG_00-0000000000000000",
+"debug": true,
+"sfo_title": "File Manager v1.42 Nightly_4a11fa4",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/Zarh/ManaGunZ/releases/download/nightly/ManaGunZ_v1.42_nightly_4a11fa4.pkg|17287120|2024-01-23T23:06:51Z": {
+"content_id": "EP0001-MANAGUNZ0_00-0000000000000000",
+"debug": true,
+"sfo_title": "ManaGunZ v1.42 Nightly_4a11fa4",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg|1218288|2026-08-04T19:27:25Z": {
+"content_id": "UP0001-FALL1CE00_00-0000000000000000",
+"debug": false,
+"sfo_title": "Fallout 1 (CE Port)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/akram-vzx/ps3mio/releases/download/v0.9.6/ps3mio.pkg|8304112|2026-12-10T23:41:27Z": {
+"content_id": "UP0001-PS3M00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "ps3mio",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/IRISMAN/releases/download/4.91/IRISMAN_4.91.pkg|25537488|2024-12-01T01:53:35Z": {
+"content_id": "UP0001-IRISMAN00_00-VER4910000000000",
+"debug": true,
+"sfo_title": "IRISMAN v4.91.2",
+"app_ver": "04.91",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/raw/refs/heads/main/License_Pack_Bin.pkg|2506992|": {
+"content_id": "PS3HFW-LICENSES0_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg|423740832|2024-11-13T02:26:24Z": {
+"content_id": "EP0001-BLES80608_00-COVERS0000000000",
+"debug": true,
+"sfo_title": "MM Covers Update Installer PS3-PSN",
+"app_ver": "",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS000000003D.pkg|521008976|2024-11-09T01:30:36Z": {
+"content_id": "EP0001-BLES80608_00-COVERS000000003D",
+"debug": true,
+"sfo_title": "MM Covers Update Installer PS2-PSX",
+"app_ver": "",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg|665116880|2024-11-09T01:36:52Z": {
+"content_id": "EP0001-BLES80608_00-COVERS00000RETRO",
+"debug": true,
+"sfo_title": "MM Covers Update Installer PS2-PSX",
+"app_ver": "",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/BootGallery.pkg|16866128|2026-11-29T16:47:45Z": {
+"content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
+"debug": true,
+"sfo_title": "Boot Gallery",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/BrewStore.pkg|2290016|2026-11-30T18:50:40Z": {
+"content_id": "UP0001-STOR00001_00-BREWSTORE0000001",
+"debug": true,
+"sfo_title": "BrewStore",
+"app_ver": "01.03",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/CELL.pkg|10767952|2026-11-13T10:18:31Z": {
+"content_id": "UP0001-CELL00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "CELL: The ONLY PS3 Social Media!",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/ControllerTester.pkg|1219280|2026-12-09T01:01:53Z": {
+"content_id": "UP0001-PADT00001_00-PADTESTER0000001",
+"debug": false,
+"sfo_title": "Controller Tester",
+"app_ver": "01.10",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/DeepPlay.pkg|30445952|2026-12-09T15:27:42Z": {
+"content_id": "HB0001-DEEPPLAY1_00-DEEPPLAYHB000001",
+"debug": true,
+"sfo_title": "DeepPlay",
+"app_ver": "00.07",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/DeepWater.pkg|31037264|2026-11-18T00:42:47Z": {
+"content_id": "HB0001-DEEPWATR1_00-DEEPWATERTEST001",
+"debug": true,
+"sfo_title": "Project DeepWater",
+"app_ver": "00.74",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/NeonLounge.pkg|33755248|2026-11-29T20:42:04Z": {
+"content_id": "UP0001-SVIZ00001_00-NEONLOUNGE000001",
+"debug": true,
+"sfo_title": "Neon Lounge",
+"app_ver": "01.21",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/NovaBrowser.pkg|3757552|2026-11-29T16:49:34Z": {
+"content_id": "UP0001-CRBR00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Nova Browser",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/PS3.PlayTimeTracker.pkg|339616|2026-12-09T01:04:55Z": {
+"content_id": "UP0001-GOWITHME0_00-0000000000000000",
+"debug": true,
+"sfo_title": "gowithme.club",
+"app_ver": "01.31",
+"min_fw": "1.90",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/PS3WorldApp.pkg|5497136|2026-12-02T22:06:17Z": {
+"content_id": "UP0001-PSWD00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "PS3 World",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|11594848|2026-12-02T03:55:41Z": {
+"content_id": "UP0001-PRSM00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Prism Launcher",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/Puffle3.pkg|7996640|2026-11-14T16:55:03Z": {
+"content_id": "UP0001-RFLP00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "Puffle 3 Emulator",
+"app_ver": "01.08",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/RetroPlay1.pkg|3733344|2026-11-01T02:11:50Z": {
+"content_id": "UP0001-RGPS10001_00-RETROGAMESPS1000",
+"debug": true,
+"sfo_title": "RetroPlay 1",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/SaberFetch.pkg|1957200|2026-11-29T20:42:04Z": {
+"content_id": "UP0001-DWNL00001_00-SABERFETCH00001",
+"debug": true,
+"sfo_title": "SaberFetch",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/SaberPlugins.pkg|1283696|2026-11-29T16:47:10Z": {
+"content_id": "UP0001-SPLG00001_00-SABERPLUGINS0001",
+"debug": true,
+"sfo_title": "SaberPlugins",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/Simple_File_Manager_MOD.pkg|1188192|2024-12-01T01:52:11Z": {
+"content_id": "UP0001-PS3SFM001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Simple File Manager",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/TEE-Media-Player-PS3.pkg|4098480|2026-12-04T04:11:38Z": {
+"content_id": "UP0001-TEEM00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "TEE Media Player PS3 V0.0.2",
+"app_ver": "00.02",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/crtube.pkg|1605328|2026-11-21T11:38:47Z": {
+"content_id": "UP0001-CRTUBE001_00-0000000000000000",
+"debug": false,
+"sfo_title": "CRTube",
+"app_ver": "02.42",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/ezDNS.pkg|435904|2026-10-25T20:23:56Z": {
+"content_id": "UP0001-PS3EZD001_00-0000000000000000",
+"debug": true,
+"sfo_title": "ezDNS",
+"app_ver": "01.02",
+"min_fw": "4.20",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/homeologylab_pshome.pkg|53082736|2025-04-18T13:38:40Z": {
+"content_id": "EP9000-NPIA00005_00-H0ME000000000001",
+"debug": true,
+"sfo_title": "PlayStation®Home",
+"app_ver": "01.88",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/install_custom_npsignin_plugin.pkg|53568|2023-10-12T15:06:20Z": {
+"content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/install_ps3-updatelist.txt.pkg|2352|2024-03-01T23:23:28Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-cell-stream.pkg|480928|2026-09-13T16:19:29Z": {
+"content_id": "HB0001-CELSTRM01_00-CELLSTREAMHB0001",
+"debug": true,
+"sfo_title": "Cell Stream",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-file-manager.pkg|834320|2026-09-13T16:19:31Z": {
+"content_id": "HB0001-FILEMGR01_00-FILEMANAGERHB001",
+"debug": true,
+"sfo_title": "File Manager",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-renpy-player.pkg|314384|2026-09-13T16:19:30Z": {
+"content_id": "HB0002-RENPLAY01_00-RENPYPLAYERHB001",
+"debug": true,
+"sfo_title": "Ren'Py Player",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-swarm.pkg|403136|2026-09-13T16:19:30Z": {
+"content_id": "HB0001-SWARM0001_00-SWARMVPNCLIENT01",
+"debug": true,
+"sfo_title": "Swarm",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-thermal-bench.pkg|173152|2026-09-13T16:19:31Z": {
+"content_id": "HB0001-THERMAL01_00-THERMALBENCH0001",
+"debug": true,
+"sfo_title": "Thermal Bench",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/mohasi-yo-player.pkg|418592|2026-09-13T16:19:31Z": {
+"content_id": "HB0001-YOPLAYER1_00-YOPLAYERHB000001",
+"debug": true,
+"sfo_title": "Yo! Player",
+"app_ver": "01.91",
+"min_fw": "4.75",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/monochrome_ps3.pkg|1662640|2026-12-09T02:44:54Z": {
+"content_id": "UP0001-MONO00024_00-0000000000000000",
+"debug": true,
+"sfo_title": "Monochrome Music Player",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg|9585104|2026-08-17T22:51:52Z": {
+"content_id": "UP0001-HTSS00003_00-0000000000000000",
+"debug": true,
+"sfo_title": "M7",
+"app_ver": "07.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/multiMAN.pkg|33272240|2024-12-01T01:52:11Z": {
+"content_id": "MM4PS3-BLES80608_00-MULTIMANAGER0470",
+"debug": true,
+"sfo_title": "multi",
+"app_ver": "04.75",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/spookyflow.pkg|1489904|2026-11-19T00:35:35Z": {
+"content_id": "UP0001-SPKF00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "spookyflow",
+"app_ver": "01.21",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/Launchers/load_wmm.pkg|64688|2024-05-26T03:59:38Z": {
+"content_id": "EP0001-LOADWMMOD_00-0000000000000000",
+"debug": true,
+"sfo_title": "★ Load webMAN",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_Custom_Firmware_Tools_MOD_req_dev_blind_enabled.pkg|3674032|2026-10-27T22:50:00Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_Extended_Download_MOD_req_dev_blind_enabled.pkg|307744|2024-08-03T16:45:14Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_FREE_4MB_in_dev_flash.pkg|913120|2024-07-29T17:36:06Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_Package_Manager_MOD_with_external_bubbles_99download_req_dev_blind_enabled.pkg|224464|2024-08-03T17:07:35Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_Package_Manager_MOD_with_stores_external_bubbles_99download_req_dev_blind_enabled.pkg|253776|2024-08-19T00:17:10Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_user_power_options_req_dev_blind_enabled.pkg|58976|2024-08-02T03:57:58Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/4.93.Evilnat.Latest.fixes.pkg|10508512|2026-04-24T15:09:32Z": {
+"content_id": "EVIPS3-FIXS00001_00-00PKG0BY0EVILNAT",
+"debug": true,
+"sfo_title": "Fixes 4.93 [v1.2",
+"app_ver": "01.02",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_default_ps1_emus_cfw_evilnat-req_dev_blind_enabled.pkg|1764800|2024-11-05T02:45:48Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_default_ps2_emus_cfw_evilnat-req_dev_blind_enabled.pkg|6426304|2024-11-05T02:45:49Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_automatic_GTE_widescreen_patches-req_dev_blind_enabled.pkg|1711696|2024-11-05T03:58:07Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_emu_scanlines-req_dev_blind_enabled.pkg|817408|2026-10-25T02:49:11Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_emu_scanlines85-req_dev_blind_enabled.pkg|817424|2026-10-25T02:49:09Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_netemu_nearest-req_dev_blind_enabled.pkg|894336|2024-11-05T02:45:50Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_netemu_nearset_no_dither-req_dev_blind_enabled.pkg|894336|2024-11-05T02:45:51Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_netemu_no_dither-req_dev_blind_enabled.pkg|894320|2024-11-05T02:45:51Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_scanlines-req_dev_blind_enabled.pkg|1771312|2026-10-25T02:49:06Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_scanlines80-req_dev_blind_enabled.pkg|1771312|2026-10-25T02:49:16Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_v1_temperature_display-req_dev_blind_enabled.pkg|1770768|2024-11-05T02:45:52Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_v2_temperature_display-req_dev_blind_enabled.pkg|1770816|2024-11-05T02:45:53Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_z_all_strings-req_dev_blind_enabled.pkg|1770768|2024-11-05T02:45:53Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20260327-req_dev_blind_enabled.pkg|6312832|2026-03-29T15:26:01Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20260412-req_dev_blind_enabled.pkg|6313392|2026-04-12T20:18:03Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20260614-req_dev_blind_enabled.pkg|6313424|2026-10-25T02:39:47Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg|238496|2025-01-24T19:03:47Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_fan_control-req_dev_blind_enabled.pkg|2221216|2025-06-29T18:08:53Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_custom_configs-req_dev_blind_enabled.pkg|1994160|2024-11-20T02:32:27Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_fps_counter%2Bcombo_square_select-req_dev_blind_enabled.pkg|1980832|2024-11-05T02:44:14Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_temperature_display%2Bx_modules%2Bcustom_configs%2Bextended_config_table-req_dev_blind_enabled.pkg|1980720|2024-11-05T02:44:14Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v2_fps_counter%2Btemperature_display%2Bx_modules%2Bcustom_configs%2Bextended_config_table-req_dev_blind_enabled.pkg|1994192|2024-11-20T02:32:28Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v3-req_dev_blind_enabled.pkg|2219168|2025-01-24T19:03:48Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_default-req_dev_blind_enabled.pkg|2606032|2024-11-05T03:15:59Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_default_dbg-req_dev_blind_enabled.pkg|2606032|2024-11-05T03:15:58Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_fan_control-req_dev_blind_enabled.pkg|2538800|2025-04-20T13:33:49Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_fps_counter%2Bmenu_combo%2BEE_overclocking%2Bpartial_antiblur%2Bx_modules-req_dev_blind_enabled.pkg|2537888|2024-11-05T02:44:16Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_hdd-req_dev_blind_enabled.pkg|2606064|2024-11-05T03:15:54Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_hdd_dbg-req_dev_blind_enabled.pkg|2606064|2024-11-05T03:15:59Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_memory-req_dev_blind_enabled.pkg|2607312|2024-11-05T03:15:56Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_memory_dbg-req_dev_blind_enabled.pkg|2607312|2024-11-05T03:15:55Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_temp-req_dev_blind_enabled.pkg|2607392|2024-11-05T03:15:57Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_temp_dbg-req_dev_blind_enabled.pkg|2607392|2024-11-05T03:15:56Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/ps1_netemu_patcher_by_orenatobr.pkg|1222432|2026-12-09T01:21:28Z": {
+"content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
+"debug": false,
+"sfo_title": "PS1 Emulator Patch",
+"app_ver": "02.28",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/ps2_netemu_patcher_by_orenatobr.pkg|2883488|2026-12-09T01:21:28Z": {
+"content_id": "UP0001-PS2NMPTCH_00-0000000000000000",
+"debug": false,
+"sfo_title": "PS2 Emulator Patch",
+"app_ver": "02.16",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/vsh_update_fix.CEX.4.93.pkg|3223312|2026-03-30T23:52:56Z": {
+"content_id": "EVIPS3-VSHU00001_00-00PKG0BY0EVILNAT",
+"debug": true,
+"sfo_title": "VSH Update Fix [",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/vsh_update_fix.PEX.4.93.pkg|6372192|2026-03-30T23:52:57Z": {
+"content_id": "EVIPS3-VSHU00001_00-00PKG0BY0EVILNAT",
+"debug": true,
+"sfo_title": "VSH Update Fix [",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/webMAN_LaunchPad_491_req_dev_blind_enabled.pkg|4363440|2025-06-17T01:13:23Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/Cell64.pkg|894016|2026-10-25T04:22:58Z": {
+"content_id": "CUSTOM-CLFI00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Cell64 03.23",
+"app_ver": "03.23",
+"min_fw": "3.43",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/NotDC_AW_ps3.pkg|3698432|2026-12-09T00:40:38Z": {
+"content_id": "UP0001-NOTDCAW01_00-0000000000000000",
+"debug": true,
+"sfo_title": "NotDC AW - KOF XI",
+"app_ver": "00.01",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg|635667536|2024-11-17T02:52:21Z": {
+"content_id": "RETROA-RETROARCH_00-0000000000000000",
+"debug": true,
+"sfo_title": "RetroArch PSX-Place CE",
+"app_ver": "01.00",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_PS3_Overlays_by_Videogames_SCZ.pkg|22288224|2026-10-19T12:49:07Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pcsx-rearmed-ps3.pkg|18703760|2026-12-09T11:56:39Z": {
+"content_id": "UP0001-PCSR00002_00-0000000000000001",
+"debug": true,
+"sfo_title": "Another PCSX-ReARMed for PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pfbneo.pkg|12840000|2026-10-30T22:00:46Z": {
+"content_id": "UP0001-PFBN00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "pFBNeo - FinalBurn Neo",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pgba.pkg|2576256|2026-11-02T19:10:03Z": {
+"content_id": "UP0001-PGBA00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "pGBA - GameBoy Advance",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pgen.pkg|2540416|2026-10-30T22:00:47Z": {
+"content_id": "UP0001-PGEN00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "pGEN - Genesis Plus GX",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pnes.pkg|4886208|2026-10-30T22:00:43Z": {
+"content_id": "UP0001-PNES00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "pNES - Nestopia",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/psnes.pkg|2979792|2026-10-30T22:00:43Z": {
+"content_id": "UP0001-PSNE00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "pSNES - Snes9x",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/psxonps3.pkg|1530400|2026-11-11T12:32:50Z": {
+"content_id": "UP0001-PCSR00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "PSXONPS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/scummvm-ps3.pkg|90675744|2026-10-16T00:57:05Z": {
+"content_id": "UP0001-SCUM12000_00-0000000000000000",
+"debug": true,
+"sfo_title": "ScummVM",
+"app_ver": "",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/uae4all2hd_PS3.pkg|10651552|2026-10-23T12:35:33Z": {
+"content_id": "UP0002-UAEH00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01000_webMAN_Setup.pkg|7216|2025-01-03T03:46:51Z": {
+"content_id": "CUSTOM-LINK01000_00-0000000000000000",
+"debug": true,
+"sfo_title": "webMAN Setup",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01001_webMAN_Coverflow.pkg|7216|2025-01-03T03:46:49Z": {
+"content_id": "CUSTOM-LINK01001_00-0000000000000000",
+"debug": true,
+"sfo_title": "webMAN Coverflow",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01002_webMAN_File_Manager.pkg|6912|2025-01-03T03:46:49Z": {
+"content_id": "CUSTOM-LINK01002_00-0000000000000000",
+"debug": true,
+"sfo_title": "webMAN File Manager",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01003_Auto_Fix_Clock.pkg|19024|2025-04-11T16:17:10Z": {
+"content_id": "CUSTOM-LINK01003_00-0000000000000000",
+"debug": true,
+"sfo_title": "Auto Fix Clock",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01004_RSX_Default_Clock.pkg|23616|2026-10-28T01:37:21Z": {
+"content_id": "CUSTOM-LINK01004_00-0000000000000000",
+"debug": true,
+"sfo_title": "Default Clock GPU: 5",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK01005_RSX_Overclock.pkg|23616|2026-10-28T01:37:21Z": {
+"content_id": "CUSTOM-LINK01005_00-0000000000000000",
+"debug": true,
+"sfo_title": "+30% Overclock GPU:",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02000_PS3Toolset.com.pkg|7104|2025-01-03T03:46:50Z": {
+"content_id": "CUSTOM-LINK02000_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS3 Toolset [BGTools",
+"app_ver": "01.00",
+"min_fw": "3.70",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02001_PS3Xploit.me.pkg|7008|2025-01-11T20:26:56Z": {
+"content_id": "CUSTOM-LINK02001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS3Xploit.me",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02005_Flashwriter.pkg|7728|2025-01-03T03:46:50Z": {
+"content_id": "CUSTOM-LINK02005_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS3Xploit Flashwrite",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02010_Brewology.pkg|7280|2025-01-03T03:46:50Z": {
+"content_id": "CUSTOM-LINK02010_00-0000000000000000",
+"debug": true,
+"sfo_title": "Brewology",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02012_multiMAN.Themes.pkg|7456|2025-01-11T20:17:32Z": {
+"content_id": "CUSTOM-LINK02012_00-0000000000000000",
+"debug": true,
+"sfo_title": "multiMAN Themes",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02013_RetroGames_v2.pkg|7168|2026-10-27T23:59:49Z": {
+"content_id": "CUSTOM-LINK02013_00-0000000000000000",
+"debug": true,
+"sfo_title": "RetroGames v2 by Vid",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02020_Move_Downloaded_Package.pkg|10896|2025-01-02T00:21:22Z": {
+"content_id": "CUSTOM-LINK02020_00-0000000000000000",
+"debug": true,
+"sfo_title": "Move 99% Downloaded",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK02025_Reload_XMB.pkg|10032|2025-01-11T20:14:08Z": {
+"content_id": "CUSTOM-LINK02025_00-0000000000000000",
+"debug": true,
+"sfo_title": "Reload XMB",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/WebApps/LINK0SWAP_Swap_Buttons.pkg|5728|2025-01-03T03:46:51Z": {
+"content_id": "NP0001-LINK0SWAP_00-0000111122223333",
+"debug": true,
+"sfo_title": "Swap X and O",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/Ultimate_Toolbox_for_4.89-4.91_BETA.pkg|505329040|2024-06-01T01:21:17Z": {
+"content_id": "CUSTOM-ULTOOLBOX_00-DEVIL30300000000",
+"debug": true,
+"sfo_title": "Run this to complete the installation",
+"app_ver": "01.00",
+"min_fw": "4.89",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/Ultimate_Toolbox_v2.03_FULL_version.pkg|505446352|2022-05-17T01:53:46Z": {
+"content_id": "CUSTOM-ULTOOLBOX_00-DEVIL30300000000",
+"debug": true,
+"sfo_title": "Run this to complete the installation",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_coldboot_sounds.pkg|18106368|2022-05-13T21:40:55Z": {
+"content_id": "WMM147-INSTALLER_00-COLDBOOT0SOUND00",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_media_player_canyons.pkg|4135760|2022-05-13T21:25:45Z": {
+"content_id": "WMM147-INSTALLER_00-CANYON0000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_media_player_earths.pkg|238418784|2022-05-13T21:29:28Z": {
+"content_id": "WMM147-INSTALLER_00-EARTH00000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled.pkg|4419488|2022-05-13T22:31:55Z": {
+"content_id": "WMM147-INSTALLER_00-MULTI0GAMEBOOT00",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled_for_4.89-4.91.pkg|4419456|2024-03-21T03:29:18Z": {
+"content_id": "WMM147-INSTALLER_00-MULTI0GAMEBOOT00",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_impose.pkg|745456|2022-05-13T21:25:46Z": {
+"content_id": "WMM147-INSTALLER_00-IMPOSE0000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_impose_for_4.89-4.91.pkg|1951456|2024-04-01T03:13:34Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_lines.pkg|4621312|2022-05-13T21:25:42Z": {
+"content_id": "WMM147-INSTALLER_00-LINES00000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_psn_icons.pkg|8345776|2022-05-13T21:25:39Z": {
+"content_id": "WMM147-INSTALLER_00-PSN0ICONS0000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PS2CONFIG.pkg|107527584|2026-10-10T20:05:17Z": {
+"content_id": "CUSTOM-PS2CONFIG_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS2 CONFIG Database",
+"app_ver": "",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PS2_Classics_Launcher.pkg|18571728|2026-10-10T20:05:20Z": {
+"content_id": "2P0001-PS2U10000_00-0000111122223333",
+"debug": true,
+"sfo_title": "PS2 Classics Placeholder",
+"app_ver": "",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PSP_Minis_Launcher.pkg|354592|2026-10-10T20:04:58Z": {
+"content_id": "UP0001-PSPM66820_00-0000111122223333",
+"debug": true,
+"sfo_title": "PSP Launc",
+"app_ver": "01.00",
+"min_fw": "3.10",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PSP_Remasters_Launcher.pkg|354880|2026-10-10T20:04:57Z": {
+"content_id": "UP0001-PSPC66820_00-0000111122223333",
+"debug": true,
+"sfo_title": "PSP Remaster Launcher",
+"app_ver": "01.00",
+"min_fw": "3.10",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/prepISO_1.33.pkg|889360|2026-10-10T20:05:21Z": {
+"content_id": "UP0001-BLES80616_00-0000000000000000",
+"debug": true,
+"sfo_title": "Prepare exFAT/NTFS Drives 1.33a  (Hold  to keep existing cache fi",
+"app_ver": "01.33",
+"min_fw": "",
+"icon": null
+},
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14426368|2026-12-10T01:27:51Z": {
+"content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
+"debug": true,
+"sfo_title": "webMAN MOD 1.47",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/bjornwiberg/psx-ripper/releases/download/v1.4.4/psxripper-1.4.4.pkg|920240|2026-11-10T13:48:12Z": {
+"content_id": "UP0001-PSXR00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PSX RiPPER v1.4.4",
+"app_ver": "01.04",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/bucanero/ArtemisPS3/releases/download/r6.4/ArtemisPS3-GUI.pkg|7219376|2025-02-23T23:23:03Z": {
+"content_id": "UP0001-ARTPS3001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Artemis PS3",
+"app_ver": "00.64",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/bucanero/apollo-ps3/releases/download/v2.4.0/apollo-ps3.pkg|6256160|2026-10-16T20:48:50Z": {
+"content_id": "UP0001-NP0APOLLO_00-0000000000000000",
+"debug": true,
+"sfo_title": "Apollo Save Tool",
+"app_ver": "02.40",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/bucanero/pkgi-ps3/releases/download/v1.3.0/pkgi-ps3.pkg|1709152|2025-12-18T14:45:09Z": {
+"content_id": "UP0001-NP00PKGI3_00-0000000000000000",
+"debug": true,
+"sfo_title": "PKGi PS3",
+"app_ver": "01.30",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/bucanero/ps3loadx/releases/download/v1.2/ps3loadx.pkg|535392|2020-08-03T01:14:06Z": {
+"content_id": "UP0001-PSL145310_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS3loadX",
+"app_ver": "01.02",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.15/ps3-ezremote-client.pkg|26301936|2026-08-07T02:27:01Z": {
+"content_id": "UP0001-RMTC00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "ezRemote Client",
+"app_ver": "01.15",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/daedra000/Resonant-PS3/releases/download/v1/Resonant-1.0.0.pkg|4178896|2026-11-02T07:49:37Z": {
+"content_id": "UP0001-RSNT26033_00-0000000000000000",
+"debug": false,
+"sfo_title": "Resonant for Plex",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/daedra000/hdd-atlas-ps3/releases/download/v1.0.1/HDDAtlas-v1.0.1.pkg|13528864|2026-11-26T07:22:01Z": {
+"content_id": "UP0001-HDAT00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "HDD Atlas",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/daedra000/nzp-ps3/releases/download/v2.0.2-preview/nzp-ps3-p3.pkg|113166800|2026-10-31T18:44:00Z": {
+"content_id": "UP0001-NZPP00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "Nazi Zombies: Portable",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/jw-notes/FPKGiPLUS-PS3/releases/download/v01.00/UP0001-FPKP30000_00-FPKGIPLUSPS30000.pkg|12408288|2026-11-29T17:05:59Z": {
+"content_id": "UP0001-FPKP30000_00-FPKGIPLUSPS30000",
+"debug": true,
+"sfo_title": "FPKGi+",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.6/JellyFin-PS3.pkg|5575424|2026-12-04T00:02:35Z": {
+"content_id": "UP0001-JFPS30000_00-0000000000000000",
+"debug": false,
+"sfo_title": "JellyFin [PS]",
+"app_ver": "03.66",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/kaspars1985/novuss-ps3/releases/download/v1.2/NOVUSS.pkg|5065776|2026-11-05T19:34:08Z": {
+"content_id": "UP0001-NOVU00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "Novuss (LNF)",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/lucasdaddiego/ps3-health/releases/download/v2.4.0/PS3-Health-v2.4.0.pkg|530704|2026-10-29T18:36:48Z": {
+"content_id": "EP0001-HDSH00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "PS3 Health",
+"app_ver": "02.40",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/nyirsh/vitals/releases/download/2.5/ps3-vitals-app.pkg|6627968|2026-12-08T22:13:11Z": {
+"content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
+"debug": true,
+"sfo_title": "vitals",
+"app_ver": "02.05",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.0/hometidy_ps3_v1.4.0.pkg|1532144|2026-12-07T13:40:40Z": {
+"content_id": "UP0001-HTDY00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "HomeTidy",
+"app_ver": "01.40",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/richard1222/PCStream-PS3/releases/download/v1.10/PCStream-PS3-v1.10.pkg|7079600|2026-11-26T19:27:07Z": {
+"content_id": "UP0001-STRM00003_00-STREAMPS3CLNT01",
+"debug": true,
+"sfo_title": "PCStream-PS3",
+"app_ver": "01.10",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/ricowp81/Salsa64/releases/download/v0.2.16/salsa64.pkg|4144144|2026-11-02T21:00:18Z": {
+"content_id": "UP0001-SLSA00064_00-0000000000000000",
+"debug": true,
+"sfo_title": "Salsa64",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/ricowp81/SalsaDS/releases/download/v0.0.5/salsads-v0.0.5-preview.pkg|2724016|2026-11-11T00:59:05Z": {
+"content_id": "UP0001-SLDS00009_00-0000000000000000",
+"debug": true,
+"sfo_title": "SalsaDS",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/ryanradder11/CELL-8/releases/download/v1.2.0/Cell-8.pkg|165312|2026-09-13T07:39:51Z": {
+"content_id": "UP0001-CELL80001_00-0000000000000000",
+"debug": true,
+"sfo_title": "Cell-8",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/spookyjbp/air-ps3-visualizer/releases/download/v1.0.0/air-ps3-visualizer-1.0.0.pkg|3384320|2026-11-16T21:36:43Z": {
+"content_id": "UP0001-AIRPLAY03_00-0000000000000000",
+"debug": true,
+"sfo_title": "AIR PS3 Visualizer",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/EDuke32-PS3/releases/download/1.2.1/eduke32-ps3-1.2.1.pkg|4262560|2026-11-29T22:49:29Z": {
+"content_id": "UP0001-DUKE3DPS3_00-0000000000000000",
+"debug": false,
+"sfo_title": "EDuke32",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/POSTAL-PS3/releases/download/1.0.1/postal-ps3-1.0.1.pkg|1437888|2026-12-06T20:18:31Z": {
+"content_id": "UP0001-POSTALPS3_00-0000000000000000",
+"debug": false,
+"sfo_title": "POSTAL",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg|6000512|2026-11-26T02:01:59Z": {
+"content_id": "UP0001-CRISPDOOM_00-0000000000000001",
+"debug": false,
+"sfo_title": "Crispy Doom",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/doom64-ps3/releases/download/v1.0/doom64-ps3-1.0.pkg|509264|2026-09-24T07:16:10Z": {
+"content_id": "UP0001-DOOM64CEL_00-0000000000000000",
+"debug": false,
+"sfo_title": "Doom 64",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/ecellwolf/releases/download/v1.1.1/ecellwolf-1.1.1.pkg|2477568|2026-12-06T20:16:28Z": {
+"content_id": "UP0001-ECWOLF001_00-0000000000000001",
+"debug": false,
+"sfo_title": "ECellWolf",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/ioRTCW-PS3/releases/download/v1.1.1/iortcw-ps3-1.1.1.pkg|1799584|2026-11-19T02:56:20Z": {
+"content_id": "UP0001-IORTCWPS3_00-0000000000000000",
+"debug": false,
+"sfo_title": "Return to Castle Wolfenstein",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/rott-ps3/releases/download/v1.1/rott-ps3-1.1.pkg|33291744|2026-10-26T08:35:40Z": {
+"content_id": "UP0001-RISETRIAD_00-0000000000000000",
+"debug": false,
+"sfo_title": "Rise of the Triad",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg|20813600|2026-10-28T13:41:28Z": {
+"content_id": "UP0001-TYRQ00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "TyrQuakeCell",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/stingziz0u/yamagiquake2-ps3/releases/download/v1.3/quake2ps3-1.3.pkg|1445744|2026-10-13T03:11:27Z": {
+"content_id": "UP0001-QUAKE2PS3_00-0000000000000000",
+"debug": false,
+"sfo_title": "Quake II",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/tbwcjw/ps3vecx/releases/download/v1.00/ps3vecX_01.00.pkg|1017568|2026-11-09T19:30:56Z": {
+"content_id": "UP0001-PS3VECX01_00-0000000000000000",
+"debug": true,
+"sfo_title": "ps3vecx",
+"app_ver": "01.00",
+"min_fw": "4.20",
+"icon": null
+},
+"https://github.com/theheroGAC/CPC4PS3/releases/download/1.00/CPC4PS3.pkg|2520528|2026-11-14T13:53:31Z": {
+"content_id": "UP0001-CPC4PS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "CPC4PS3",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/theheroGAC/MSX4PS3/releases/download/1.00/MSX4PS3.pkg|5657248|2026-11-01T06:59:49Z": {
+"content_id": "UP0001-FMSX00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "MSX4PS3 v1.00",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/theheroGAC/PCE4PS3/releases/download/1.03/PCE4PS3.pkg|6017520|2026-11-15T08:11:45Z": {
+"content_id": "UP0001-PCE4PS300_00-0000000000000000",
+"debug": true,
+"sfo_title": "PCE-PS3 by theheroGAC",
+"app_ver": "01.03",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/theheroGAC/SDLPoP-PS3/releases/download/1.00/SDLPoP.PS3.pkg|1671696|2026-11-14T21:02:28Z": {
+"content_id": "UP0001-SDLP30001_00-0000000000000000",
+"debug": true,
+"sfo_title": "SDLPoP PS3",
+"app_ver": "01.00",
+"min_fw": "3.40",
+"icon": null
+},
+"https://github.com/theheroGAC/VICE4PS3/releases/download/1.00/VICE4PS3.pkg|10035392|2026-11-07T21:00:00Z": {
+"content_id": "UP0001-VICEP3001_00-0000000000000000",
+"debug": true,
+"sfo_title": "VICE4PS3",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/theheroGAC/picodrive-PS3/releases/download/1.02-PS3/PicoDrive.pkg|4101456|2026-10-31T12:23:36Z": {
+"content_id": "UP0001-PICO00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PicoDrive",
+"app_ver": "01.02",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/tpolasek/extreme_tux_racer_ps3/releases/download/1.1.0/etr.pkg|44784976|2026-10-17T04:14:02Z": {
+"content_id": "UP0001-EXTR00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "Extreme Tux Racer",
+"app_ver": "01.10",
+"min_fw": "1.80",
+"icon": null
+},
+"https://github.com/vortigauntlet/Spotify-PS3/releases/download/v1.0.0/Spotify-PS3-5b4442a.pkg|4131040|2026-10-19T02:17:42Z": {
+"content_id": "UP0001-SPPS30000_00-0000000000000000",
+"debug": true,
+"sfo_title": "Spotify PS3",
+"app_ver": "03.22",
+"min_fw": "1.80",
+"icon": null
+}
+}

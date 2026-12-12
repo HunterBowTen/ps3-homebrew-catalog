@@ -1,0 +1,45 @@
+name: Catalog
+
+# Sync the upstream lists, resolve every source to its newest file, and commit the catalog.
+on:
+  schedule:
+    - cron: "17 */6 * * *"      # every 6 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["catalog/sources.json", "inbox/brewology/**", "tools/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: python -m unittest discover -s tests
+      - name: Sync upstream lists
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/sync.py || echo "::warning::sync had a failing upstream; see the log"
+      - name: Resolve latest releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/resolve.py
+      - name: Commit
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Catalog: $(python -c 'import json;d=json.load(open("catalog/index.json"));print(len(d["apps"]),"apps,",len(d["failed"]),"failed")')"
+          git push
