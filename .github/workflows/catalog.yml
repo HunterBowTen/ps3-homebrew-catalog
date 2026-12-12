@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["catalog/sources.json", "inbox/brewology/**", "tools/**"]
+    paths: ["catalog/sources.json", "inbox/brewology/**", "tools/**", ".github/workflows/catalog.yml"]
 
 permissions:
   contents: write
