@@ -69,4 +69,4 @@ python3 tools/resolve.py                   # or --only pkgi, --strict
 python3 -m unittest discover -s tests
 ```
 
-`tools/pkgfile.py` is copied from `pkg-manager-ps3/tools/homebrew-catalog.py`. With the PS3 keys in `~/.config/pkg-manager/keys.txt` (or `PKGM_KEYS_FILE`), the resolver can also read PARAM.SFO and the icon from retail-signed packages. Add `--icons DIR --icon-base-url URL` to export icons as cover pictures.
+`tools/pkgfile.py` is copied from `pkg-manager-ps3/tools/homebrew-catalog.py`. With the PS3 keys in `~/.config/pkg-manager/keys.txt` (or `PKGM_KEYS_FILE`), the resolver can also read PARAM.SFO and the icon from retail-signed packages. The workflow runs it with `--icons catalog/icons --icon-base-url <raw URL>`: each package's ICON0.PNG is saved as `catalog/icons/<title ID>.png` and listed as the entry's `cover_url`, which PKG Manager shows as the thumbnail. The Action has no PS3 keys, so icons of new retail-signed packages appear after a local run with the keys.

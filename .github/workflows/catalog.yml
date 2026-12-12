@@ -34,7 +34,7 @@ jobs:
       - name: Resolve latest releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python tools/resolve.py
+        run: python tools/resolve.py --icons catalog/icons --icon-base-url https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons
       - name: Commit
         run: |
           git config user.name "catalog-bot"
