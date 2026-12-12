@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:28:58+00:00",
+ "generated": "2026-12-12T05:33:47+00:00",
  "counts": {
   "pinned": 76,
   "mirror": 47,
@@ -35,6 +35,7 @@
    "published": "2026-03-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod212"
@@ -57,6 +58,7 @@
    "published": "2026-03-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod213"
@@ -79,6 +81,7 @@
    "published": "2026-04-24",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod211"
@@ -100,6 +103,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod116"
@@ -121,6 +125,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod115"
@@ -143,6 +148,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mod114"
@@ -163,6 +169,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod113"
@@ -183,6 +190,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod111"
@@ -203,6 +211,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod112"
@@ -223,6 +232,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod101"
@@ -243,6 +253,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod110"
@@ -263,6 +274,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod142"
@@ -283,6 +295,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod141"
@@ -304,6 +317,7 @@
    "published": "2026-04-12",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod14A"
@@ -325,6 +339,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod14B"
@@ -346,6 +361,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod14C"
@@ -366,6 +382,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod140"
@@ -386,6 +403,7 @@
    "published": "2025-01-24",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod130"
@@ -406,6 +424,7 @@
    "published": "2024-11-20",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod135"
@@ -426,6 +445,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod134"
@@ -446,6 +466,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod133"
@@ -466,6 +487,7 @@
    "published": "2024-11-20",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod132"
@@ -486,6 +508,7 @@
    "published": "2025-01-24",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod131"
@@ -507,6 +530,7 @@
    "published": "2025-06-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod136"
@@ -528,6 +552,7 @@
    "published": "2026-03-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod137",
@@ -550,6 +575,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod12C"
@@ -570,6 +596,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod121"
@@ -590,6 +617,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod122"
@@ -612,6 +640,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mod129"
@@ -632,6 +661,7 @@
    "published": "2025-04-20",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod12A"
@@ -652,6 +682,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod120"
@@ -672,6 +703,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod123"
@@ -692,6 +724,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod124"
@@ -712,6 +745,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod125"
@@ -732,6 +766,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod126"
@@ -752,6 +787,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod127"
@@ -772,6 +808,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod128"
@@ -792,6 +829,7 @@
    "published": "2024-11-05",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod102"
@@ -814,6 +852,7 @@
    "published": "2026-11-16",
    "notes_url": "https://github.com/spookyjbp/air-ps3-visualizer/releases/tag/v1.0.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:player013"
@@ -836,6 +875,7 @@
    "published": "2026-11-08",
    "notes_url": "https://github.com/MKWorldWide/ps3-airplay/releases/tag/v1.0.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -859,6 +899,7 @@
    "published": "2026-10-17",
    "notes_url": "https://github.com/bucanero/apollo-ps3/releases/tag/v2.4.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "name",
    "origins": [
     "pkg-manager",
@@ -881,6 +922,7 @@
    "published": "2025-02-23",
    "notes_url": "https://github.com/bucanero/ArtemisPS3/releases/tag/r6.4",
    "prerelease": false,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "webman:mgr022"
@@ -902,6 +944,7 @@
    "published": "2025-04-11",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp000"
@@ -923,6 +966,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:webapp005"
@@ -945,6 +989,7 @@
    "published": "2026-11-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:app022"
@@ -965,6 +1010,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb009"
@@ -987,6 +1033,7 @@
    "published": "2026-11-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:app031"
@@ -1009,6 +1056,7 @@
    "published": "2026-10-01",
    "notes_url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/tag/v1.1.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:mgr016"
@@ -1031,6 +1079,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/ryanradder11/CELL-8/releases/tag/v1.2.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1053,6 +1102,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu005"
@@ -1073,6 +1123,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb001"
@@ -1095,6 +1146,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:tool007"
@@ -1117,6 +1169,7 @@
    "published": "2026-11-14",
    "notes_url": "https://github.com/theheroGAC/CPC4PS3/releases/tag/1.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:emu018"
@@ -1139,6 +1192,7 @@
    "published": "2026-11-26",
    "notes_url": "https://github.com/stingziz0u/crispycell/releases/tag/1.6",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1161,6 +1215,7 @@
    "published": "2026-11-21",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:player004"
@@ -1182,6 +1237,7 @@
    "published": "2026-10-27",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod003"
@@ -1204,6 +1260,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr007"
@@ -1226,6 +1283,7 @@
    "published": "2026-11-18",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr008"
@@ -1248,6 +1306,7 @@
    "published": "2026-09-24",
    "notes_url": "https://github.com/stingziz0u/doom64-ps3/releases/tag/v1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1268,6 +1327,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb008"
@@ -1290,6 +1350,7 @@
    "published": "2026-12-06",
    "notes_url": "https://github.com/stingziz0u/ecellwolf/releases/tag/v1.1.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1312,6 +1373,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/stingziz0u/EDuke32-PS3/releases/tag/1.2.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1332,6 +1394,7 @@
    "published": "2024-08-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod006"
@@ -1354,6 +1417,7 @@
    "published": "2026-10-17",
    "notes_url": "https://github.com/tpolasek/extreme_tux_racer_ps3/releases/tag/1.1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1376,6 +1440,7 @@
    "published": "2026-10-25",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:tool001"
@@ -1398,6 +1463,7 @@
    "published": "2026-08-07",
    "notes_url": "https://github.com/cy33hc/ps3-ezremote-client/releases/tag/1.15",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1421,6 +1487,7 @@
    "published": "2026-08-04",
    "notes_url": "https://github.com/akinozgen/fallout1-ce-ps3/releases/tag/v0.1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1443,6 +1510,7 @@
    "published": "2026-11-21",
    "notes_url": "https://github.com/Cruyfford/PS3-FileManager/releases/tag/latest",
    "prerelease": false,
+   "console_only": true,
    "confidence": "name",
    "origins": [
     "webman:mgr011"
@@ -1465,6 +1533,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mgr012"
@@ -1487,6 +1556,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/jw-notes/FPKGiPLUS-PS3/releases/tag/v01.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:mgr024"
@@ -1507,6 +1577,7 @@
    "published": "2024-07-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod002"
@@ -1529,6 +1600,7 @@
    "published": "2026-11-26",
    "notes_url": "https://github.com/daedra000/hdd-atlas-ps3/releases/tag/v1.0.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:tool003"
@@ -1551,6 +1623,7 @@
    "published": "2026-12-07",
    "notes_url": "https://github.com/orenatobr/hometidy-ps3/releases/tag/v1.4.0",
    "prerelease": false,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1572,6 +1645,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb006"
@@ -1592,6 +1666,7 @@
    "published": "2024-04-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb005"
@@ -1612,6 +1687,7 @@
    "published": "2024-03-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mod00B"
@@ -1633,6 +1709,7 @@
    "published": "2025-06-17",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod001"
@@ -1655,6 +1732,7 @@
    "published": "2026-11-04",
    "notes_url": "https://github.com/Mayo1970/IoQuake3-PS3/releases/tag/2.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1677,6 +1755,7 @@
    "published": "2026-11-19",
    "notes_url": "https://github.com/stingziz0u/ioRTCW-PS3/releases/tag/v1.1.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1698,6 +1777,7 @@
    "published": "2024-02-27",
    "notes_url": "https://github.com/aldostools/IRISMAN/releases/tag/4.91",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "pkg-manager",
@@ -1721,6 +1801,7 @@
    "published": "2026-12-04",
    "notes_url": "https://github.com/jw-notes/JellyFin-PS3/releases/tag/v3.6.6",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1738,6 +1819,7 @@
    "title_id": "LICENSES0",
    "content_id": "PS3HFW-LICENSES0_00-0000000000000000",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:appLIC"
@@ -1755,6 +1837,7 @@
    "title_id": "NPIA00002",
    "content_id": "IP9100-NPIA00002_00-0000111122223333",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:appPSL"
@@ -1772,6 +1855,7 @@
    "title_id": "NPIA00002",
    "content_id": "IP9100-NPIA00002_00-0000111122223333",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:appPSU"
@@ -1794,6 +1878,7 @@
    "published": "2026-01-04",
    "notes_url": "https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/tag/v4.000",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -1815,6 +1900,7 @@
    "published": "2024-01-23",
    "notes_url": "https://github.com/Zarh/ManaGunZ/releases/tag/nightly",
    "prerelease": true,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1837,6 +1923,7 @@
    "published": "2024-01-23",
    "notes_url": "https://github.com/Zarh/ManaGunZ/releases/tag/nightly",
    "prerelease": true,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1860,6 +1947,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:player015"
@@ -1881,6 +1969,7 @@
    "published": "2025-01-02",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp010"
@@ -1903,6 +1992,7 @@
    "published": "2026-08-17",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:player005"
@@ -1925,6 +2015,7 @@
    "published": "2026-12-03",
    "notes_url": "https://github.com/Cruslan/PS3-Movian-Next/releases/tag/v1.1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -1948,6 +2039,7 @@
    "published": "2026-11-01",
    "notes_url": "https://github.com/theheroGAC/MSX4PS3/releases/tag/1.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:emu015"
@@ -1968,6 +2060,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb004"
@@ -1988,6 +2081,7 @@
    "published": "2024-03-21",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb003"
@@ -2009,6 +2103,7 @@
    "published": "2024-12-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mgr000"
@@ -2030,6 +2125,7 @@
    "published": "2025-01-11",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp011"
@@ -2052,6 +2148,7 @@
    "published": "2026-10-31",
    "notes_url": "https://github.com/daedra000/nzp-ps3/releases/tag/v2.0.2-preview",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -2074,6 +2171,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:player011"
@@ -2096,6 +2194,7 @@
    "published": "2026-11-01",
    "notes_url": "https://github.com/Mayo1970/NotDC-PS3/releases/tag/0.8.3",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:emu006"
@@ -2118,6 +2217,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu022"
@@ -2140,6 +2240,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:app021"
@@ -2162,6 +2263,7 @@
    "published": "2026-11-05",
    "notes_url": "https://github.com/kaspars1985/novuss-ps3/releases/tag/v1.2",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -2184,6 +2286,7 @@
    "published": "2026-12-04",
    "notes_url": "https://github.com/C2V4ZA/ORBIT/releases/tag/v1.5.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:app032"
@@ -2204,6 +2307,7 @@
    "published": "2024-08-19",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod005"
@@ -2224,6 +2328,7 @@
    "published": "2024-08-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod004"
@@ -2246,6 +2351,7 @@
    "published": "2026-11-26",
    "notes_url": "https://github.com/richard1222/PCStream-PS3/releases/tag/v1.10",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:mgr018"
@@ -2268,6 +2374,7 @@
    "published": "2026-11-15",
    "notes_url": "https://github.com/theheroGAC/PCE4PS3/releases/tag/1.03",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -2291,6 +2398,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu021"
@@ -2313,6 +2421,7 @@
    "published": "2026-10-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:emu014"
@@ -2335,6 +2444,7 @@
    "published": "2026-11-02",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu012"
@@ -2357,6 +2467,7 @@
    "published": "2026-10-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu013"
@@ -2379,6 +2490,7 @@
    "published": "2026-10-31",
    "notes_url": "https://github.com/theheroGAC/picodrive-PS3/releases/tag/1.02-PS3",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:emu008"
@@ -2401,6 +2513,7 @@
    "published": "2025-12-20",
    "notes_url": "https://github.com/bucanero/pkgi-ps3/releases/tag/v1.3.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:mgr023"
@@ -2423,6 +2536,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:player003"
@@ -2444,6 +2558,7 @@
    "published": "2025-04-18",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:appPSH"
@@ -2466,6 +2581,7 @@
    "published": "2026-10-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu010"
@@ -2488,6 +2604,7 @@
    "published": "2026-12-06",
    "notes_url": "https://github.com/stingziz0u/POSTAL-PS3/releases/tag/1.0.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -2508,6 +2625,7 @@
    "published": "2024-08-02",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:mod007"
@@ -2530,6 +2648,7 @@
    "published": "2026-10-29",
    "notes_url": "https://github.com/Calyps0man/ppsspp/releases/tag/ppsspp_for_ps3_0.2_313",
    "prerelease": false,
+   "console_only": false,
    "confidence": "known",
    "origins": [
     "webman:emu002"
@@ -2552,6 +2671,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "pkg-manager",
@@ -2575,6 +2695,7 @@
    "published": "2026-12-02",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr006"
@@ -2597,6 +2718,7 @@
    "published": "2026-11-18",
    "notes_url": "https://github.com/Tomi1451/ps3-dashboard/releases/tag/latest",
    "prerelease": true,
+   "console_only": false,
    "confidence": "name",
    "origins": [
     "webman:mgr005"
@@ -2619,6 +2741,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:app003"
@@ -2641,6 +2764,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:app002"
@@ -2662,6 +2786,7 @@
    "published": "2024-11-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:app006"
@@ -2684,6 +2809,7 @@
    "published": "2026-10-29",
    "notes_url": "https://github.com/lucasdaddiego/ps3-health/releases/tag/v2.4.0",
    "prerelease": false,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -2707,6 +2833,7 @@
    "published": "2026-12-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr034"
@@ -2729,6 +2856,7 @@
    "published": "2026-04-30",
    "notes_url": "https://github.com/Ganitzsh/ps3-savesync/releases/tag/v0.1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -2750,6 +2878,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp002"
@@ -2772,6 +2901,7 @@
    "published": "2026-12-02",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:app023"
@@ -2793,6 +2923,7 @@
    "published": "2020-08-03",
    "notes_url": "https://github.com/bucanero/ps3loadx/releases/tag/v1.2",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -2815,6 +2946,7 @@
    "published": "2026-12-10",
    "notes_url": "https://github.com/akram-vzx/ps3mio/releases/tag/v0.9.6",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:player007"
@@ -2837,6 +2969,7 @@
    "published": "2026-11-09",
    "notes_url": "https://github.com/tbwcjw/ps3vecx/releases/tag/v1.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager",
@@ -2859,6 +2992,7 @@
    "published": "2025-01-11",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp003"
@@ -2880,6 +3014,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp004"
@@ -2900,6 +3035,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb007"
@@ -2920,6 +3056,7 @@
    "published": "2023-10-12",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mod00A"
@@ -2942,6 +3079,7 @@
    "published": "2026-10-30",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu011"
@@ -2964,6 +3102,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:app004"
@@ -2986,6 +3125,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:app005"
@@ -3007,6 +3147,7 @@
    "published": "2024-11-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:app007"
@@ -3028,6 +3169,7 @@
    "published": "2024-11-09",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/1.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:app03D"
@@ -3050,6 +3192,7 @@
    "published": "2026-11-10",
    "notes_url": "https://github.com/bjornwiberg/psx-ripper/releases/tag/v1.4.4",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -3072,6 +3215,7 @@
    "published": "2026-11-11",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu020"
@@ -3094,6 +3238,7 @@
    "published": "2026-11-14",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:emu019"
@@ -3117,6 +3262,7 @@
    "published": "2026-12-02",
    "notes_url": "https://github.com/Tha14/qDNSm/releases/tag/v1.5.2",
    "prerelease": false,
+   "console_only": true,
    "confidence": "exact",
    "origins": [
     "webman:tool002"
@@ -3138,6 +3284,7 @@
    "published": "2025-01-11",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp001"
@@ -3160,6 +3307,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:player010"
@@ -3182,6 +3330,7 @@
    "published": "2026-11-02",
    "notes_url": "https://github.com/daedra000/Resonant-PS3/releases/tag/v1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -3204,6 +3353,7 @@
    "published": "2024-11-17",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu000"
@@ -3225,6 +3375,7 @@
    "published": "2026-10-19",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu001"
@@ -3247,6 +3398,7 @@
    "published": "2026-10-27",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": false,
    "confidence": "own",
    "origins": [
     "webman:webapp012"
@@ -3269,6 +3421,7 @@
    "published": "2026-11-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr003"
@@ -3291,6 +3444,7 @@
    "published": "2026-10-26",
    "notes_url": "https://github.com/stingziz0u/rott-ps3/releases/tag/v1.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -3313,6 +3467,7 @@
    "published": "2026-10-28",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp00B"
@@ -3335,6 +3490,7 @@
    "published": "2026-10-28",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp00A"
@@ -3357,6 +3513,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mgr032"
@@ -3379,6 +3536,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mgr033"
@@ -3401,6 +3559,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr026"
@@ -3423,6 +3582,7 @@
    "published": "2026-11-02",
    "notes_url": "https://github.com/ricowp81/Salsa64/releases/tag/v0.2.16",
    "prerelease": false,
+   "console_only": false,
    "confidence": "name",
    "origins": [
     "webman:emu004"
@@ -3445,6 +3605,7 @@
    "published": "2026-11-11",
    "notes_url": "https://github.com/ricowp81/SalsaDS/releases/tag/v0.0.5",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -3467,6 +3628,7 @@
    "published": "2026-10-16",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:emu007"
@@ -3489,6 +3651,7 @@
    "published": "2026-11-14",
    "notes_url": "https://github.com/theheroGAC/SDLPoP-PS3/releases/tag/1.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -3510,6 +3673,7 @@
    "published": "2024-12-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:mgr014"
@@ -3532,6 +3696,7 @@
    "published": "2026-11-19",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr004"
@@ -3554,6 +3719,7 @@
    "published": "2026-10-19",
    "notes_url": "https://github.com/vortigauntlet/Spotify-PS3/releases/tag/v1.0.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:player009"
@@ -3575,6 +3741,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp009"
@@ -3597,6 +3764,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:mgr025"
@@ -3619,6 +3787,7 @@
    "published": "2026-12-04",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:player000"
@@ -3641,6 +3810,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": false,
    "confidence": "guess",
    "origins": [
     "webman:mgr017"
@@ -3663,6 +3833,7 @@
    "published": "2026-11-29",
    "notes_url": "https://github.com/TheErsysEnding/TEE-Vanced-PS3/releases/tag/v4.0.0",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "webman:player002"
@@ -3685,6 +3856,7 @@
    "published": "2026-09-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
+   "console_only": true,
    "confidence": "none",
    "origins": [
     "webman:tool006"
@@ -3707,6 +3879,7 @@
    "published": "2026-10-28",
    "notes_url": "https://github.com/stingziz0u/tyrquakecell/releases/tag/v1.6.1",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -3728,6 +3901,7 @@
    "published": "2026-10-23",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
    "prerelease": false,
+   "console_only": false,
    "confidence": "none",
    "origins": [
     "webman:emu009"
@@ -3749,6 +3923,7 @@
    "published": "2022-05-17",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb010"
@@ -3770,6 +3945,7 @@
    "published": "2024-06-01",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb011"
@@ -3792,6 +3968,7 @@
    "published": "2026-11-07",
    "notes_url": "https://github.com/theheroGAC/VICE4PS3/releases/tag/1.00",
    "prerelease": false,
+   "console_only": false,
    "confidence": "exact",
    "origins": [
     "pkg-manager",
@@ -3815,6 +3992,7 @@
    "published": "2026-12-08",
    "notes_url": "https://github.com/nyirsh/vitals/releases/tag/2.5",
    "prerelease": false,
+   "console_only": true,
    "confidence": "curated",
    "origins": [
     "pkg-manager"
@@ -3836,6 +4014,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp006"
@@ -3857,6 +4036,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp008"
@@ -3879,6 +4059,7 @@
    "published": "2026-10-10",
    "notes_url": "https://github.com/aldostools/webMAN-MOD/releases/tag/1.47.50",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "pkg-manager",
@@ -3901,6 +4082,7 @@
    "published": "2024-05-26",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Launchers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:app101"
@@ -3922,6 +4104,7 @@
    "published": "2025-01-03",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/WebApps",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:webapp007"
@@ -3942,6 +4125,7 @@
    "published": "2022-05-13",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/XMB_Randomizers",
    "prerelease": false,
+   "console_only": true,
    "confidence": "own",
    "origins": [
     "webman:xmb002"
@@ -3964,6 +4148,7 @@
    "published": "2026-10-13",
    "notes_url": "https://github.com/stingziz0u/yamagiquake2-ps3/releases/tag/v1.3",
    "prerelease": false,
+   "console_only": false,
    "confidence": "curated",
    "origins": [
     "pkg-manager"

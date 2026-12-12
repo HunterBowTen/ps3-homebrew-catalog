@@ -12,6 +12,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "0d23cf2c0a7845e0c046ab8e314fdbc852d2c111fd2e1fdfdaca73f3ed0776d2",
       "release_date": "2026-03-30"
@@ -28,6 +29,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "9a3ba68a6c4e8da4e115f8d177881f0dd8445618fbf8b0647b9dd322dcbbfbb7",
       "release_date": "2026-03-30"
@@ -44,6 +46,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.02",
       "sha256": "e1ffb15eabd74ffad367562bee3e83498a7dddf5ace49a2ea8774e6a5e29d4c5",
       "release_date": "2026-04-24"
@@ -58,6 +61,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "dd943ee47c9f5d66b579916d1fca0e41671a84e58dae5b5fee6c01ee804b2239",
       "release_date": "2026-10-25"
     },
@@ -71,6 +75,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "4cf7637d1025103e5a7d066f54d53b84d07d7beabb4deb4581a796c6fb58bfe7",
       "release_date": "2026-10-25"
     },
@@ -86,6 +91,7 @@
       "developer": "orenatobr",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "02.28",
       "sha256": "53fffec35b0b8ea5979c5038a4dae387eb4a7963bfc567b1464c3567acb5a5f9",
       "release_date": "2026-12-09"
@@ -100,6 +106,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_netemu_nearest-req_dev_blind_enabled.pkg": {
@@ -112,6 +119,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_netemu_no_dither-req_dev_blind_enabled.pkg": {
@@ -124,6 +132,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_default_ps1_emus_cfw_evilnat-req_dev_blind_enabled.pkg": {
@@ -136,6 +145,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps1_automatic_GTE_widescreen_patches-req_dev_blind_enabled.pkg": {
@@ -148,6 +158,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_z_all_strings-req_dev_blind_enabled.pkg": {
@@ -160,6 +171,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emu_v1_temperature_display-req_dev_blind_enabled.pkg": {
@@ -172,6 +184,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20260412-req_dev_blind_enabled.pkg": {
@@ -184,6 +197,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "6c066c506c0a49c93ce48ef570e544998f1f7d1181df3a2b3f20505a0acd0e17",
       "release_date": "2026-04-12"
     },
@@ -197,6 +211,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "cce168024e785991614b0a15684ceff1b4951ab354ca1b95057e482c1591efe2",
       "release_date": "2026-10-25"
     },
@@ -210,6 +225,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "01c6f313007cde019de507fe59262a3ed2cef79f1c9bec9aaacfefd861279b0c",
       "release_date": "2026-10-25"
     },
@@ -223,6 +239,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg": {
@@ -235,6 +252,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2025-01-24"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_custom_configs-req_dev_blind_enabled.pkg": {
@@ -247,6 +265,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-20"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_fps_counter%2Bcombo_square_select-req_dev_blind_enabled.pkg": {
@@ -259,6 +278,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v1_temperature_display%2Bx_modules%2Bcustom_configs%2Bextended_config_table-req_dev_blind_enabled.pkg": {
@@ -271,6 +291,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v2_fps_counter%2Btemperature_display%2Bx_modules%2Bcustom_configs%2Bextended_config_table-req_dev_blind_enabled.pkg": {
@@ -283,6 +304,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-20"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_v3-req_dev_blind_enabled.pkg": {
@@ -295,6 +317,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2025-01-24"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_fan_control-req_dev_blind_enabled.pkg": {
@@ -307,6 +330,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "c602e890d1a4018dde1710376eb9393659f8706882c0b7e7e902610bcce645ba",
       "release_date": "2025-06-29"
     },
@@ -320,6 +344,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "7c968af6a08a7f08bcb4f68505f64b20f89df9ed751609037c3b31c5b2350504",
       "release_date": "2026-03-29"
     },
@@ -333,6 +358,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "cbcaf14fc7bfe5b3304a906cb1d0d3677d95ac1e9bce13e056829560a316c100",
       "release_date": "2026-10-25"
     },
@@ -346,6 +372,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_default_dbg-req_dev_blind_enabled.pkg": {
@@ -358,6 +385,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/ps2_netemu_patcher_by_orenatobr.pkg": {
@@ -372,6 +400,7 @@
       "developer": "orenatobr",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "02.16",
       "sha256": "c1b14815eea4538ba4f5b7136e3e32bf20a08269dfec6edc401de971d40e94d6",
       "release_date": "2026-12-09"
@@ -386,6 +415,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2025-04-20"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_fps_counter%2Bmenu_combo%2BEE_overclocking%2Bpartial_antiblur%2Bx_modules-req_dev_blind_enabled.pkg": {
@@ -398,6 +428,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_hdd-req_dev_blind_enabled.pkg": {
@@ -410,6 +441,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_hdd_dbg-req_dev_blind_enabled.pkg": {
@@ -422,6 +454,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_memory-req_dev_blind_enabled.pkg": {
@@ -434,6 +467,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_memory_dbg-req_dev_blind_enabled.pkg": {
@@ -446,6 +480,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_temp-req_dev_blind_enabled.pkg": {
@@ -458,6 +493,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_netemu_temp_dbg-req_dev_blind_enabled.pkg": {
@@ -470,6 +506,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_default_ps2_emus_cfw_evilnat-req_dev_blind_enabled.pkg": {
@@ -482,6 +519,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-11-05"
     },
     "https://github.com/spookyjbp/air-ps3-visualizer/releases/download/v1.0.0/air-ps3-visualizer-1.0.0.pkg": {
@@ -547,6 +585,7 @@
       "developer": "bucanero",
       "metadata_source": "https://github.com/bucanero/ArtemisPS3",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "00.64",
       "release_date": "2025-02-23"
     },
@@ -562,6 +601,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-04-11"
     },
@@ -605,6 +645,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/CELL.pkg": {
@@ -682,6 +723,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/ControllerTester.pkg": {
@@ -758,6 +800,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "20a9ab2afc2674b48330ee4402319f3d66ccee14d1ee724b9579daf8ff30cbeb",
       "release_date": "2026-10-27"
     },
@@ -818,6 +861,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/stingziz0u/ecellwolf/releases/download/v1.1.1/ecellwolf-1.1.1.pkg": {
@@ -864,6 +908,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-08-03"
     },
     "https://github.com/tpolasek/extreme_tux_racer_ps3/releases/download/1.1.0/etr.pkg": {
@@ -894,6 +939,7 @@
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "4.20",
+      "console_only": true,
       "app_ver": "01.02",
       "sha256": "4664433e3fd3563ca3ad642f3a98db7cc500e1d417bd1c4a98549bbf9a99b1de",
       "release_date": "2026-10-25"
@@ -944,6 +990,7 @@
       "developer": "CRUYFFORD7",
       "metadata_source": "https://github.com/Cruyfford/PS3-FileManager",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "91081028ff1d24547475a048325ac54770a2754af794db013d0f070962b6ecd2",
       "release_date": "2026-11-21"
@@ -960,6 +1007,7 @@
       "developer": "mohasi",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "4.75",
+      "console_only": true,
       "app_ver": "01.91",
       "sha256": "f099fe0efe8a5d10d29c32eef72fc4190d6e7765ea705ad33d77618ab06946c3",
       "release_date": "2026-09-13"
@@ -991,6 +1039,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-07-29"
     },
     "https://github.com/daedra000/hdd-atlas-ps3/releases/download/v1.0.1/HDDAtlas-v1.0.1.pkg": {
@@ -1023,6 +1072,7 @@
       "developer": "orenatobr",
       "metadata_source": "https://github.com/orenatobr/hometidy-ps3",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.40",
       "sha256": "bc17f02e78b3879ad569c1a9d92684de24d029022ffc273263c144cd4304e253",
       "release_date": "2026-12-07"
@@ -1037,6 +1087,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_impose_for_4.89-4.91.pkg": {
@@ -1049,6 +1100,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-04-01"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/install_ps3-updatelist.txt.pkg": {
@@ -1060,6 +1112,7 @@
       "size": 2352,
       "homebrew_category": "Other",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-03-01"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/webMAN_LaunchPad_491_req_dev_blind_enabled.pkg": {
@@ -1072,6 +1125,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "sha256": "e31ee0f87f4436911c0e90e4ddfb4fce6a28e755852250e2942d941974402b4d",
       "release_date": "2025-06-17"
     },
@@ -1122,6 +1176,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/IRISMAN",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "04.91",
       "release_date": "2024-02-27"
     },
@@ -1205,6 +1260,7 @@
       "developer": "Zarh",
       "metadata_source": "https://github.com/Zarh/ManaGunZ",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-01-23"
     },
@@ -1221,6 +1277,7 @@
       "developer": "zar",
       "metadata_source": "https://github.com/Zarh/ManaGunZ",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-01-23"
     },
@@ -1251,6 +1308,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-02"
     },
@@ -1313,6 +1371,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled_for_4.89-4.91.pkg": {
@@ -1325,6 +1384,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-03-21"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/multiMAN.pkg": {
@@ -1338,6 +1398,7 @@
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "04.75",
       "release_date": "2024-12-01"
     },
@@ -1353,6 +1414,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-11"
     },
@@ -1478,6 +1540,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-08-19"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/4.91.2_Evilnat_Package_Manager_MOD_with_external_bubbles_99download_req_dev_blind_enabled.pkg": {
@@ -1490,6 +1553,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-08-03"
     },
     "https://github.com/richard1222/PCStream-PS3/releases/download/v1.10/PCStream-PS3-v1.10.pkg": {
@@ -1650,6 +1714,7 @@
       "homebrew_category": "Other",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.88",
       "release_date": "2025-04-18"
     },
@@ -1696,6 +1761,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2024-08-02"
     },
     "https://github.com/Calyps0man/ppsspp/releases/download/ppsspp_for_ps3_0.2_313/PPSSPP_PS3_build_313_HEN-experimental.pkg": {
@@ -1725,6 +1791,7 @@
       "description": "Scans NTFS and exFAT USB drives and prepares their game ISOs so webMAN MOD can list and mount them.",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
+      "console_only": true,
       "app_ver": "01.33",
       "sha256": "76ea45ead6e94f1e2569d9ec904fa330dc65971a926253818b531766743a2b3c",
       "release_date": "2026-10-10"
@@ -1773,6 +1840,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
       "min_fw": "3.40",
+      "console_only": true,
       "sha256": "f052e88d09f59d4739a85924fe6c377f3f412b20dcd80cd576dfa9fb389640e6",
       "release_date": "2026-10-10"
     },
@@ -1788,6 +1856,7 @@
       "description": "Extended services for PS3 console (web server, ftp server, netiso, ntfs, ps3mapi, etc.)",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
+      "console_only": true,
       "sha256": "67616699892f92a7cab372efc2f1bcdc2d352c2cad8bbf68bbbfcd7e0f443e92",
       "release_date": "2026-10-10"
     },
@@ -1818,6 +1887,7 @@
       "developer": "lucasdaddiego",
       "metadata_source": "https://github.com/lucasdaddiego/ps3-health",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "02.40",
       "sha256": "a17621258b3c4245f408c48befafb61a1a487178529d54c784025c130f58dc6c",
       "release_date": "2026-10-29"
@@ -1866,6 +1936,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -1946,6 +2017,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-11"
     },
@@ -1961,6 +2033,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -1974,6 +2047,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/install_custom_npsignin_plugin.pkg": {
@@ -1985,6 +2059,7 @@
       "size": 53568,
       "homebrew_category": "Other",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2023-10-12"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/psnes.pkg": {
@@ -2016,6 +2091,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
       "min_fw": "3.10",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "3767d6849ddb3bbd1223998d9636e0aaff1e7b89fa24fd3efed4fc1fca00618a",
       "release_date": "2026-10-10"
@@ -2033,6 +2109,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
       "min_fw": "3.10",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "58c59e0d40594f98e7f63a4b0257619b085e59a6a9fff480ac9b39cb41a49618",
       "release_date": "2026-10-10"
@@ -2127,6 +2204,7 @@
       "developer": "Tha14",
       "metadata_source": "https://github.com/Tha14/qDNSm",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "5d27bc2fa854a9a1b3ab76a1b0b33d11b3f8ca3813fe872c28e546787bc64e1a",
       "release_date": "2026-12-02"
@@ -2143,6 +2221,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-11"
     },
@@ -2265,6 +2344,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "ba82da8ba009520f14e9e6a7df210b5a0f92832dc9db56f50b186b7299ee505a",
       "release_date": "2026-10-28"
@@ -2281,6 +2361,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "c7c9131b4f6a0484530ae376f6fd2803d83cbdb38c3ec6c84d3512a95942371e",
       "release_date": "2026-10-28"
@@ -2296,6 +2377,7 @@
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "65363cfb64b667464ff7bdb1450de9813f44208d2bba3cf9da695de47379cf7b",
       "release_date": "2026-11-29"
@@ -2311,6 +2393,7 @@
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "5bcba425ab83fc57cc52c05daa10dd677fa231841df36c536a2b553907e608eb",
       "release_date": "2026-11-29"
@@ -2405,6 +2488,7 @@
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-12-01"
     },
@@ -2452,6 +2536,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -2530,6 +2615,7 @@
       "developer": "mohasi",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "4.75",
+      "console_only": true,
       "app_ver": "01.91",
       "sha256": "56a53f9094e6a951152c65d27a0a6fb70540b65740980789cc4166c341925dc7",
       "release_date": "2026-09-13"
@@ -2576,6 +2662,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2022-05-17"
     },
@@ -2591,6 +2678,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "4.89",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-06-01"
     },
@@ -2624,6 +2712,7 @@
       "developer": "nyirsh",
       "metadata_source": "https://github.com/nyirsh/vitals",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "02.05",
       "sha256": "731a3d7ed8212e32bb6f135527d622c6eb17d3bbe445aad0df130f0768d1e1b8",
       "release_date": "2026-12-08"
@@ -2640,6 +2729,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -2655,6 +2745,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -2671,6 +2762,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/webMAN-MOD",
       "min_fw": "3.40",
+      "console_only": true,
       "app_ver": "01.00",
       "sha256": "ffffa4b5356fbdcc9a737011a553793557edf0282e854cb85c961b5eff48a7a8",
       "release_date": "2026-10-10"
@@ -2687,6 +2779,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-05-26"
     },
@@ -2702,6 +2795,7 @@
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
+      "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03"
     },
@@ -2715,6 +2809,7 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
       "release_date": "2022-05-13"
     },
     "https://github.com/stingziz0u/yamagiquake2-ps3/releases/download/v1.3/quake2ps3-1.3.pkg": {

@@ -22,7 +22,7 @@ import re
 import sys
 
 import pkgfile
-from catalog_lib import CATALOG, CATEGORIES, SOURCES, load_sources
+from catalog_lib import CATALOG, CATEGORIES, SOURCES, console_only, load_sources
 
 GH_DOWNLOAD = re.compile(r"^https://github\.com/([^/]+/[^/]+)/releases/download/([^/]+)/([^/?#]+)$")
 CACHE = os.path.join(CATALOG, "cache.json")
@@ -215,6 +215,8 @@ def build(src, r, icons_dir, icon_base_url):
     }
     if meta.get("min_fw"):
         entry["min_fw"] = meta["min_fw"]
+    if console_only(src):
+        entry["console_only"] = True            # PKG Manager greys it out in RPCS3
     if meta.get("app_ver"):
         entry["app_ver"] = meta["app_ver"]      # PARAM.SFO APP_VER: what PKG Manager compares with the installed copy
     if facts["sha256"]:
@@ -229,7 +231,7 @@ def build(src, r, icons_dir, icon_base_url):
               "url": facts["url"], "size": facts["size"], "sha256": facts["sha256"] or None,
               "title_id": title_id, "content_id": content_id, "published": facts["published"][:10] or None,
               "notes_url": facts["notes_url"] or None, "prerelease": facts.get("prerelease", False),
-              "confidence": src.get("confidence"), "origins": src.get("origins", []), "problem": problem}
+              "console_only": console_only(src), "confidence": src.get("confidence"), "origins": src.get("origins", []), "problem": problem}
     return facts["url"], entry, {k: v for k, v in detail.items() if v not in (None, "", [])}
 
 

@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 
 import re  # noqa: E402
 
-from catalog_lib import asset_pattern, find_source, norm_name  # noqa: E402
+from catalog_lib import asset_pattern, console_only, find_source, norm_name  # noqa: E402
 from resolve import tag_version  # noqa: E402
 from sync import parse_brewology, parse_wm_apps, sync_webman  # noqa: E402
 
@@ -66,6 +66,19 @@ class Matching(unittest.TestCase):
                    {"id": "fm", "name": "File Manager", "github": {"repo": "Zarh/ManaGunZ", "asset": "^FileManager_"}}]
         self.assertEqual(find_source(sources, repo="zarh/managunz", asset="FileManager_v1.pkg")["id"], "fm")
         self.assertIsNone(find_source(sources, repo="Zarh/Other"))
+
+
+class ConsoleOnly(unittest.TestCase):
+    def test_rule_and_overrides(self):
+        self.assertTrue(console_only({"name": "VSH fix", "origins": ["webman:mod012"]}))
+        self.assertTrue(console_only({"name": "Randomizer", "origins": ["webman:xmb003"]}))
+        self.assertTrue(console_only({"name": "Tool", "url": "https://x/install_boot_plugins.txt.pkg"}))
+        self.assertTrue(console_only({"name": "Saber Plugins"}))
+        self.assertTrue(console_only({"name": "Reload XMB"}))
+        self.assertFalse(console_only({"name": "PKGi", "origins": ["webman:mgr023"], "url": "https://x/pkgi-ps3.pkg"}))
+        self.assertFalse(console_only({"name": "Doom", "github": {"repo": "a/b", "asset": "^doom-xmb-free\\.pkg$"},
+                                       "console_only": False}))
+        self.assertTrue(console_only({"name": "IRISMAN", "console_only": True}))
 
 
 class WebMan(unittest.TestCase):

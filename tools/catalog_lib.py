@@ -21,6 +21,22 @@ BREWOLOGY_CATEGORY = {"apps": "Utilities", "utilitiesapplication": "Utilities", 
                       "dev": "Utilities"}
 
 
+CONSOLE_ONLY_ORIGIN = re.compile(r"^webman:(mod|xmb)\d")
+CONSOLE_ONLY_NAME = re.compile(r"(?i)req_dev_blind|(^|[/_\-])install_|\bcfw\b|evilnat|rebug|plugins?\b|\bxmb\b")
+
+
+def console_only(source):
+    """True for packages that need a real PS3 (firmware mods, plugins, XMB tweaks): RPCS3 cannot run them.
+    An explicit "console_only" in the source wins over the rule, so false marks a rule hit that does work."""
+    if "console_only" in source:
+        return bool(source["console_only"])
+    if any(CONSOLE_ONLY_ORIGIN.match(o) for o in source.get("origins", [])):
+        return True
+    text = " ".join([source.get("name", ""), (source.get("url") or "").rsplit("/", 1)[-1],
+                     (source.get("github") or {}).get("asset", "")])
+    return bool(CONSOLE_ONLY_NAME.search(text))
+
+
 def load_sources(path=SOURCES):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
