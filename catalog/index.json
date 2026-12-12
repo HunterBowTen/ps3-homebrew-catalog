@@ -1,23 +1,41 @@
 {
- "generated": "2026-12-12T22:21:03+00:00",
+ "generated": "2026-12-12T23:02:45+00:00",
  "counts": {
-  "author": 80,
+  "author": 134,
   "pinned": 34,
-  "mirror": 26
+  "mirror": 25
  },
  "failed": [
   {
-   "id": "tee-witch-ps3",
-   "name": "TEE Witch PS3",
-   "problem": "TEE-Witch-PS3.pkg is gone from aldostools/Resources Addons and its other releases"
-  },
-  {
-   "id": "tee-benchmark",
+   "id": "tee-benchmark-2",
    "name": "TEE Benchmark",
    "problem": "TEE-PS3-Benchmark.pkg is gone from aldostools/Resources Addons and its other releases"
   }
  ],
  "apps": [
+  {
+   "id": "2-ship-2-harkinian",
+   "name": "2 Ship 2 Harkinian",
+   "category": "Games",
+   "version": "1.01",
+   "via": "author",
+   "repo": "theheroGAC/2ship2harkinian",
+   "tag": "1.01",
+   "file": "2Ship2Harkinian-PS3.pkg",
+   "url": "https://github.com/theheroGAC/2ship2harkinian/releases/download/1.01/2Ship2Harkinian-PS3.pkg",
+   "size": 12996080,
+   "sha256": "cc8953d86c7e8d31ec7e071fd3e07eed98c435d419cb0a326664907b700db85f",
+   "title_id": "SH2HPS300",
+   "content_id": "UP0001-SH2HPS300_00-0000000000000000",
+   "published": "2026-12-04",
+   "notes_url": "https://github.com/theheroGAC/2ship2harkinian/releases/tag/1.01",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:2ship2harkinian"
+   ]
+  },
   {
    "id": "ps1-netemu-install-ps1-netemu-patcher",
    "name": "[PS1 NETEMU] Install ps1_netemu patcher by orenatobr",
@@ -44,7 +62,7 @@
   {
    "id": "ps2-gxemu-install-ps2-gxemu-configs-only",
    "name": "[PS2 GXEMU] Install ps2_gxemu configs only",
-   "category": "Other",
+   "category": "Emulators",
    "via": "pinned",
    "repo": "aldostools/Resources",
    "tag": "MODS",
@@ -105,7 +123,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player013"
+    "webman:player013",
+    "brewology:air-ps3-visualizer"
    ]
   },
   {
@@ -129,7 +148,30 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:player012"
+    "webman:player012",
+    "brewology:air-ps3"
+   ]
+  },
+  {
+   "id": "ansi-view",
+   "name": "ANSi View",
+   "category": "Utilities",
+   "version": "0.5.0",
+   "via": "author",
+   "repo": "bucanero/ansiview-ps3",
+   "tag": "v0.5.0",
+   "file": "ansiview-ps3.pkg",
+   "url": "https://github.com/bucanero/ansiview-ps3/releases/download/v0.5.0/ansiview-ps3.pkg",
+   "size": 4356032,
+   "title_id": "NP0ANSIVW",
+   "content_id": "UP0001-NP0ANSIVW_00-0000000000000000",
+   "published": "2020-05-16",
+   "notes_url": "https://github.com/bucanero/ansiview-ps3/releases/tag/v0.5.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:ansi-view"
    ]
   },
   {
@@ -153,7 +195,8 @@
    "confidence": "name",
    "origins": [
     "pkg-manager",
-    "webman:mgr021"
+    "webman:mgr021",
+    "brewology:apollo-save-tool"
    ]
   },
   {
@@ -175,7 +218,31 @@
    "console_only": true,
    "confidence": "exact",
    "origins": [
-    "webman:mgr022"
+    "webman:mgr022",
+    "brewology:artemisps3"
+   ]
+  },
+  {
+   "id": "atari4ps3",
+   "name": "Atari4PS3",
+   "category": "Emulators",
+   "version": "1.0.1",
+   "via": "author",
+   "repo": "richard1222/Atari4PS3",
+   "tag": "v1.0.1",
+   "file": "Atari4PS3-v1.0.1.pkg",
+   "url": "https://github.com/richard1222/Atari4PS3/releases/download/v1.0.1/Atari4PS3-v1.0.1.pkg",
+   "size": 14136528,
+   "sha256": "ab6b4a975058e46ddfb162c3bd89925bbf6d4cf916110253f51566612890767b",
+   "title_id": "ATAR00001",
+   "content_id": "UP0001-ATAR00001_00-0000000000000000",
+   "published": "2026-11-14",
+   "notes_url": "https://github.com/richard1222/Atari4PS3/releases/tag/v1.0.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:atari4ps3"
    ]
   },
   {
@@ -201,9 +268,100 @@
    ]
   },
   {
+   "id": "avatar-chat",
+   "name": "Avatar Chat",
+   "category": "Utilities",
+   "version": "0.3.0-alpha.2",
+   "via": "author",
+   "repo": "hmderdoc/avatar_chat_ps3",
+   "tag": "v0.3.0-alpha.2",
+   "file": "avatar_chat_ps3_v0.3.0-alpha.2.pkg",
+   "url": "https://github.com/hmderdoc/avatar_chat_ps3/releases/download/v0.3.0-alpha.2/avatar_chat_ps3_v0.3.0-alpha.2.pkg",
+   "size": 933104,
+   "sha256": "810a6324b2fe6d4d1977c89b5a5c1049a38c29c3e70652d80231649836b83303",
+   "title_id": "AVCH00001",
+   "content_id": "UP0001-AVCH00001_00-0000000000000000",
+   "published": "2026-11-03",
+   "notes_url": "https://github.com/hmderdoc/avatar_chat_ps3/releases/tag/v0.3.0-alpha.2",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:avatar-chat"
+   ]
+  },
+  {
+   "id": "barulandia",
+   "name": "Barulandia",
+   "category": "Games",
+   "version": "3",
+   "via": "author",
+   "repo": "jmgk77/BARULANDIA.PS3",
+   "tag": "v3",
+   "file": "BARULANDIA.PS3.pkg",
+   "url": "https://github.com/jmgk77/BARULANDIA.PS3/releases/download/v3/BARULANDIA.PS3.pkg",
+   "size": 4039872,
+   "title_id": "SDL20BARU",
+   "content_id": "UP0001-SDL20BARU_00-0000000000000000",
+   "published": "2020-11-15",
+   "notes_url": "https://github.com/jmgk77/BARULANDIA.PS3/releases/tag/v3",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:barulandia"
+   ]
+  },
+  {
+   "id": "bibilabu",
+   "name": "bibilabu",
+   "category": "Utilities",
+   "version": "1.0.1beta",
+   "via": "author",
+   "repo": "Kur1oR3iko/bibilabu",
+   "tag": "v1.0.1beta",
+   "file": "bibilabu-PS3-1.0.1beta-fw3.55.pkg",
+   "url": "https://github.com/Kur1oR3iko/bibilabu/releases/download/v1.0.1beta/bibilabu-PS3-1.0.1beta-fw3.55.pkg",
+   "size": 10419104,
+   "sha256": "702300713bc06bb9105b64a3508c53f71de81054de0b3bea972f67e8955e7afe",
+   "title_id": "WILIPRB01",
+   "content_id": "UP0001-WILIPRB01_00-0000000000000000",
+   "published": "2026-11-17",
+   "notes_url": "https://github.com/Kur1oR3iko/bibilabu/releases/tag/v1.0.1beta",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:bibilabu"
+   ]
+  },
+  {
+   "id": "bootgallery",
+   "name": "BootGallery",
+   "category": "Utilities",
+   "version": "1.00",
+   "via": "author",
+   "repo": "richard1222/BootGallery",
+   "tag": "v1.00",
+   "file": "BootGallery-v1.00.pkg",
+   "url": "https://github.com/richard1222/BootGallery/releases/download/v1.00/BootGallery-v1.00.pkg",
+   "size": 16866128,
+   "sha256": "5bcba425ab83fc57cc52c05daa10dd677fa231841df36c536a2b553907e608eb",
+   "title_id": "BGAL00001",
+   "content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
+   "published": "2026-11-26",
+   "notes_url": "https://github.com/richard1222/BootGallery/releases/tag/v1.00",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:bootgallery"
+   ]
+  },
+  {
    "id": "brewology",
    "name": "Brewology",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -242,7 +400,31 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:app022"
+    "webman:app022",
+    "brewology:brewstore-2"
+   ]
+  },
+  {
+   "id": "cannonball-ps3",
+   "name": "Cannonball-PS3",
+   "category": "Games",
+   "version": "1.01",
+   "via": "author",
+   "repo": "theheroGAC/Cannonball-PS3",
+   "tag": "1.01",
+   "file": "Cannonball_PS3.pkg",
+   "url": "https://github.com/theheroGAC/Cannonball-PS3/releases/download/1.01/Cannonball_PS3.pkg",
+   "size": 2329296,
+   "sha256": "3c820f4bf525c573a9d150d01c4f0cc819f191eb20b95198001ef9a06e16977b",
+   "title_id": "CNBLPS300",
+   "content_id": "UP0001-CNBLPS300_00-0000000000000000",
+   "published": "2026-12-04",
+   "notes_url": "https://github.com/theheroGAC/Cannonball-PS3/releases/tag/1.01",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:cannonball-ps3"
    ]
   },
   {
@@ -267,6 +449,29 @@
    ]
   },
   {
+   "id": "celeste-classic-ps3",
+   "name": "Celeste Classic PS3",
+   "category": "Games",
+   "version": "1.2.1",
+   "via": "author",
+   "repo": "darekus/cclesteps3",
+   "tag": "v1.2.1",
+   "file": "celeste-classic-ps3.pkg",
+   "url": "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg",
+   "size": 14099376,
+   "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
+   "title_id": "CCLE00001",
+   "content_id": "UP0001-CCLE00001_00-0000000000000000",
+   "published": "2026-12-09",
+   "notes_url": "https://github.com/darekus/cclesteps3/releases/tag/v1.2.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:celeste-classic-ps3"
+   ]
+  },
+  {
    "id": "cell-social-media",
    "name": "CELL Social Media",
    "category": "Other",
@@ -286,30 +491,8 @@
    "console_only": false,
    "confidence": "guess",
    "origins": [
-    "webman:app031"
-   ]
-  },
-  {
-   "id": "cell-stream",
-   "name": "Cell Stream",
-   "category": "Utilities",
-   "version": "1.1.1",
-   "via": "author",
-   "repo": "TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming",
-   "tag": "v1.1.1",
-   "file": "TEE-Remote-Play-v1.1.0.pkg",
-   "url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg",
-   "size": 442656,
-   "sha256": "f5a2f4120d3c4b87923d3cf0e164794451f2a92b7c7d89ba469a8857bab12a4f",
-   "title_id": "TEECRPMX1",
-   "content_id": "HB0001-TEECRPMX1_00-TEECELLRPMAX0001",
-   "published": "2026-10-01",
-   "notes_url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/tag/v1.1.1",
-   "prerelease": false,
-   "console_only": false,
-   "confidence": "exact",
-   "origins": [
-    "webman:mgr016"
+    "webman:app031",
+    "brewology:cell"
    ]
   },
   {
@@ -332,7 +515,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:mgr017"
+    "webman:mgr017",
+    "brewology:cell-stream"
    ]
   },
   {
@@ -355,7 +539,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:cell-8"
    ]
   },
   {
@@ -378,7 +563,31 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:emu005"
+    "webman:emu005",
+    "brewology:cell64"
+   ]
+  },
+  {
+   "id": "cellbandicoot",
+   "name": "CellBandicoot",
+   "category": "Games",
+   "version": "0.1",
+   "via": "author",
+   "repo": "stingziz0u/CellBandicoot",
+   "tag": "0.1",
+   "file": "cellbandicoot-0.1.pkg",
+   "url": "https://github.com/stingziz0u/CellBandicoot/releases/download/0.1/cellbandicoot-0.1.pkg",
+   "size": 696352,
+   "sha256": "6c11f194dabe585c42c5471112d68a3bc6c724739614c19744d113c65db6baac",
+   "title_id": "CRASH1PS3",
+   "content_id": "UP0001-CRASH1PS3_00-0000000000000000",
+   "published": "2026-12-08",
+   "notes_url": "https://github.com/stingziz0u/CellBandicoot/releases/tag/0.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:cellbandicoot"
    ]
   },
   {
@@ -403,6 +612,29 @@
    ]
   },
   {
+   "id": "conker-s-bad-fur-day-ps3-port",
+   "name": "Conker's Bad Fur Day PS3 Port",
+   "category": "Games",
+   "version": "2.0",
+   "via": "author",
+   "repo": "MattyKen619/Conker-PS3-Port",
+   "tag": "2.0",
+   "file": "ConkersBadFurDay_PS3_2.0.pkg",
+   "url": "https://github.com/MattyKen619/Conker-PS3-Port/releases/download/2.0/ConkersBadFurDay_PS3_2.0.pkg",
+   "size": 6757520,
+   "sha256": "33cb5a5f9a1d30ae02079456b3a38bb7872cbcc35bece398d9ce838253a6fee4",
+   "title_id": "CNKR00001",
+   "content_id": "UP0001-CNKR00001_00-0000000000000000",
+   "published": "2026-11-27",
+   "notes_url": "https://github.com/MattyKen619/Conker-PS3-Port/releases/tag/2.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:conker-ps3-port"
+   ]
+  },
+  {
    "id": "controller-tester",
    "name": "Controller Tester",
    "category": "Utilities",
@@ -422,7 +654,8 @@
    "console_only": false,
    "confidence": "content_id",
    "origins": [
-    "webman:tool007"
+    "webman:tool007",
+    "brewology:controller-tester"
    ]
   },
   {
@@ -445,7 +678,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu018"
+    "webman:emu018",
+    "brewology:cpc4ps3"
    ]
   },
   {
@@ -468,7 +702,31 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:crispycell"
+   ]
+  },
+  {
+   "id": "crt-toolset",
+   "name": "CRT Toolset",
+   "category": "Utilities",
+   "version": "1.6.1",
+   "via": "author",
+   "repo": "Gabarsolon/ps3-240p",
+   "tag": "v1.6.1",
+   "file": "CRT-Toolset-1.6.1.pkg",
+   "url": "https://github.com/Gabarsolon/ps3-240p/releases/download/v1.6.1/CRT-Toolset-1.6.1.pkg",
+   "size": 379136,
+   "sha256": "1609ff9a6b620b1142f8ccd9bba08e2ac2f9db48e452351fa355150b310841c1",
+   "title_id": "PS240P001",
+   "content_id": "UP0001-PS240P001_00-PS3240PSWITCH001",
+   "published": "2026-11-21",
+   "notes_url": "https://github.com/Gabarsolon/ps3-240p/releases/tag/v1.6.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:crt-toolset"
    ]
   },
   {
@@ -491,7 +749,31 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player004"
+    "webman:player004",
+    "brewology:crtube"
+   ]
+  },
+  {
+   "id": "cvs2-ps3",
+   "name": "cvs2-ps3",
+   "category": "Games",
+   "version": "0.4",
+   "via": "author",
+   "repo": "ez2torta/cvs2-ps3",
+   "tag": "ps3-v0.4-exp",
+   "file": "cvs2_arcade.pkg",
+   "url": "https://github.com/ez2torta/cvs2-ps3/releases/download/ps3-v0.4-exp/cvs2_arcade.pkg",
+   "size": 2032848,
+   "sha256": "de334ec76e16d0fb14570406f2423d2c8b3e75e63463df527d83a0afe71f9f2b",
+   "title_id": "CVS2NAT01",
+   "content_id": "UP0001-CVS2NAT01_00-0000000000000000",
+   "published": "2026-12-03",
+   "notes_url": "https://github.com/ez2torta/cvs2-ps3/releases/tag/ps3-v0.4-exp",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:cvs2-ps3"
    ]
   },
   {
@@ -514,7 +796,8 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:mgr007"
+    "webman:mgr007",
+    "brewology:deepplay"
    ]
   },
   {
@@ -541,6 +824,29 @@
    ]
   },
   {
+   "id": "devilutionx-ps3",
+   "name": "DevilutionX PS3",
+   "category": "Games",
+   "version": "2026.11.06",
+   "via": "author",
+   "repo": "kadorna1/DevilutionX-ps3",
+   "tag": "ps3-port-2026.11.06",
+   "file": "devilutionx-ps3-gnpdrm.pkg",
+   "url": "https://github.com/kadorna1/DevilutionX-ps3/releases/download/ps3-port-2026.11.06/devilutionx-ps3-gnpdrm.pkg",
+   "size": 17725824,
+   "sha256": "01d80938e3cb35f005d365b1912e52594dee0be70586dc59664cbb1b83107a89",
+   "title_id": "DEVILUT00",
+   "content_id": "UP0001-DEVILUT00_00-0000000000000000",
+   "published": "2026-11-06",
+   "notes_url": "https://github.com/kadorna1/DevilutionX-ps3/releases/tag/ps3-port-2026.11.06",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:devilutionx-ps3"
+   ]
+  },
+  {
    "id": "doom-64",
    "name": "Doom 64",
    "category": "Games",
@@ -561,6 +867,75 @@
    "confidence": "curated",
    "origins": [
     "pkg-manager"
+   ]
+  },
+  {
+   "id": "dragonfly-quake",
+   "name": "Dragonfly Quake",
+   "category": "Games",
+   "version": "1.0.0",
+   "via": "author",
+   "repo": "tpolasek/dragonfly-quake-ps3",
+   "tag": "1.0.0",
+   "file": "dragonfly-quake.pkg",
+   "url": "https://github.com/tpolasek/dragonfly-quake-ps3/releases/download/1.0.0/dragonfly-quake.pkg",
+   "size": 717824,
+   "sha256": "00e73a705503ca9c1df13f674a5a6120c95caa3ed865f5fb8b217e2f7f4256a9",
+   "title_id": "CHQK00001",
+   "content_id": "UP0000-CHQK00001_00-0000000000000001",
+   "published": "2026-07-02",
+   "notes_url": "https://github.com/tpolasek/dragonfly-quake-ps3/releases/tag/1.0.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:dragonfly-quake"
+   ]
+  },
+  {
+   "id": "dreamshelf",
+   "name": "DreamShelf",
+   "category": "Utilities",
+   "version": "0.1.9",
+   "via": "author",
+   "repo": "richard1222/DreamShelf",
+   "tag": "v0.1.9",
+   "file": "DreamShelf-v0.1.9.pkg",
+   "url": "https://github.com/richard1222/DreamShelf/releases/download/v0.1.9/DreamShelf-v0.1.9.pkg",
+   "size": 20176192,
+   "sha256": "7a9312efb304f0df5ee6f414dac690585db5f042e0ef1a39e88a3f1a88f087f0",
+   "title_id": "THMS00001",
+   "content_id": "UP0001-THMS00001_00-0000000000000000",
+   "published": "2026-11-25",
+   "notes_url": "https://github.com/richard1222/DreamShelf/releases/tag/v0.1.9",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:dreamshelf"
+   ]
+  },
+  {
+   "id": "duskdega",
+   "name": "Duskdega",
+   "category": "Games",
+   "version": "0.1.0-beta",
+   "via": "author",
+   "repo": "Gadega/duskdega",
+   "tag": "v0.1.0-beta",
+   "file": "Duskdega.pkg",
+   "url": "https://github.com/Gadega/duskdega/releases/download/v0.1.0-beta/Duskdega.pkg",
+   "size": 9497520,
+   "sha256": "fb4b86f0253bc2a9219d1cd72e2c725e1a4a92f18f532ab0904a3ef52f53c04e",
+   "title_id": "DUSK00001",
+   "content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
+   "published": "2026-11-28",
+   "notes_url": "https://github.com/Gadega/duskdega/releases/tag/v0.1.0-beta",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:duskdega"
    ]
   },
   {
@@ -604,7 +979,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:ecellwolf"
    ]
   },
   {
@@ -627,7 +1003,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:eduke32-ps3"
    ]
   },
   {
@@ -650,7 +1027,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:extreme-tux-racer"
    ]
   },
   {
@@ -673,7 +1051,8 @@
    "console_only": true,
    "confidence": "none",
    "origins": [
-    "webman:tool001"
+    "webman:tool001",
+    "brewology:ezdns"
    ]
   },
   {
@@ -697,7 +1076,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:mgr015"
+    "webman:mgr015",
+    "brewology:ps3-ezremote-client"
    ]
   },
   {
@@ -725,7 +1105,7 @@
   },
   {
    "id": "file-manager",
-   "name": "File Manager",
+   "name": "File Manager (Cruyfford)",
    "category": "Utilities",
    "version": "1.00",
    "via": "author",
@@ -743,12 +1123,13 @@
    "console_only": true,
    "confidence": "name",
    "origins": [
-    "webman:mgr011"
+    "webman:mgr011",
+    "brewology:file-manager-2"
    ]
   },
   {
    "id": "file-manager-2",
-   "name": "File Manager",
+   "name": "File Manager (mohasi)",
    "category": "Utilities",
    "version": "191-3541f8d",
    "via": "author",
@@ -766,7 +1147,53 @@
    "console_only": true,
    "confidence": "exact",
    "origins": [
-    "webman:mgr012"
+    "webman:mgr012",
+    "brewology:file-manager"
+   ]
+  },
+  {
+   "id": "game-sonic-manager",
+   "name": "Game Sonic Manager",
+   "category": "Utilities",
+   "version": "3.96",
+   "via": "author",
+   "repo": "theheroGAC/Gamesonic-Manager",
+   "tag": "3.96",
+   "file": "Gamesonic.Manager.v3.96.pkg",
+   "url": "https://github.com/theheroGAC/Gamesonic-Manager/releases/download/3.96/Gamesonic.Manager.v3.96.pkg",
+   "size": 2777952,
+   "title_id": "GAMEMNGR1",
+   "content_id": "UP0001-GAMEMNGR1_00-0000000000000000",
+   "published": "2019-04-07",
+   "notes_url": "https://github.com/theheroGAC/Gamesonic-Manager/releases/tag/3.96",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:game-sonic-manager"
+   ]
+  },
+  {
+   "id": "halo-ce-for-ps3",
+   "name": "Halo:CE for PS3",
+   "category": "Games",
+   "version": "0.4",
+   "via": "author",
+   "repo": "Mayo1970/halo-ce-ps3",
+   "tag": "0.4",
+   "file": "halo_ps3.pkg",
+   "url": "https://github.com/Mayo1970/halo-ce-ps3/releases/download/0.4/halo_ps3.pkg",
+   "size": 5356960,
+   "sha256": "3e976d97d27454d0a6a9a8b0b80908906f8cef86d764ff003974932a29694858",
+   "title_id": "HALOCE000",
+   "content_id": "UP0001-HALOCE000_00-0000000000000000",
+   "published": "2026-11-15",
+   "notes_url": "https://github.com/Mayo1970/halo-ce-ps3/releases/tag/0.4",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:halo-ce-for-ps3"
    ]
   },
   {
@@ -789,7 +1216,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:tool003"
+    "webman:tool003",
+    "brewology:hdd-atlas"
    ]
   },
   {
@@ -813,7 +1241,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:mgr031"
+    "webman:mgr031",
+    "brewology:hometidy"
    ]
   },
   {
@@ -861,7 +1290,7 @@
   {
    "id": "install-ps3-updatelist-txt",
    "name": "Install ps3-updatelist.txt",
-   "category": "Other",
+   "category": "Utilities",
    "via": "mirror",
    "repo": "aldostools/Resources",
    "tag": "Addons",
@@ -882,7 +1311,7 @@
   {
    "id": "install-webman-launchpad-for-4-91-or-later",
    "name": "Install webMAN LaunchPad for 4.91 or later",
-   "category": "Other",
+   "category": "Utilities",
    "via": "pinned",
    "repo": "aldostools/Resources",
    "tag": "MODS",
@@ -921,7 +1350,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:ioquake3"
    ]
   },
   {
@@ -944,7 +1374,31 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:iortcw-ps3"
+   ]
+  },
+  {
+   "id": "iperf",
+   "name": "iperf",
+   "category": "Utilities",
+   "version": "1.00",
+   "via": "author",
+   "repo": "jhonathanc/iperf",
+   "tag": "iperf-ps3",
+   "file": "iperf3.pkg",
+   "url": "https://github.com/jhonathanc/iperf/releases/download/iperf-ps3/iperf3.pkg",
+   "size": 334912,
+   "sha256": "02012376b29df905a8041ebfd921c13bed44e1983136aa751da23d76d01fcc69",
+   "title_id": "IPERF0003",
+   "content_id": "UP0001-IPERF0003_00-0000000000000000",
+   "published": "2026-12-11",
+   "notes_url": "https://github.com/jhonathanc/iperf/releases/tag/iperf-ps3",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:iperf"
    ]
   },
   {
@@ -967,7 +1421,8 @@
    "confidence": "own",
    "origins": [
     "pkg-manager",
-    "webman:mgr001"
+    "webman:mgr001",
+    "brewology:irisman"
    ]
   },
   {
@@ -991,7 +1446,100 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:player008"
+    "webman:player008",
+    "brewology:jellyfin-ps"
+   ]
+  },
+  {
+   "id": "jellyfin-ps3",
+   "name": "JellyFin PS3",
+   "category": "Utilities",
+   "version": "2.3-beta",
+   "via": "author",
+   "repo": "MontyMcK/JellyFin-PS3",
+   "tag": "V2.3-beta",
+   "file": "JellyFin-PS3.pkg",
+   "url": "https://github.com/MontyMcK/JellyFin-PS3/releases/download/V2.3-beta/JellyFin-PS3.pkg",
+   "size": 789952,
+   "sha256": "dca47d42f66ec54fb27da1e9971f32e67e0d4552b2e3266d0db2161b59e89237",
+   "title_id": "JFPS30000",
+   "content_id": "UP0001-JFPS30000_00-0000000000000000",
+   "published": "2026-07-28",
+   "notes_url": "https://github.com/MontyMcK/JellyFin-PS3/releases/tag/V2.3-beta",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:jellyfin-ps3"
+   ]
+  },
+  {
+   "id": "jellyfin-ps3-lossless-audio",
+   "name": "Jellyfin PS3 Lossless Audio",
+   "category": "Utilities",
+   "version": "3.2.3",
+   "via": "author",
+   "repo": "vortigauntlet/JellyFin-PS3-LosslessAudio",
+   "tag": "v3.2.3",
+   "file": "JellyFin-PS3.pkg",
+   "url": "https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio/releases/download/v3.2.3/JellyFin-PS3.pkg",
+   "size": 3032928,
+   "sha256": "f368370a773fccddd624a89323aed32210677f818381dd21a4b056ecca130eb5",
+   "title_id": "JFPS30000",
+   "content_id": "UP0001-JFPS30000_00-0000000000000000",
+   "published": "2026-10-19",
+   "notes_url": "https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio/releases/tag/v3.2.3",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:jellyfin-ps3-lossless-audio"
+   ]
+  },
+  {
+   "id": "kof02um-ps3",
+   "name": "kof02um-ps3",
+   "category": "Games",
+   "version": "2026",
+   "via": "author",
+   "repo": "ez2torta/kof02um-ps3",
+   "tag": "ps3-release-2026-12-06-r9",
+   "file": "kof02um-ps3-1080-r9.pkg",
+   "url": "https://github.com/ez2torta/kof02um-ps3/releases/download/ps3-release-2026-12-06-r9/kof02um-ps3-1080-r9.pkg",
+   "size": 27335248,
+   "sha256": "01e83d84db133182fc9b3debe0596cb1f330962fd02142b3f5665289b23b8e7c",
+   "title_id": "KOF0J2108",
+   "content_id": "UP0001-KOF0J2108_00-0000000000000000",
+   "published": "2026-12-06",
+   "notes_url": "https://github.com/ez2torta/kof02um-ps3/releases/tag/ps3-release-2026-12-06-r9",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:kof02um-ps3"
+   ]
+  },
+  {
+   "id": "larry-with-a-magic-scarf",
+   "name": "Larry with a Magic Scarf",
+   "category": "Games",
+   "version": "0.05a",
+   "via": "author",
+   "repo": "AcidGunner/Larry-with-a-Magic-Scarf",
+   "tag": "v0.05a",
+   "file": "LWaMC-PlayStation3.pkg",
+   "url": "https://github.com/AcidGunner/Larry-with-a-Magic-Scarf/releases/download/v0.05a/LWaMC-PlayStation3.pkg",
+   "size": 15476000,
+   "sha256": "d837c93626d789c9ca0e6af6c3d556305080f5ef46fa06f6ae2baad226c69dbb",
+   "title_id": "LWMC00000",
+   "content_id": "IV0000-LWMC00000_00-LARRYWITHASCARFJ",
+   "published": "2025-11-27",
+   "notes_url": "https://github.com/AcidGunner/Larry-with-a-Magic-Scarf/releases/tag/v0.05a",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:larry-with-a-magic-scarf"
    ]
   },
   {
@@ -1028,6 +1576,29 @@
    "confidence": "own",
    "origins": [
     "webman:appPSU"
+   ]
+  },
+  {
+   "id": "lighthouse-ps3",
+   "name": "Lighthouse-PS3",
+   "category": "Games",
+   "version": "1.00",
+   "via": "author",
+   "repo": "theheroGAC/Lighthouse-PS3",
+   "tag": "1.00",
+   "file": "BanjoKazooie-PS3.pkg",
+   "url": "https://github.com/theheroGAC/Lighthouse-PS3/releases/download/1.00/BanjoKazooie-PS3.pkg",
+   "size": 10009344,
+   "sha256": "d13afcace877049c80a7abe91fec3f80cad62469c85a6a2a7a8beb9ec4bd74d8",
+   "title_id": "BKPS30000",
+   "content_id": "UP0001-BKPS30000_00-0000000000000000",
+   "published": "2026-12-06",
+   "notes_url": "https://github.com/theheroGAC/Lighthouse-PS3/releases/tag/1.00",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:lighthouse-ps3"
    ]
   },
   {
@@ -1073,7 +1644,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:mgr002"
+    "webman:mgr002",
+    "brewology:managunz"
    ]
   },
   {
@@ -1100,6 +1672,52 @@
    ]
   },
   {
+   "id": "mapper-ps3",
+   "name": "Mapper-PS3",
+   "category": "Utilities",
+   "version": "1.0",
+   "via": "author",
+   "repo": "animekai/Mapper-PS3",
+   "tag": "v1.0",
+   "file": "MapperPS3.pkg",
+   "url": "https://github.com/animekai/Mapper-PS3/releases/download/v1.0/MapperPS3.pkg",
+   "size": 2162768,
+   "sha256": "890617cc2641c168d63b296af637a289c8728baa6ee2cc4bfd710820b8add3b1",
+   "title_id": "MAPPERPS3",
+   "content_id": "UP0001-MAPPERPS3_00-0000000000000000",
+   "published": "2026-11-22",
+   "notes_url": "https://github.com/animekai/Mapper-PS3/releases/tag/v1.0",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:mapper-ps3"
+   ]
+  },
+  {
+   "id": "mk64-ps3",
+   "name": "mk64-ps3",
+   "category": "Games",
+   "version": "1.2",
+   "via": "author",
+   "repo": "stingziz0u/mk64-ps3",
+   "tag": "1.2",
+   "file": "mk64-1.2.pkg",
+   "url": "https://github.com/stingziz0u/mk64-ps3/releases/download/1.2/mk64-1.2.pkg",
+   "size": 737424,
+   "sha256": "75feed1ecebe3e8af8f29ff739b845a482f44da633bbf305b5dac9c1b903c061",
+   "title_id": "MK64PS300",
+   "content_id": "UP0001-MK64PS300_00-0000000000000000",
+   "published": "2026-11-16",
+   "notes_url": "https://github.com/stingziz0u/mk64-ps3/releases/tag/1.2",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:mk64-ps3"
+   ]
+  },
+  {
    "id": "monochrome-ps3",
    "name": "Monochrome PS3",
    "category": "Media",
@@ -1119,7 +1737,54 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player015"
+    "webman:player015",
+    "brewology:monochrome-ps3"
+   ]
+  },
+  {
+   "id": "moonlight-ps3",
+   "name": "Moonlight PS3",
+   "category": "Utilities",
+   "version": "1.6.0-beta2",
+   "via": "author",
+   "repo": "Cruslan/PS3-Moonlight",
+   "tag": "v1.6.0-beta2",
+   "file": "moonlight-ps3-20261210_162814.pkg",
+   "url": "https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.0-beta2/moonlight-ps3-20261210_162814.pkg",
+   "size": 1136128,
+   "sha256": "02f796b96a4e1c9c49f02856118a523c1255b965ae9a7d12cba06f3c3640464c",
+   "title_id": "MNLT00001",
+   "content_id": "UP0001-MNLT00001_00-0000000000000000",
+   "published": "2026-12-10",
+   "notes_url": "https://github.com/Cruslan/PS3-Moonlight/releases/tag/v1.6.0-beta2",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:moonlight-ps3"
+   ]
+  },
+  {
+   "id": "moonlight-ps3-vortigauntlet",
+   "name": "Moonlight PS3 (vortigauntlet)",
+   "category": "Utilities",
+   "version": "2.0.0",
+   "via": "author",
+   "repo": "vortigauntlet/PS3-Moonlight",
+   "tag": "v2.0.0",
+   "file": "Moonlight-PS3-2.0.0.pkg",
+   "url": "https://github.com/vortigauntlet/PS3-Moonlight/releases/download/v2.0.0/Moonlight-PS3-2.0.0.pkg",
+   "size": 943424,
+   "sha256": "928d9643c2942cd50d3ef37ccf4a32ad319928651a3ce1a8eaa1c11f3b881099",
+   "title_id": "MNLT00001",
+   "content_id": "UP0001-MNLT00001_00-0000000000000000",
+   "published": "2026-10-06",
+   "notes_url": "https://github.com/vortigauntlet/PS3-Moonlight/releases/tag/v2.0.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:moonlight-ps3-vortigauntlet"
    ]
   },
   {
@@ -1145,6 +1810,29 @@
    ]
   },
   {
+   "id": "movebeat-ps3",
+   "name": "MoveBeat PS3",
+   "category": "Games",
+   "version": "0.2.1",
+   "via": "author",
+   "repo": "Sessim/movebeat-ps3",
+   "tag": "v0.2.1",
+   "file": "movebeat.pkg",
+   "url": "https://github.com/Sessim/movebeat-ps3/releases/download/v0.2.1/movebeat.pkg",
+   "size": 1547680,
+   "sha256": "2cb3ed97addbd0c4d38b67a77e72188b4c8f796b099f15ed68333bee0b40c7da",
+   "title_id": "MOVEBEAT1",
+   "content_id": "UP0001-MOVEBEAT1_00-0000000000000000",
+   "published": "2026-10-20",
+   "notes_url": "https://github.com/Sessim/movebeat-ps3/releases/tag/v0.2.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:movebeat-ps3"
+   ]
+  },
+  {
    "id": "movian-m7",
    "name": "Movian M7",
    "category": "Media",
@@ -1164,7 +1852,8 @@
    "console_only": false,
    "confidence": "guess",
    "origins": [
-    "webman:player005"
+    "webman:player005",
+    "brewology:movian-m7"
    ]
   },
   {
@@ -1188,7 +1877,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:player006"
+    "webman:player006",
+    "brewology:movian-next"
    ]
   },
   {
@@ -1211,7 +1901,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu015"
+    "webman:emu015",
+    "brewology:msx4ps3"
    ]
   },
   {
@@ -1275,13 +1966,14 @@
    "console_only": true,
    "confidence": "none",
    "origins": [
-    "webman:mgr000"
+    "webman:mgr000",
+    "brewology:multiman"
    ]
   },
   {
    "id": "multiman-themes",
    "name": "multiMAN Themes",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -1320,7 +2012,31 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:nazi-zombies-portable"
+   ]
+  },
+  {
+   "id": "nebulega",
+   "name": "Nebulega",
+   "category": "Games",
+   "version": "0.2.0-alpha",
+   "via": "author",
+   "repo": "Gadega/Nebulega",
+   "tag": "v0.2.0-alpha",
+   "file": "Nebulega.pkg",
+   "url": "https://github.com/Gadega/Nebulega/releases/download/v0.2.0-alpha/Nebulega.pkg",
+   "size": 9871088,
+   "sha256": "8c22196b1c7cdf01c66b4e5fc50d3e67b6acd6e18df6f2a111b8a9b5f008be20",
+   "title_id": "SMGP00001",
+   "content_id": "UP0001-SMGP00001_00-0000000000000000",
+   "published": "2026-11-28",
+   "notes_url": "https://github.com/Gadega/Nebulega/releases/tag/v0.2.0-alpha",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:nebulega"
    ]
   },
   {
@@ -1343,7 +2059,54 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:player011"
+    "webman:player011",
+    "brewology:neon-lounge"
+   ]
+  },
+  {
+   "id": "nfs3",
+   "name": "NFS3",
+   "category": "Games",
+   "version": "1.3.2",
+   "via": "author",
+   "repo": "Buyukcaglar/NFS3",
+   "tag": "v1.3.2",
+   "file": "NFS3-v1.3.2-PS3-NFS300001-nodata.pkg",
+   "url": "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.2/NFS3-v1.3.2-PS3-NFS300001-nodata.pkg",
+   "size": 3917952,
+   "sha256": "743ccdec073a3266cdc2fb5992d10ecfd6c0bbdac32f152aeb8af5ffa57a46e7",
+   "title_id": "NFS300001",
+   "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
+   "published": "2026-12-11",
+   "notes_url": "https://github.com/Buyukcaglar/NFS3/releases/tag/v1.3.2",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:nfs3"
+   ]
+  },
+  {
+   "id": "nfsse",
+   "name": "NFSSE",
+   "category": "Games",
+   "version": "1.6.5",
+   "via": "author",
+   "repo": "Buyukcaglar/NFSSE",
+   "tag": "v1.6.5",
+   "file": "NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg",
+   "url": "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg",
+   "size": 3131152,
+   "sha256": "f06b5693833631bcf31e3eca2829ffddecc4ace3b4d1719af46a1c12f13a417e",
+   "title_id": "NFSSE0001",
+   "content_id": "UP0001-NFSSE0001_00-NFSSEPS3NATIVE01",
+   "published": "2026-12-07",
+   "notes_url": "https://github.com/Buyukcaglar/NFSSE/releases/tag/v1.6.5",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:nfsse"
    ]
   },
   {
@@ -1366,7 +2129,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu006"
+    "webman:emu006",
+    "brewology:notdc"
    ]
   },
   {
@@ -1389,7 +2153,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu022"
+    "webman:emu022",
+    "brewology:notdc-aw"
    ]
   },
   {
@@ -1412,7 +2177,8 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:app021"
+    "webman:app021",
+    "brewology:nova-browser"
    ]
   },
   {
@@ -1435,7 +2201,54 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:novuss-baltic-billiards"
+   ]
+  },
+  {
+   "id": "openlara-ps3-port",
+   "name": "OpenLara-PS3-Port",
+   "category": "Games",
+   "version": "1.0",
+   "via": "author",
+   "repo": "animekai/OpenLara-PS3-Port",
+   "tag": "v1.0",
+   "file": "OpenLara_PS3_v0.1_1203-1707.pkg",
+   "url": "https://github.com/animekai/OpenLara-PS3-Port/releases/download/v1.0/OpenLara_PS3_v0.1_1203-1707.pkg",
+   "size": 3562736,
+   "sha256": "ed0d66f42e9bed8421513661aba7bd4e2779ed88cd8abb412271a819fbb43ec6",
+   "title_id": "OPENLARA0",
+   "content_id": "UP0001-OPENLARA0_00-0000000000000000",
+   "published": "2026-12-03",
+   "notes_url": "https://github.com/animekai/OpenLara-PS3-Port/releases/tag/v1.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:openlara-ps3-port"
+   ]
+  },
+  {
+   "id": "opensupaplex",
+   "name": "OpenSupaplex",
+   "category": "Games",
+   "version": "7.2.2",
+   "via": "author",
+   "repo": "sergiou87/open-supaplex",
+   "tag": "v7.2.2",
+   "file": "OpenSupaplex.pkg",
+   "url": "https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex.pkg",
+   "size": 10568992,
+   "sha256": "5fd6ae4dce4c0488c409cc662e2d2ce8ce3f41566423709b1da4bd383e0e29ba",
+   "title_id": "OSPX00001",
+   "content_id": "UP0001-OSPX00001_00-0000000000000000",
+   "published": "2026-03-30",
+   "notes_url": "https://github.com/sergiou87/open-supaplex/releases/tag/v7.2.2",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:opensupaplex"
    ]
   },
   {
@@ -1458,7 +2271,54 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:app032"
+    "webman:app032",
+    "brewology:orbit"
+   ]
+  },
+  {
+   "id": "orbital",
+   "name": "Orbital",
+   "category": "Games",
+   "version": "0.28",
+   "via": "author",
+   "repo": "Erob19qw3e/Orbital-ps3",
+   "tag": "orbital2",
+   "file": "Orbital-PS3-v0.28.pkg",
+   "url": "https://github.com/Erob19qw3e/Orbital-ps3/releases/download/orbital2/Orbital-PS3-v0.28.pkg",
+   "size": 3890160,
+   "sha256": "fc32a8ae1fe40724ffdc0f7a1ef696f879d77091acbfab62c60b3375585f2fca",
+   "title_id": "P3ORBIT01",
+   "content_id": "UP0001-P3ORBIT01_00-0000000000000000",
+   "published": "2026-10-17",
+   "notes_url": "https://github.com/Erob19qw3e/Orbital-ps3/releases/tag/orbital2",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:orbital"
+   ]
+  },
+  {
+   "id": "outrunners",
+   "name": "OutRunners",
+   "category": "Games",
+   "version": "1.1",
+   "via": "author",
+   "repo": "fendimaharsi0-sketch/outrunners-ps3",
+   "tag": "v1.1",
+   "file": "outrunners-v1.1.pkg",
+   "url": "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.1/outrunners-v1.1.pkg",
+   "size": 671808,
+   "sha256": "f502157e0f288d5e63ab53c963c81a1fc25e14e944a1cf5e5e885b970f3c1e08",
+   "title_id": "OUTR00001",
+   "content_id": "UP0001-OUTR00001_00-0000000000000001",
+   "published": "2026-12-06",
+   "notes_url": "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/tag/v1.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:outrunners-ps3"
    ]
   },
   {
@@ -1481,7 +2341,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:mgr018"
+    "webman:mgr018",
+    "brewology:pcstream-ps3"
    ]
   },
   {
@@ -1505,7 +2366,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:emu016"
+    "webman:emu016",
+    "brewology:pce4ps3"
    ]
   },
   {
@@ -1528,7 +2390,31 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu021"
+    "webman:emu021",
+    "brewology:another-pcsx-rearmed-for-ps3"
+   ]
+  },
+  {
+   "id": "perfect-dark",
+   "name": "Perfect Dark",
+   "category": "Games",
+   "version": "1.00",
+   "via": "author",
+   "repo": "theheroGAC/perfect_dark",
+   "tag": "1.00",
+   "file": "PerfectDark-PS3.pkg",
+   "url": "https://github.com/theheroGAC/perfect_dark/releases/download/1.00/PerfectDark-PS3.pkg",
+   "size": 1840896,
+   "sha256": "61bd04f97dcc16c9b46ed7dad03b7369ed1cdf28959e1586c5918e0d89e11d2d",
+   "title_id": "PDRKPS300",
+   "content_id": "UP0001-PDRKPS300_00-0000000000000000",
+   "published": "2026-11-28",
+   "notes_url": "https://github.com/theheroGAC/perfect_dark/releases/tag/1.00",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:perfect-dark"
    ]
   },
   {
@@ -1620,7 +2506,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu008"
+    "webman:emu008",
+    "brewology:picodrive"
    ]
   },
   {
@@ -1688,7 +2575,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:postal-ps3"
    ]
   },
   {
@@ -1711,7 +2599,8 @@
    "console_only": false,
    "confidence": "known",
    "origins": [
-    "webman:emu002"
+    "webman:emu002",
+    "brewology:ppsspp-for-ps3"
    ]
   },
   {
@@ -1781,7 +2670,8 @@
    "console_only": false,
    "confidence": "name",
    "origins": [
-    "webman:mgr005"
+    "webman:mgr005",
+    "brewology:ps-dashboard"
    ]
   },
   {
@@ -1804,7 +2694,8 @@
    "console_only": true,
    "confidence": "own",
    "origins": [
-    "webman:app003"
+    "webman:app003",
+    "brewology:ps2-iso-launcher"
    ]
   },
   {
@@ -1831,9 +2722,32 @@
    ]
   },
   {
+   "id": "ps2-widescreen-manager",
+   "name": "PS2 Widescreen Manager",
+   "category": "Utilities",
+   "version": "0.2-beta",
+   "via": "author",
+   "repo": "fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3",
+   "tag": "v0.2-beta",
+   "file": "ps2-widescreen-manager-v0.2-beta.pkg",
+   "url": "https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3/releases/download/v0.2-beta/ps2-widescreen-manager-v0.2-beta.pkg",
+   "size": 5069824,
+   "sha256": "d9b40e8c635eba8862c5ed5d00190bbe22621cd2668f3e0cebd9acf2114ec596",
+   "title_id": "PS2W00001",
+   "content_id": "UP0001-PS2W00001_00-0000000000000001",
+   "published": "2026-11-23",
+   "notes_url": "https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3/releases/tag/v0.2-beta",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:ps2-widescreen-manager-for-ps3"
+   ]
+  },
+  {
    "id": "ps3-covers-pack",
    "name": "PS3 Covers Pack",
-   "category": "Other",
+   "category": "Media",
    "version": "1.0",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -1873,7 +2787,30 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:tool004"
+    "webman:tool004",
+    "brewology:ps3-health"
+   ]
+  },
+  {
+   "id": "ps3-kara",
+   "name": "PS3 Kara",
+   "category": "Utilities",
+   "version": "0.2",
+   "via": "author",
+   "repo": "lmirel/ps3_kara",
+   "tag": "v0.2",
+   "file": "UP0001-KARA01010_00-1010101010101010.pkg",
+   "url": "https://github.com/lmirel/ps3_kara/releases/download/v0.2/UP0001-KARA01010_00-1010101010101010.pkg",
+   "size": 2909616,
+   "title_id": "KARA01010",
+   "content_id": "UP0001-KARA01010_00-1010101010101010",
+   "published": "2020-05-24",
+   "notes_url": "https://github.com/lmirel/ps3_kara/releases/tag/v0.2",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:ps3-kara"
    ]
   },
   {
@@ -1925,7 +2862,7 @@
   {
    "id": "ps3-toolset",
    "name": "PS3 Toolset",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -1986,7 +2923,31 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:ps3loadx"
+   ]
+  },
+  {
+   "id": "ps3me",
+   "name": "PS3ME",
+   "category": "Emulators",
+   "version": "01.23",
+   "via": "author",
+   "repo": "trashy12-boop/PS3ME",
+   "tag": "V01.23",
+   "file": "PS3ME_01.23_XMB_Heartbeat.pkg",
+   "url": "https://github.com/trashy12-boop/PS3ME/releases/download/V01.23/PS3ME_01.23_XMB_Heartbeat.pkg",
+   "size": 9855808,
+   "sha256": "ac6e7dded949b1e7ed3e0c7ac065aa9f6962da44df6af6fbf792b790eb23ce03",
+   "title_id": "PS3ME0001",
+   "content_id": "UP0001-PS3ME0001_00-0000000000000001",
+   "published": "2026-11-01",
+   "notes_url": "https://github.com/trashy12-boop/PS3ME/releases/tag/V01.23",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:ps3me"
    ]
   },
   {
@@ -2009,7 +2970,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player007"
+    "webman:player007",
+    "brewology:ps3mio"
    ]
   },
   {
@@ -2033,13 +2995,14 @@
    "confidence": "curated",
    "origins": [
     "pkg-manager",
-    "webman:emu023"
+    "webman:emu023",
+    "brewology:ps3vecx-tbwcjw"
    ]
   },
   {
    "id": "ps3xploit",
    "name": "PS3Xploit",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -2061,7 +3024,7 @@
   {
    "id": "ps3xploit-flashwriter-unofficial",
    "name": "PS3Xploit Flashwriter [Unofficial]",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -2121,7 +3084,8 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:emu011"
+    "webman:emu011",
+    "brewology:pemu-ps3"
    ]
   },
   {
@@ -2171,9 +3135,32 @@
    ]
   },
   {
+   "id": "psu-manager",
+   "name": "PSU Manager",
+   "category": "Utilities",
+   "version": "61",
+   "via": "author",
+   "repo": "khant735/PS3-PSU-Manager",
+   "tag": "stage6v-phase2-run-61",
+   "file": "ps3psumanager.pkg",
+   "url": "https://github.com/khant735/PS3-PSU-Manager/releases/download/stage6v-phase2-run-61/ps3psumanager.pkg",
+   "size": 3184944,
+   "sha256": "6862b7416c73eb27f1928c4b0feae93d453ef0c596b162b0bba62ade0940037a",
+   "title_id": "PSU000001",
+   "content_id": "UP0001-PSU000001_00-0000000000000000",
+   "published": "2026-11-15",
+   "notes_url": "https://github.com/khant735/PS3-PSU-Manager/releases/tag/stage6v-phase2-run-61",
+   "prerelease": true,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:psu-manager"
+   ]
+  },
+  {
    "id": "psx-ps2-covers-pack",
    "name": "PSX & PS2 Covers Pack",
-   "category": "Other",
+   "category": "Media",
    "version": "1.0",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -2195,7 +3182,7 @@
   {
    "id": "psx-ps2-covers-pack-3d",
    "name": "PSX & PS2 Covers Pack 3D",
-   "category": "Other",
+   "category": "Media",
    "version": "1.0",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -2257,7 +3244,8 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:emu020"
+    "webman:emu020",
+    "brewology:pcsx-rearmed-for-ps3"
    ]
   },
   {
@@ -2280,7 +3268,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:emu019"
+    "webman:emu019",
+    "brewology:puffle3"
    ]
   },
   {
@@ -2303,7 +3292,76 @@
    "console_only": true,
    "confidence": "exact",
    "origins": [
-    "webman:tool002"
+    "webman:tool002",
+    "brewology:qdnsm"
+   ]
+  },
+  {
+   "id": "re3-ps3",
+   "name": "re3-PS3",
+   "category": "Games",
+   "version": "1.6.3alpha",
+   "via": "author",
+   "repo": "stingziz0u/re3-PS3",
+   "tag": "v1.6.3alpha",
+   "file": "re3-ps3-1.6.3-alpha.pkg",
+   "url": "https://github.com/stingziz0u/re3-PS3/releases/download/v1.6.3alpha/re3-ps3-1.6.3-alpha.pkg",
+   "size": 3178992,
+   "sha256": "b0970eeea8db5bfb36457feba20189765d7815e567adb129c9d49352f00461c4",
+   "title_id": "RE3PS3000",
+   "content_id": "UP0001-RE3PS3000_00-0000000000000000",
+   "published": "2026-11-30",
+   "notes_url": "https://github.com/stingziz0u/re3-PS3/releases/tag/v1.6.3alpha",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:re3-ps3"
+   ]
+  },
+  {
+   "id": "rebug-toolbox-multi",
+   "name": "Rebug Toolbox Multi",
+   "category": "Utilities",
+   "version": "2.03.06",
+   "via": "author",
+   "repo": "Joonie86/Rebug-Toolbox",
+   "tag": "2.03.06",
+   "file": "REBUG_TOOLBOX_02.03.06.MULTI.16.pkg.946.v02.03.06_brewology_com.pkg",
+   "url": "https://github.com/Joonie86/Rebug-Toolbox/releases/download/2.03.06/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg.946.v02.03.06_brewology_com.pkg",
+   "size": 1137712,
+   "title_id": "RBGTLBOX2",
+   "content_id": "UP0001-RBGTLBOX2_00-0000000000000000",
+   "published": "2021-07-04",
+   "notes_url": "https://github.com/Joonie86/Rebug-Toolbox/releases/tag/2.03.06",
+   "prerelease": false,
+   "console_only": true,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:rebug-toolbox-multi"
+   ]
+  },
+  {
+   "id": "relcs-ps3",
+   "name": "reLCS PS3",
+   "category": "Games",
+   "version": "1.5.5alpha",
+   "via": "author",
+   "repo": "stingziz0u/reLCS-PS3",
+   "tag": "1.5.5alpha",
+   "file": "res-ps3-1.5.5-alpha.pkg",
+   "url": "https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.5alpha/res-ps3-1.5.5-alpha.pkg",
+   "size": 3955152,
+   "sha256": "dd5d1930c6ba439507710a945fb22a78e864445395eab3b956e68a4844c556cb",
+   "title_id": "RESPS3000",
+   "content_id": "UP0001-RESPS3000_00-0000000000000000",
+   "published": "2026-12-11",
+   "notes_url": "https://github.com/stingziz0u/reLCS-PS3/releases/tag/1.5.5alpha",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:relcs-ps3"
    ]
   },
   {
@@ -2348,7 +3406,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player010"
+    "webman:player010",
+    "brewology:renpy-player"
    ]
   },
   {
@@ -2372,7 +3431,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:player014"
+    "webman:player014",
+    "brewology:resonant-for-plex"
    ]
   },
   {
@@ -2466,6 +3526,29 @@
    ]
   },
   {
+   "id": "revc-ps3",
+   "name": "reVC-PS3",
+   "category": "Games",
+   "version": "1.7.4ALPHA",
+   "via": "author",
+   "repo": "stingziz0u/reVC-PS3",
+   "tag": "v1.7.4ALPHA",
+   "file": "revc-ps3-1.7.4-alpha.pkg",
+   "url": "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg",
+   "size": 3464064,
+   "sha256": "68ad442efae0a012c0341b59ade3696ce1726d42078500cf372dfecb198e058f",
+   "title_id": "REVCPS300",
+   "content_id": "UP0001-REVCPS300_00-0000000000000000",
+   "published": "2026-11-30",
+   "notes_url": "https://github.com/stingziz0u/reVC-PS3/releases/tag/v1.7.4ALPHA",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:revc-ps3"
+   ]
+  },
+  {
    "id": "rise-of-the-triad",
    "name": "Rise of the Triad",
    "category": "Games",
@@ -2485,7 +3568,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:rott-ps3"
    ]
   },
   {
@@ -2535,6 +3619,29 @@
    ]
   },
   {
+   "id": "rsx-diagnostics",
+   "name": "RSX_Diagnostics",
+   "category": "Utilities",
+   "version": "1.12",
+   "via": "author",
+   "repo": "Calyps0man/RSX_Diagnostics",
+   "tag": "SYS_diagnostics_1.12",
+   "file": "PS3_System_Diagnostics_1.12_Test.pkg",
+   "url": "https://github.com/Calyps0man/RSX_Diagnostics/releases/download/SYS_diagnostics_1.12/PS3_System_Diagnostics_1.12_Test.pkg",
+   "size": 599536,
+   "sha256": "53f523a771c36526c08dc813de9a99d5dc6ab2556c20bbbd4a06eae180bfcc4e",
+   "title_id": "SYSD00001",
+   "content_id": "UP0001-SYSD00001_00-SYSTEMDIAGNO0001",
+   "published": "2026-11-19",
+   "notes_url": "https://github.com/Calyps0man/RSX_Diagnostics/releases/tag/SYS_diagnostics_1.12",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:rsx-diagnostics"
+   ]
+  },
+  {
    "id": "saber-plugins",
    "name": "Saber Plugins",
    "category": "Utilities",
@@ -2554,30 +3661,8 @@
    "console_only": true,
    "confidence": "exact",
    "origins": [
-    "webman:mgr032"
-   ]
-  },
-  {
-   "id": "saber-plugins-2",
-   "name": "Saber Plugins",
-   "category": "Utilities",
-   "version": "1.00",
-   "via": "mirror",
-   "repo": "aldostools/Resources",
-   "tag": "Addons",
-   "file": "BootGallery.pkg",
-   "url": "https://github.com/aldostools/Resources/releases/download/Addons/BootGallery.pkg",
-   "size": 16866128,
-   "sha256": "5bcba425ab83fc57cc52c05daa10dd677fa231841df36c536a2b553907e608eb",
-   "title_id": "BGAL00001",
-   "content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
-   "published": "2026-11-29",
-   "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
-   "prerelease": false,
-   "console_only": true,
-   "confidence": "none",
-   "origins": [
-    "webman:mgr033"
+    "webman:mgr032",
+    "brewology:saberplugins"
    ]
   },
   {
@@ -2600,7 +3685,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:mgr026"
+    "webman:mgr026",
+    "brewology:saberfetch-2"
    ]
   },
   {
@@ -2623,7 +3709,8 @@
    "console_only": false,
    "confidence": "name",
    "origins": [
-    "webman:emu004"
+    "webman:emu004",
+    "brewology:salsa64"
    ]
   },
   {
@@ -2647,7 +3734,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:emu003"
+    "webman:emu003",
+    "brewology:salsads"
    ]
   },
   {
@@ -2669,7 +3757,8 @@
    "console_only": false,
    "confidence": "guess",
    "origins": [
-    "webman:emu007"
+    "webman:emu007",
+    "brewology:scummvm"
    ]
   },
   {
@@ -2692,7 +3781,31 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:sdlpop-ps3"
+   ]
+  },
+  {
+   "id": "segasonic-port-ps3",
+   "name": "segasonic-port-ps3",
+   "category": "Utilities",
+   "version": "1.00",
+   "via": "author",
+   "repo": "DropSonic0/segasonic-port-ps3",
+   "tag": "releases",
+   "file": "SEGASONIC.pkg",
+   "url": "https://github.com/DropSonic0/segasonic-port-ps3/releases/download/releases/SEGASONIC.pkg",
+   "size": 2224512,
+   "sha256": "0e5e0a28b8807eda9b0e1baf43251b8c18fe1c7cce3a6e60c1637d8a38f0f88d",
+   "title_id": "SEGASONIC",
+   "content_id": "UP0001-SEGASONIC_00-0000000000000000",
+   "published": "2026-10-31",
+   "notes_url": "https://github.com/DropSonic0/segasonic-port-ps3/releases/tag/releases",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:segasonic-port-ps3"
    ]
   },
   {
@@ -2714,7 +3827,8 @@
    "console_only": true,
    "confidence": "none",
    "origins": [
-    "webman:mgr014"
+    "webman:mgr014",
+    "brewology:simple-file-manager"
    ]
   },
   {
@@ -2737,7 +3851,8 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:mgr004"
+    "webman:mgr004",
+    "brewology:spookyflow"
    ]
   },
   {
@@ -2760,7 +3875,31 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player009"
+    "webman:player009",
+    "brewology:spotify-ps3"
+   ]
+  },
+  {
+   "id": "super-mario-war",
+   "name": "Super Mario War",
+   "category": "Games",
+   "version": "1.8_r12",
+   "via": "author",
+   "repo": "blckbearx/SMW-PS3",
+   "tag": "1.8_r12",
+   "file": "Super_Mario_War-1.8_r12.pkg",
+   "url": "https://github.com/blckbearx/SMW-PS3/releases/download/1.8_r12/Super_Mario_War-1.8_r12.pkg",
+   "size": 21850608,
+   "sha256": "44120465813551cda1731f15917d1949f977dafd6f4a7593a306d3800e481fb5",
+   "title_id": "SMW00PS33",
+   "content_id": "UP0001-SMW00PS33_00-0000000000000000",
+   "published": "2025-11-26",
+   "notes_url": "https://github.com/blckbearx/SMW-PS3/releases/tag/1.8_r12",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:super-mario-war"
    ]
   },
   {
@@ -2805,7 +3944,32 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:mgr025"
+    "webman:mgr025",
+    "brewology:swarm"
+   ]
+  },
+  {
+   "id": "tee-benchmark",
+   "name": "TEE Benchmark",
+   "category": "Utilities",
+   "version": "1.0.0",
+   "via": "author",
+   "repo": "TheErsysEnding/TEE-PS3-Benchmark",
+   "tag": "v1.0.0",
+   "file": "TEE-PS3-Benchmark-v1.0.0.pkg",
+   "url": "https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/download/v1.0.0/TEE-PS3-Benchmark-v1.0.0.pkg",
+   "size": 2626528,
+   "sha256": "da60b091d0a7713699ae3b4d65d06246230a8f3d379f1f526ec0f58810d85faf",
+   "title_id": "TEEBENCH1",
+   "content_id": "UP0001-TEEBENCH1_00-0000000000000000",
+   "published": "2026-11-22",
+   "notes_url": "https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/tag/v1.0.0",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "author",
+   "origins": [
+    "webman:tool005",
+    "brewology:tee-benchmark-ps3"
    ]
   },
   {
@@ -2832,6 +3996,53 @@
    ]
   },
   {
+   "id": "cell-stream",
+   "name": "TEE Remote Play",
+   "category": "Utilities",
+   "version": "1.1.1",
+   "via": "author",
+   "repo": "TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming",
+   "tag": "v1.1.1",
+   "file": "TEE-Remote-Play-v1.1.0.pkg",
+   "url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg",
+   "size": 442656,
+   "sha256": "f5a2f4120d3c4b87923d3cf0e164794451f2a92b7c7d89ba469a8857bab12a4f",
+   "title_id": "TEECRPMX1",
+   "content_id": "HB0001-TEECRPMX1_00-TEECELLRPMAX0001",
+   "published": "2026-10-01",
+   "notes_url": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/tag/v1.1.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "exact",
+   "origins": [
+    "webman:mgr016",
+    "brewology:tee-remote-play"
+   ]
+  },
+  {
+   "id": "tee-witch-ps3-twitch-player",
+   "name": "TEE Witch PS3 Twitch Player",
+   "category": "Utilities",
+   "version": "1.0.0",
+   "via": "author",
+   "repo": "TheErsysEnding/TEE-Witch-PS3",
+   "tag": "v1.0.0",
+   "file": "TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg",
+   "url": "https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/download/v1.0.0/TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg",
+   "size": 1871328,
+   "sha256": "dea1494222ccd96e779343db2917d24f6f77e78c153bfe57fa2eec85c6a29af5",
+   "title_id": "TEEW00001",
+   "content_id": "HB0001-TEEW00001_00-TEEWITCHPS300001",
+   "published": "2026-11-22",
+   "notes_url": "https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/tag/v1.0.0",
+   "prerelease": false,
+   "console_only": true,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:tee-witch-ps3-twitch-stream-player"
+   ]
+  },
+  {
    "id": "tee-vanced-yt-player",
    "name": "TEE-Vanced YT Player",
    "category": "Media",
@@ -2851,7 +4062,31 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player002"
+    "webman:player002",
+    "brewology:tee-vanced-yt-player"
+   ]
+  },
+  {
+   "id": "th06",
+   "name": "th06",
+   "category": "Games",
+   "version": "1.00",
+   "via": "author",
+   "repo": "DropSonic0/th06",
+   "tag": "Releases",
+   "file": "TOUHOU-KOUMAYOU-PS3.pkg",
+   "url": "https://github.com/DropSonic0/th06/releases/download/Releases/TOUHOU-KOUMAYOU-PS3.pkg",
+   "size": 7590128,
+   "sha256": "b323cdb4f2f6b90e8becf763eff1f052c750b0f58fd6f3adeaaca4c8470fca61",
+   "title_id": "TH06PORT0",
+   "content_id": "UP0001-TH06PORT0_00-0000000000000000",
+   "published": "2026-07-29",
+   "notes_url": "https://github.com/DropSonic0/th06/releases/tag/Releases",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:th06"
    ]
   },
   {
@@ -2874,7 +4109,8 @@
    "console_only": true,
    "confidence": "exact",
    "origins": [
-    "webman:tool006"
+    "webman:tool006",
+    "brewology:thermal-bench"
    ]
   },
   {
@@ -2897,7 +4133,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:tyrquakecell"
    ]
   },
   {
@@ -2919,7 +4156,31 @@
    "console_only": false,
    "confidence": "none",
    "origins": [
-    "webman:emu009"
+    "webman:emu009",
+    "brewology:uae4all2-hd"
+   ]
+  },
+  {
+   "id": "ufotester-deadpixelps3",
+   "name": "UFOTESTER-DEADPIXELPS3",
+   "category": "Utilities",
+   "version": "0.1-1127-2225",
+   "via": "author",
+   "repo": "animekai/UFOTESTER-DEADPIXELPS3",
+   "tag": "v0.1-1127-2225",
+   "file": "Test-Fixers_PS3_v0.1_1127-2225.pkg",
+   "url": "https://github.com/animekai/UFOTESTER-DEADPIXELPS3/releases/download/v0.1-1127-2225/Test-Fixers_PS3_v0.1_1127-2225.pkg",
+   "size": 167872,
+   "sha256": "4601c6ea9ac1917365b8fa0d34e13e27c7ffbda82e781f1c39dcd2b2022d089c",
+   "title_id": "TESTFIX01",
+   "content_id": "UP0001-TESTFIX01_00-0000000000000000",
+   "published": "2026-11-28",
+   "notes_url": "https://github.com/animekai/UFOTESTER-DEADPIXELPS3/releases/tag/v0.1-1127-2225",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:ufotester-deadpixelps3"
    ]
   },
   {
@@ -2987,7 +4248,8 @@
    "confidence": "exact",
    "origins": [
     "pkg-manager",
-    "webman:emu017"
+    "webman:emu017",
+    "brewology:vice4ps3"
    ]
   },
   {
@@ -3014,9 +4276,32 @@
    ]
   },
   {
+   "id": "vlaunchself",
+   "name": "vLaunchSELF",
+   "category": "Utilities",
+   "version": "1.0.1",
+   "via": "author",
+   "repo": "VTSTech/vLaunchSELF",
+   "tag": "1.0.1",
+   "file": "vLaunchSELF.pkg",
+   "url": "https://github.com/VTSTech/vLaunchSELF/releases/download/1.0.1/vLaunchSELF.pkg",
+   "size": 160960,
+   "sha256": "4d100fefe0cd9de16b4d17a2bfd9d05f1748ab63d7ddc98a87640a6adb02e686",
+   "title_id": "VTSTECH02",
+   "content_id": "UP0001-VTSTECH02_00-0000000000000000",
+   "published": "2026-08-20",
+   "notes_url": "https://github.com/VTSTech/vLaunchSELF/releases/tag/1.0.1",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "brewology",
+   "origins": [
+    "brewology:vlaunchself"
+   ]
+  },
+  {
    "id": "webman-coverflow",
    "name": "webMAN Coverflow",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -3038,7 +4323,7 @@
   {
    "id": "webman-file-manager",
    "name": "webMAN File Manager",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -3078,13 +4363,14 @@
    "confidence": "own",
    "origins": [
     "pkg-manager",
-    "webman:app102"
+    "webman:app102",
+    "brewology:webman-mod"
    ]
   },
   {
    "id": "webman-mod-loader-from-xmb",
    "name": "webMAN MOD Loader from XMB",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -3106,7 +4392,7 @@
   {
    "id": "webman-setup",
    "name": "webMAN Setup",
-   "category": "Other",
+   "category": "Utilities",
    "version": "1.00",
    "via": "pinned",
    "repo": "aldostools/Resources",
@@ -3166,7 +4452,8 @@
    "console_only": false,
    "confidence": "curated",
    "origins": [
-    "pkg-manager"
+    "pkg-manager",
+    "brewology:yamagi-quake2-ps3"
    ]
   },
   {
@@ -3189,7 +4476,8 @@
    "console_only": false,
    "confidence": "exact",
    "origins": [
-    "webman:player003"
+    "webman:player003",
+    "brewology:yo-player"
    ]
   }
  ]

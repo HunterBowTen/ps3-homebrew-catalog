@@ -1,5 +1,25 @@
 {
   "DATA": {
+    "https://github.com/theheroGAC/2ship2harkinian/releases/download/1.01/2Ship2Harkinian-PS3.pkg": {
+      "title_id": "SH2HPS300",
+      "content_id": "UP0001-SH2HPS300_00-0000000000000000",
+      "region": "ALL",
+      "name": "2 Ship 2 Harkinian",
+      "version": "1.01",
+      "release": "12-04-2026",
+      "size": 12996080,
+      "homebrew_category": "Games",
+      "developer": "theheroGAC",
+      "metadata_source": "https://github.com/theheroGAC/2ship2harkinian",
+      "min_fw": "3.40",
+      "app_ver": "01.00",
+      "sha256": "cc8953d86c7e8d31ec7e071fd3e07eed98c435d419cb0a326664907b700db85f",
+      "release_date": "2026-12-04",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/2-ship-2-harkinian.png",
+      "store_url": "https://store.brewology.com/ps3/2ship2harkinian/",
+      "downloads": 420,
+      "store_date": "2026-12-04"
+    },
     "https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.28/ps1_netemu_v2.28.pkg": {
       "title_id": "PS1NMPTCH",
       "content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
@@ -17,7 +37,7 @@
       "app_ver": "02.28",
       "sha256": "53fffec35b0b8ea5979c5038a4dae387eb4a7963bfc567b1464c3567acb5a5f9",
       "release_date": "2026-11-20",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS1NMPTCH.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps1-netemu-install-ps1-netemu-patcher.png"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg": {
       "title_id": "INSTALLER",
@@ -26,7 +46,7 @@
       "name": "[PS2 GXEMU] Install ps2_gxemu configs only",
       "release": "01-24-2025",
       "size": 238496,
-      "homebrew_category": "Other",
+      "homebrew_category": "Emulators",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "console_only": true,
@@ -48,7 +68,7 @@
       "app_ver": "02.16",
       "sha256": "c1b14815eea4538ba4f5b7136e3e32bf20a08269dfec6edc401de971d40e94d6",
       "release_date": "2026-11-24",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS2NMPTCH.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps2-netemu-install-ps2-netemu-patcher.png"
     },
     "https://github.com/spookyjbp/air-ps3-visualizer/releases/download/v1.0.0/air-ps3-visualizer-1.0.0.pkg": {
       "title_id": "AIRPLAY03",
@@ -65,7 +85,10 @@
       "app_ver": "01.00",
       "sha256": "1a6a5e4e1a8df67040152faf6153e2b1a583159d2c3694cb59ad10cd34d3c8c7",
       "release_date": "2026-11-16",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/AIRPLAY03.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/air-ps3-visualizer.png",
+      "store_url": "https://store.brewology.com/ps3/air-ps3-visualizer/",
+      "downloads": 248,
+      "store_date": "2026-11-16"
     },
     "https://github.com/MKWorldWide/ps3-airplay/releases/download/v1.0.0/ps3-airplay-receiver-1.0.0.pkg": {
       "title_id": "AIRPLAY02",
@@ -83,7 +106,29 @@
       "app_ver": "01.00",
       "sha256": "b815536168c5c1994ff6a5bb79f4aa16ffed6720691239bd9066e0a9e2075c43",
       "release_date": "2026-11-08",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/AIRPLAY02.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/airplay-receiver.png",
+      "store_url": "https://store.brewology.com/ps3/air-ps3/",
+      "downloads": 546,
+      "store_date": "2026-11-08"
+    },
+    "https://github.com/bucanero/ansiview-ps3/releases/download/v0.5.0/ansiview-ps3.pkg": {
+      "title_id": "NP0ANSIVW",
+      "content_id": "UP0001-NP0ANSIVW_00-0000000000000000",
+      "region": "ALL",
+      "name": "ANSi View",
+      "version": "0.5.0",
+      "release": "05-16-2020",
+      "size": 4356032,
+      "homebrew_category": "Utilities",
+      "description": "ANSi View",
+      "developer": "bucanero",
+      "metadata_source": "https://github.com/bucanero/ansiview-ps3",
+      "min_fw": "3.40",
+      "app_ver": "00.50",
+      "release_date": "2020-05-16",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ansi-view.png",
+      "store_url": "https://store.brewology.com/ps3/ansi-view/",
+      "store_date": "2020-05-16"
     },
     "https://github.com/bucanero/apollo-ps3/releases/download/v2.4.0/apollo-ps3.pkg": {
       "title_id": "NP0APOLLO",
@@ -101,7 +146,12 @@
       "app_ver": "02.40",
       "sha256": "adae4a71f08b1c2c8e16924ca27dce79a15453d28f19dfc9e16c04d1bad9e9af",
       "release_date": "2026-10-17",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NP0APOLLO.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/apollo-save-tool.png",
+      "store_url": "https://store.brewology.com/ps3/apollo-save-tool/",
+      "downloads": 705501,
+      "month_rank": 3,
+      "month_downloads": 11271,
+      "store_date": "2026-10-17"
     },
     "https://github.com/bucanero/ArtemisPS3/releases/download/r6.4/ArtemisPS3-GUI.pkg": {
       "title_id": "ARTPS3001",
@@ -119,7 +169,30 @@
       "console_only": true,
       "app_ver": "00.64",
       "release_date": "2025-02-23",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ARTPS3001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/artemis-gui-cheats.png",
+      "store_url": "https://store.brewology.com/ps3/artemisps3/",
+      "downloads": 472878,
+      "store_date": "2025-02-23"
+    },
+    "https://github.com/richard1222/Atari4PS3/releases/download/v1.0.1/Atari4PS3-v1.0.1.pkg": {
+      "title_id": "ATAR00001",
+      "content_id": "UP0001-ATAR00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Atari4PS3",
+      "version": "1.0.1",
+      "release": "11-14-2026",
+      "size": 14136528,
+      "homebrew_category": "Emulators",
+      "developer": "richard1222",
+      "metadata_source": "https://github.com/richard1222/Atari4PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "ab6b4a975058e46ddfb162c3bd89925bbf6d4cf916110253f51566612890767b",
+      "release_date": "2026-11-14",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/atari4ps3.png",
+      "store_url": "https://store.brewology.com/ps3/atari4ps3/",
+      "downloads": 191,
+      "store_date": "2026-11-14"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01003_Auto_Fix_Clock.pkg": {
       "title_id": "LINK01003",
@@ -136,7 +209,85 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-04-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01003.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/auto-fix-clock.png"
+    },
+    "https://github.com/hmderdoc/avatar_chat_ps3/releases/download/v0.3.0-alpha.2/avatar_chat_ps3_v0.3.0-alpha.2.pkg": {
+      "title_id": "AVCH00001",
+      "content_id": "UP0001-AVCH00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Avatar Chat",
+      "version": "0.3.0-alpha.2",
+      "release": "11-03-2026",
+      "size": 933104,
+      "homebrew_category": "Utilities",
+      "description": "avatar chat for Playstation 3",
+      "developer": "hmderdoc",
+      "metadata_source": "https://github.com/hmderdoc/avatar_chat_ps3",
+      "min_fw": "3.40",
+      "app_ver": "01.00",
+      "sha256": "810a6324b2fe6d4d1977c89b5a5c1049a38c29c3e70652d80231649836b83303",
+      "release_date": "2026-11-03",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/avatar-chat.png",
+      "store_url": "https://store.brewology.com/ps3/avatar-chat/",
+      "downloads": 112,
+      "store_date": "2026-11-03"
+    },
+    "https://github.com/jmgk77/BARULANDIA.PS3/releases/download/v3/BARULANDIA.PS3.pkg": {
+      "title_id": "SDL20BARU",
+      "content_id": "UP0001-SDL20BARU_00-0000000000000000",
+      "region": "ALL",
+      "name": "Barulandia",
+      "version": "3",
+      "release": "11-15-2020",
+      "size": 4039872,
+      "homebrew_category": "Games",
+      "description": "PlayStation 3 (PS3) port of the game Barulandia (https://play.google.com/store/apps/details?id=barulandia.br.com.jmgk)",
+      "developer": "jmgk77",
+      "metadata_source": "https://github.com/jmgk77/BARULANDIA.PS3",
+      "min_fw": "1.50",
+      "app_ver": "00.01",
+      "release_date": "2020-11-15",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/barulandia.png",
+      "store_url": "https://store.brewology.com/ps3/barulandia/",
+      "store_date": "2020-11-15"
+    },
+    "https://github.com/Kur1oR3iko/bibilabu/releases/download/v1.0.1beta/bibilabu-PS3-1.0.1beta-fw3.55.pkg": {
+      "title_id": "WILIPRB01",
+      "content_id": "UP0001-WILIPRB01_00-0000000000000000",
+      "region": "ALL",
+      "name": "bibilabu",
+      "version": "1.0.1beta",
+      "release": "11-17-2026",
+      "size": 10419104,
+      "homebrew_category": "Utilities",
+      "description": "ps3平台的b站客户端，采用xmb设计",
+      "developer": "Kur1oR3iko",
+      "metadata_source": "https://github.com/Kur1oR3iko/bibilabu",
+      "sha256": "702300713bc06bb9105b64a3508c53f71de81054de0b3bea972f67e8955e7afe",
+      "release_date": "2026-11-17",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/bibilabu.png",
+      "store_url": "https://store.brewology.com/ps3/bibilabu/",
+      "store_date": "2026-11-08"
+    },
+    "https://github.com/richard1222/BootGallery/releases/download/v1.00/BootGallery-v1.00.pkg": {
+      "title_id": "BGAL00001",
+      "content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
+      "region": "ALL",
+      "name": "BootGallery",
+      "version": "1.00",
+      "release": "11-26-2026",
+      "size": 16866128,
+      "homebrew_category": "Utilities",
+      "developer": "richard1222",
+      "metadata_source": "https://github.com/richard1222/BootGallery",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "5bcba425ab83fc57cc52c05daa10dd677fa231841df36c536a2b553907e608eb",
+      "release_date": "2026-11-26",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/bootgallery.png",
+      "store_url": "https://store.brewology.com/ps3/bootgallery/",
+      "downloads": 275,
+      "store_date": "2026-11-26"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02010_Brewology.pkg": {
       "title_id": "LINK02010",
@@ -146,13 +297,12 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 7280,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02010.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/richard1222/BrewStore/releases/download/v1.03/BrewStore-v1.03.pkg": {
       "title_id": "STOR00001",
@@ -169,7 +319,31 @@
       "app_ver": "01.03",
       "sha256": "e5e8458b7b4fd9479af4b836813e3e0baa88377e2d2325b8cc81788bc3631d0d",
       "release_date": "2026-11-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/STOR00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewstore.png",
+      "store_url": "https://store.brewology.com/ps3/brewstore-2/",
+      "downloads": 2226,
+      "store_date": "2026-11-30"
+    },
+    "https://github.com/theheroGAC/Cannonball-PS3/releases/download/1.01/Cannonball_PS3.pkg": {
+      "title_id": "CNBLPS300",
+      "content_id": "UP0001-CNBLPS300_00-0000000000000000",
+      "region": "ALL",
+      "name": "Cannonball-PS3",
+      "version": "1.01",
+      "release": "12-04-2026",
+      "size": 2329296,
+      "homebrew_category": "Games",
+      "description": "Cannonball is a modern re-implementation of Sega's arcade classic OutRun for PS3",
+      "developer": "theheroGAC",
+      "metadata_source": "https://github.com/theheroGAC/Cannonball-PS3",
+      "min_fw": "3.40",
+      "app_ver": "01.05",
+      "sha256": "3c820f4bf525c573a9d150d01c4f0cc819f191eb20b95198001ef9a06e16977b",
+      "release_date": "2026-12-04",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cannonball-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/cannonball-ps3/",
+      "downloads": 193,
+      "store_date": "2026-12-04"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_media_player_canyons.pkg": {
       "title_id": "INSTALLER",
@@ -183,6 +357,26 @@
       "metadata_source": "https://github.com/aldostools/Resources",
       "console_only": true,
       "release_date": "2022-05-13"
+    },
+    "https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg": {
+      "title_id": "CCLE00001",
+      "content_id": "UP0001-CCLE00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Celeste Classic PS3",
+      "version": "1.2.1",
+      "release": "12-09-2026",
+      "size": 14099376,
+      "homebrew_category": "Games",
+      "description": "Um port de celeste classic para ps3.",
+      "developer": "darekus",
+      "metadata_source": "https://github.com/darekus/cclesteps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "e6c0bfb5033f0926845392a54a9e495c09eee41a364a3ee864eb3ea843af55c8",
+      "release_date": "2026-12-09",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/celeste-classic-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/celeste-classic-ps3/",
+      "store_date": "2026-12-09"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/CELL.pkg": {
       "title_id": "CELL00001",
@@ -198,25 +392,10 @@
       "app_ver": "01.00",
       "sha256": "c29af910b170e691da3cf338953182ad09f334c3cec7fb4c7897632fd199c485",
       "release_date": "2026-11-13",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CELL00001.png"
-    },
-    "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg": {
-      "title_id": "TEECRPMX1",
-      "content_id": "HB0001-TEECRPMX1_00-TEECELLRPMAX0001",
-      "region": "ALL",
-      "name": "Cell Stream",
-      "version": "1.1.1",
-      "release": "10-01-2026",
-      "size": 442656,
-      "homebrew_category": "Utilities",
-      "description": "TEE PS3 Remoteplay — PC games on PS3, streaming. Play your PC games on a PlayStation 3 with the PS3 controller: Linux server (.deb), the PS3 app (.pkg), Windows server to follow. Up to 1080p60, ~25 ms.",
-      "developer": "mohasi",
-      "metadata_source": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming",
-      "min_fw": "4.75",
-      "app_ver": "01.00",
-      "sha256": "f5a2f4120d3c4b87923d3cf0e164794451f2a92b7c7d89ba469a8857bab12a4f",
-      "release_date": "2026-10-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/TEECRPMX1.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cell-social-media.png",
+      "store_url": "https://store.brewology.com/ps3/cell/",
+      "downloads": 1430,
+      "store_date": "2026-11-11"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/cell-stream.pkg": {
       "title_id": "CELSTRM01",
@@ -233,7 +412,10 @@
       "app_ver": "01.91",
       "sha256": "73ad69cf264e432bf87bc9cbfafbfcf53e1b77f5d3de5a3f3fcf036336d0b114",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CELSTRM01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-remote-play.png",
+      "store_url": "https://store.brewology.com/ps3/cell-stream/",
+      "downloads": 2522,
+      "store_date": "2026-09-13"
     },
     "https://github.com/ryanradder11/CELL-8/releases/download/v1.2.0/Cell-8.pkg": {
       "title_id": "CELL80001",
@@ -251,7 +433,9 @@
       "app_ver": "01.00",
       "sha256": "6ceffe2d7814cc9e6b1844b5fe7e12bd36481ebdfc7f4c7cd8eff109348b73e2",
       "release_date": "2026-09-13",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CELL80001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cell-8.png",
+      "store_url": "https://store.brewology.com/ps3/cell-8/",
+      "store_date": "2026-09-13"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/Cell64.pkg": {
       "title_id": "CLFI00001",
@@ -268,7 +452,31 @@
       "app_ver": "03.23",
       "sha256": "4b1aaed243829403271719cc07d6029f6a168fe55c858f797e851da333bdb84a",
       "release_date": "2026-10-25",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CLFI00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cell64.png",
+      "store_url": "https://store.brewology.com/ps3/cell64/",
+      "downloads": 5724,
+      "store_date": "2026-10-24"
+    },
+    "https://github.com/stingziz0u/CellBandicoot/releases/download/0.1/cellbandicoot-0.1.pkg": {
+      "title_id": "CRASH1PS3",
+      "content_id": "UP0001-CRASH1PS3_00-0000000000000000",
+      "region": "ALL",
+      "name": "CellBandicoot",
+      "version": "0.1",
+      "release": "12-08-2026",
+      "size": 696352,
+      "homebrew_category": "Games",
+      "description": "A homebrew port of C1 running natively on the PS3",
+      "developer": "stingziz0u",
+      "metadata_source": "https://github.com/stingziz0u/CellBandicoot",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "6c11f194dabe585c42c5471112d68a3bc6c724739614c19744d113c65db6baac",
+      "release_date": "2026-12-08",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cellbandicoot.png",
+      "store_url": "https://store.brewology.com/ps3/cellbandicoot/",
+      "downloads": 119,
+      "store_date": "2026-12-08"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_coldboot_sounds.pkg": {
       "title_id": "INSTALLER",
@@ -282,6 +490,27 @@
       "metadata_source": "https://github.com/aldostools/Resources",
       "console_only": true,
       "release_date": "2022-05-13"
+    },
+    "https://github.com/MattyKen619/Conker-PS3-Port/releases/download/2.0/ConkersBadFurDay_PS3_2.0.pkg": {
+      "title_id": "CNKR00001",
+      "content_id": "UP0001-CNKR00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Conker's Bad Fur Day PS3 Port",
+      "version": "2.0",
+      "release": "11-27-2026",
+      "size": 6757520,
+      "homebrew_category": "Games",
+      "description": "A port of the PC recomp of Conker's Bad Fur Day to the PS3.",
+      "developer": "MattyKen619",
+      "metadata_source": "https://github.com/MattyKen619/Conker-PS3-Port",
+      "min_fw": "1.80",
+      "app_ver": "02.00",
+      "sha256": "33cb5a5f9a1d30ae02079456b3a38bb7872cbcc35bece398d9ce838253a6fee4",
+      "release_date": "2026-11-27",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/conker-s-bad-fur-day-ps3-port.png",
+      "store_url": "https://store.brewology.com/ps3/conker-ps3-port/",
+      "downloads": 777,
+      "store_date": "2026-11-27"
     },
     "https://github.com/richard1222/ControllerTester/releases/download/v1.00/ControllerTester-v1.00.pkg": {
       "title_id": "PADT00001",
@@ -299,7 +528,10 @@
       "app_ver": "01.00",
       "sha256": "396f4e4dac5505b0a190a526a7a13a4312157fa4fbc310a20905dcd23e774f9d",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PADT00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/controller-tester.png",
+      "store_url": "https://store.brewology.com/ps3/controller-tester/",
+      "downloads": 507,
+      "store_date": "2026-12-08"
     },
     "https://github.com/theheroGAC/CPC4PS3/releases/download/1.00/CPC4PS3.pkg": {
       "title_id": "CPC4PS300",
@@ -317,7 +549,10 @@
       "app_ver": "01.00",
       "sha256": "967b4d0393882174aa21e4123c3f9ef5f7476c1620a8a0e474fd6a9d8113e64f",
       "release_date": "2026-11-14",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CPC4PS300.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cpc4ps3.png",
+      "store_url": "https://store.brewology.com/ps3/cpc4ps3/",
+      "downloads": 124,
+      "store_date": "2026-11-14"
     },
     "https://github.com/stingziz0u/crispycell/releases/download/1.6/CrispyDoom-1.6.pkg": {
       "title_id": "CRISPDOOM",
@@ -335,7 +570,31 @@
       "app_ver": "01.00",
       "sha256": "a62b830211af50145cb93ee29d869f6f333b8a72cfdca8ef2742a0317071037f",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CRISPDOOM.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/crispy-doom.png",
+      "store_url": "https://store.brewology.com/ps3/crispycell/",
+      "downloads": 688,
+      "store_date": "2026-11-26"
+    },
+    "https://github.com/Gabarsolon/ps3-240p/releases/download/v1.6.1/CRT-Toolset-1.6.1.pkg": {
+      "title_id": "PS240P001",
+      "content_id": "UP0001-PS240P001_00-PS3240PSWITCH001",
+      "region": "ALL",
+      "name": "CRT Toolset",
+      "version": "1.6.1",
+      "release": "11-21-2026",
+      "size": 379136,
+      "homebrew_category": "Utilities",
+      "description": "Research: can a PS3 output native 240p/288p over analog AV?",
+      "developer": "Gabarsolon",
+      "metadata_source": "https://github.com/Gabarsolon/ps3-240p",
+      "min_fw": "1.80",
+      "app_ver": "01.82",
+      "sha256": "1609ff9a6b620b1142f8ccd9bba08e2ac2f9db48e452351fa355150b310841c1",
+      "release_date": "2026-11-21",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/crt-toolset.png",
+      "store_url": "https://store.brewology.com/ps3/crt-toolset/",
+      "downloads": 456,
+      "store_date": "2026-11-21"
     },
     "https://github.com/patnog/crtube/releases/download/v2.4.3/crtube.pkg": {
       "title_id": "CRTUBE001",
@@ -353,7 +612,29 @@
       "app_ver": "02.43",
       "sha256": "2b646830f126e1e774122548def1fd321ad5aeed2ae32c82a1243bfa1a05577a",
       "release_date": "2026-11-21",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CRTUBE001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/crtube.png",
+      "store_url": "https://store.brewology.com/ps3/crtube/",
+      "downloads": 1627,
+      "store_date": "2026-11-21"
+    },
+    "https://github.com/ez2torta/cvs2-ps3/releases/download/ps3-v0.4-exp/cvs2_arcade.pkg": {
+      "title_id": "CVS2NAT01",
+      "content_id": "UP0001-CVS2NAT01_00-0000000000000000",
+      "region": "ALL",
+      "name": "cvs2-ps3",
+      "version": "0.4",
+      "release": "12-03-2026",
+      "size": 2032848,
+      "homebrew_category": "Games",
+      "developer": "ez2torta",
+      "metadata_source": "https://github.com/ez2torta/cvs2-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "de334ec76e16d0fb14570406f2423d2c8b3e75e63463df527d83a0afe71f9f2b",
+      "release_date": "2026-12-03",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cvs2-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/cvs2-ps3/",
+      "store_date": "2026-12-01"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/DeepPlay.pkg": {
       "title_id": "DEEPPLAY1",
@@ -369,7 +650,10 @@
       "app_ver": "00.07",
       "sha256": "357146801c5e71b0bf21d8e9cc6f05ba9e8018a686257c27b73fe8be22f1c32d",
       "release_date": "2026-12-09",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/DEEPPLAY1.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/deepplay.png",
+      "store_url": "https://store.brewology.com/ps3/deepplay/",
+      "downloads": 9547,
+      "store_date": "2026-11-16"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/DeepWater.pkg": {
       "title_id": "DEEPWATR1",
@@ -385,7 +669,28 @@
       "app_ver": "00.74",
       "sha256": "42330c6bd17cd88dd2c6f94d8dbc597407a09cef310fa0a301e8719d64c38ee8",
       "release_date": "2026-11-18",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/DEEPWATR1.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/deepwater.png"
+    },
+    "https://github.com/kadorna1/DevilutionX-ps3/releases/download/ps3-port-2026.11.06/devilutionx-ps3-gnpdrm.pkg": {
+      "title_id": "DEVILUT00",
+      "content_id": "UP0001-DEVILUT00_00-0000000000000000",
+      "region": "ALL",
+      "name": "DevilutionX PS3",
+      "version": "2026.11.06",
+      "release": "11-06-2026",
+      "size": 17725824,
+      "homebrew_category": "Games",
+      "description": "Diablo build for modern operating systems",
+      "developer": "kadorna1",
+      "metadata_source": "https://github.com/kadorna1/DevilutionX-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "01d80938e3cb35f005d365b1912e52594dee0be70586dc59664cbb1b83107a89",
+      "release_date": "2026-11-06",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/devilutionx-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/devilutionx-ps3/",
+      "downloads": 280,
+      "store_date": "2026-11-06"
     },
     "https://github.com/stingziz0u/doom64-ps3/releases/download/v1.0/doom64-ps3-1.0.pkg": {
       "title_id": "DOOM64CEL",
@@ -403,7 +708,69 @@
       "app_ver": "01.00",
       "sha256": "70e099351278d16df36e3637d9bad82e6611f19c4c71ce5d9fe8dcd06093a060",
       "release_date": "2026-09-24",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/DOOM64CEL.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/doom-64.png"
+    },
+    "https://github.com/tpolasek/dragonfly-quake-ps3/releases/download/1.0.0/dragonfly-quake.pkg": {
+      "title_id": "CHQK00001",
+      "content_id": "UP0000-CHQK00001_00-0000000000000001",
+      "region": "ALL",
+      "name": "Dragonfly Quake",
+      "version": "1.0.0",
+      "release": "07-02-2026",
+      "size": 717824,
+      "homebrew_category": "Games",
+      "description": "Dragonfly Quake PS3 - Based on DOS Quake I ported to PS3",
+      "developer": "tpolasek",
+      "metadata_source": "https://github.com/tpolasek/dragonfly-quake-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "00e73a705503ca9c1df13f674a5a6120c95caa3ed865f5fb8b217e2f7f4256a9",
+      "release_date": "2026-07-02",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/dragonfly-quake.png",
+      "store_url": "https://store.brewology.com/ps3/dragonfly-quake/",
+      "store_date": "2026-07-02"
+    },
+    "https://github.com/richard1222/DreamShelf/releases/download/v0.1.9/DreamShelf-v0.1.9.pkg": {
+      "title_id": "THMS00001",
+      "content_id": "UP0001-THMS00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "DreamShelf",
+      "version": "0.1.9",
+      "release": "11-25-2026",
+      "size": 20176192,
+      "homebrew_category": "Utilities",
+      "description": "A Dreamcast-inspired PS3 theme downloader with multiple catalogs, paging and cached browsing.",
+      "developer": "richard1222",
+      "metadata_source": "https://github.com/richard1222/DreamShelf",
+      "min_fw": "1.80",
+      "app_ver": "01.09",
+      "sha256": "7a9312efb304f0df5ee6f414dac690585db5f042e0ef1a39e88a3f1a88f087f0",
+      "release_date": "2026-11-25",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/dreamshelf.png",
+      "store_url": "https://store.brewology.com/ps3/dreamshelf/",
+      "downloads": 508,
+      "store_date": "2026-11-25"
+    },
+    "https://github.com/Gadega/duskdega/releases/download/v0.1.0-beta/Duskdega.pkg": {
+      "title_id": "DUSK00001",
+      "content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
+      "region": "ALL",
+      "name": "Duskdega",
+      "version": "0.1.0-beta",
+      "release": "11-28-2026",
+      "size": 9497520,
+      "homebrew_category": "Games",
+      "description": "Dusklight (Twilight Princess) running natively on the PS3. Very early beta. No game data included.",
+      "developer": "Gadega",
+      "metadata_source": "https://github.com/Gadega/duskdega",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "fb4b86f0253bc2a9219d1cd72e2c725e1a4a92f18f532ab0904a3ef52f53c04e",
+      "release_date": "2026-11-28",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/duskdega.png",
+      "store_url": "https://store.brewology.com/ps3/duskdega/",
+      "downloads": 316,
+      "store_date": "2026-11-28"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_media_player_earths.pkg": {
       "title_id": "INSTALLER",
@@ -434,7 +801,10 @@
       "app_ver": "01.00",
       "sha256": "58162faf0f840118017c3dd1d2ef400c4af8d8fc81761493603bde571404b97c",
       "release_date": "2026-12-06",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ECWOLF001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ecwolf.png",
+      "store_url": "https://store.brewology.com/ps3/ecellwolf/",
+      "downloads": 137,
+      "store_date": "2026-12-06"
     },
     "https://github.com/stingziz0u/EDuke32-PS3/releases/download/1.2.1/eduke32-ps3-1.2.1.pkg": {
       "title_id": "DUKE3DPS3",
@@ -452,7 +822,10 @@
       "app_ver": "01.00",
       "sha256": "d969354c54e5900ec745e2ed6a453f964b0f03e6fb9eafd08b3dfd78456d2fa4",
       "release_date": "2026-11-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/DUKE3DPS3.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/eduke32.png",
+      "store_url": "https://store.brewology.com/ps3/eduke32-ps3/",
+      "downloads": 367,
+      "store_date": "2026-11-29"
     },
     "https://github.com/tpolasek/extreme_tux_racer_ps3/releases/download/1.1.0/etr.pkg": {
       "title_id": "EXTR00001",
@@ -470,7 +843,9 @@
       "app_ver": "01.10",
       "sha256": "1c6bb61e8a351d7fd290b7622f6f46517d0fc25d4c92ae14bc7810cb73c275c8",
       "release_date": "2026-10-17",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/EXTR00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/extreme-tux-racer.png",
+      "store_url": "https://store.brewology.com/ps3/extreme-tux-racer/",
+      "store_date": "2026-10-17"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/ezDNS.pkg": {
       "title_id": "PS3EZD001",
@@ -487,7 +862,10 @@
       "app_ver": "01.02",
       "sha256": "4664433e3fd3563ca3ad642f3a98db7cc500e1d417bd1c4a98549bbf9a99b1de",
       "release_date": "2026-10-25",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS3EZD001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ezdns.png",
+      "store_url": "https://store.brewology.com/ps3/ezdns/",
+      "downloads": 358,
+      "store_date": "2026-10-24"
     },
     "https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.15/ps3-ezremote-client.pkg": {
       "title_id": "RMTC00001",
@@ -505,7 +883,10 @@
       "app_ver": "01.15",
       "sha256": "db2e0a72dbfd86039575912932e430a30703fd379cfd2e4f0da7ebdf2751d0bb",
       "release_date": "2026-08-07",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RMTC00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ezremote-client.png",
+      "store_url": "https://store.brewology.com/ps3/ps3-ezremote-client/",
+      "downloads": 27125,
+      "store_date": "2026-08-06"
     },
     "https://github.com/akinozgen/fallout1-ce-ps3/releases/download/v0.1.0/fallout1-ce-ps3-hen.pkg": {
       "title_id": "FALL1CE00",
@@ -523,13 +904,13 @@
       "app_ver": "01.00",
       "sha256": "1ecd40184028e4659afa9f4af1840a081c63b45afcf06120a3c129132c3cb1c7",
       "release_date": "2026-08-04",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/FALL1CE00.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/fallout-community-edition.png"
     },
     "https://github.com/Cruyfford/PS3-FileManager/releases/download/latest/FileManager.pkg": {
       "title_id": "CRPK00001",
       "content_id": "UP0001-CRPK00001_00-0000000000000000",
       "region": "ALL",
-      "name": "File Manager",
+      "name": "File Manager (Cruyfford)",
       "version": "1.00",
       "release": "11-21-2026",
       "size": 4296352,
@@ -541,13 +922,16 @@
       "app_ver": "01.00",
       "sha256": "91081028ff1d24547475a048325ac54770a2754af794db013d0f070962b6ecd2",
       "release_date": "2026-11-21",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CRPK00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/file-manager.png",
+      "store_url": "https://store.brewology.com/ps3/file-manager-2/",
+      "downloads": 887,
+      "store_date": "2026-11-26"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/file-manager.pkg": {
       "title_id": "FILEMGR01",
       "content_id": "HB0001-FILEMGR01_00-FILEMANAGERHB001",
       "region": "ALL",
-      "name": "File Manager",
+      "name": "File Manager (mohasi)",
       "version": "191-3541f8d",
       "release": "09-11-2026",
       "size": 834320,
@@ -559,7 +943,51 @@
       "app_ver": "01.91",
       "sha256": "f099fe0efe8a5d10d29c32eef72fc4190d6e7765ea705ad33d77618ab06946c3",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/FILEMGR01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/file-manager-2.png",
+      "store_url": "https://store.brewology.com/ps3/file-manager/",
+      "downloads": 6577,
+      "store_date": "2026-09-13"
+    },
+    "https://github.com/theheroGAC/Gamesonic-Manager/releases/download/3.96/Gamesonic.Manager.v3.96.pkg": {
+      "title_id": "GAMEMNGR1",
+      "content_id": "UP0001-GAMEMNGR1_00-0000000000000000",
+      "region": "ALL",
+      "name": "Game Sonic Manager",
+      "version": "3.96",
+      "release": "04-07-2019",
+      "size": 2777952,
+      "homebrew_category": "Utilities",
+      "description": "Gamesonic Manager fork di Iris Manager",
+      "developer": "Orion/TheheroGAC",
+      "metadata_source": "https://github.com/theheroGAC/Gamesonic-Manager",
+      "min_fw": "3.40",
+      "app_ver": "01.00",
+      "release_date": "2019-04-07",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/game-sonic-manager.png",
+      "store_url": "https://store.brewology.com/ps3/game-sonic-manager/",
+      "downloads": 616449,
+      "store_date": "2017-12-02"
+    },
+    "https://github.com/Mayo1970/halo-ce-ps3/releases/download/0.4/halo_ps3.pkg": {
+      "title_id": "HALOCE000",
+      "content_id": "UP0001-HALOCE000_00-0000000000000000",
+      "region": "ALL",
+      "name": "Halo:CE for PS3",
+      "version": "0.4",
+      "release": "11-15-2026",
+      "size": 5356960,
+      "homebrew_category": "Games",
+      "description": "Halo:CE port for the Playstation 3 based on ChupathingyCE.",
+      "developer": "Mayo1970",
+      "metadata_source": "https://github.com/Mayo1970/halo-ce-ps3",
+      "min_fw": "1.80",
+      "app_ver": "00.40",
+      "sha256": "3e976d97d27454d0a6a9a8b0b80908906f8cef86d764ff003974932a29694858",
+      "release_date": "2026-11-15",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/halo-ce-for-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/halo-ce-for-ps3/",
+      "downloads": 977,
+      "store_date": "2026-11-15"
     },
     "https://github.com/daedra000/hdd-atlas-ps3/releases/download/v1.0.1/HDDAtlas-v1.0.1.pkg": {
       "title_id": "HDAT00001",
@@ -577,7 +1005,10 @@
       "app_ver": "01.00",
       "sha256": "81ed27568ed50c797074d02cf38f41c5eadcf413785b08661cf67ab134ed369b",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/HDAT00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/hdd-atlas.png",
+      "store_url": "https://store.brewology.com/ps3/hdd-atlas/",
+      "downloads": 723,
+      "store_date": "2026-11-13"
     },
     "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.0/hometidy_ps3_v1.4.0.pkg": {
       "title_id": "HTDY00001",
@@ -596,7 +1027,10 @@
       "app_ver": "01.40",
       "sha256": "bc17f02e78b3879ad569c1a9d92684de24d029022ffc273263c144cd4304e253",
       "release_date": "2026-12-07",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/HTDY00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/hometidy.png",
+      "store_url": "https://store.brewology.com/ps3/hometidy/",
+      "downloads": 765,
+      "store_date": "2026-12-07"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_impose.pkg": {
       "title_id": "INSTALLER",
@@ -631,7 +1065,7 @@
       "name": "Install ps3-updatelist.txt",
       "release": "03-01-2024",
       "size": 2352,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
       "console_only": true,
       "release_date": "2024-03-01"
@@ -643,7 +1077,7 @@
       "name": "Install webMAN LaunchPad for 4.91 or later",
       "release": "06-17-2025",
       "size": 4363440,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "console_only": true,
@@ -666,7 +1100,10 @@
       "app_ver": "01.00",
       "sha256": "4ddf635cc57555cd1eaba15962ce26c3f8691b1aa6c90216754c4d03641ee65e",
       "release_date": "2026-11-04",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/IOQ3PS300.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ioquake3.png",
+      "store_url": "https://store.brewology.com/ps3/ioquake3/",
+      "downloads": 1017,
+      "store_date": "2026-09-20"
     },
     "https://github.com/stingziz0u/ioRTCW-PS3/releases/download/v1.1.1/iortcw-ps3-1.1.1.pkg": {
       "title_id": "IORTCWPS3",
@@ -684,7 +1121,31 @@
       "app_ver": "01.00",
       "sha256": "7e03ea70b81d622a9b286ca0872163ce2a2b745ef571bfff9df9e1afa202d331",
       "release_date": "2026-11-19",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/IORTCWPS3.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/iortcw.png",
+      "store_url": "https://store.brewology.com/ps3/iortcw-ps3/",
+      "downloads": 196,
+      "store_date": "2026-11-19"
+    },
+    "https://github.com/jhonathanc/iperf/releases/download/iperf-ps3/iperf3.pkg": {
+      "title_id": "IPERF0003",
+      "content_id": "UP0001-IPERF0003_00-0000000000000000",
+      "region": "ALL",
+      "name": "iperf",
+      "version": "1.00",
+      "release": "12-11-2026",
+      "size": 334912,
+      "homebrew_category": "Utilities",
+      "description": "iperf3:  A TCP, UDP, and SCTP network bandwidth measurement tool",
+      "developer": "jhonathanc",
+      "metadata_source": "https://github.com/jhonathanc/iperf",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "02012376b29df905a8041ebfd921c13bed44e1983136aa751da23d76d01fcc69",
+      "release_date": "2026-12-11",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/iperf.png",
+      "store_url": "https://store.brewology.com/ps3/iperf/",
+      "new_rank": 4,
+      "store_date": "2026-12-11"
     },
     "https://github.com/aldostools/IRISMAN/releases/download/4.91/IRISMAN_4.91.pkg": {
       "title_id": "IRISMAN00",
@@ -702,7 +1163,12 @@
       "console_only": true,
       "app_ver": "04.91",
       "release_date": "2024-02-27",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/IRISMAN00.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/irisman.png",
+      "store_url": "https://store.brewology.com/ps3/irisman/",
+      "downloads": 2727672,
+      "month_rank": 4,
+      "month_downloads": 9693,
+      "store_date": "2024-11-29"
     },
     "https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.6/JellyFin-PS3.pkg": {
       "title_id": "JFPS30000",
@@ -720,7 +1186,91 @@
       "app_ver": "03.66",
       "sha256": "012a36bb40b406a431efa894da3c4afc4ca32c5da1dd5c141aaafe46ae1c8dbb",
       "release_date": "2026-12-04",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/JFPS30000.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/jellyfin.png",
+      "store_url": "https://store.brewology.com/ps3/jellyfin-ps/",
+      "downloads": 2090,
+      "store_date": "2026-12-04"
+    },
+    "https://github.com/MontyMcK/JellyFin-PS3/releases/download/V2.3-beta/JellyFin-PS3.pkg": {
+      "title_id": "JFPS30000",
+      "content_id": "UP0001-JFPS30000_00-0000000000000000",
+      "region": "ALL",
+      "name": "JellyFin PS3",
+      "version": "2.3-beta",
+      "release": "07-28-2026",
+      "size": 789952,
+      "homebrew_category": "Utilities",
+      "description": "A homebrew Jellyfin client for the PlayStation 3",
+      "developer": "Montague McKeefry",
+      "metadata_source": "https://github.com/MontyMcK/JellyFin-PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "dca47d42f66ec54fb27da1e9971f32e67e0d4552b2e3266d0db2161b59e89237",
+      "release_date": "2026-07-28",
+      "store_url": "https://store.brewology.com/ps3/jellyfin-ps3/",
+      "downloads": 204,
+      "store_date": "2026-07-28"
+    },
+    "https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio/releases/download/v3.2.3/JellyFin-PS3.pkg": {
+      "title_id": "JFPS30000",
+      "content_id": "UP0001-JFPS30000_00-0000000000000000",
+      "region": "ALL",
+      "name": "Jellyfin PS3 Lossless Audio",
+      "version": "3.2.3",
+      "release": "10-19-2026",
+      "size": 3032928,
+      "homebrew_category": "Utilities",
+      "description": "A homebrew Jellyfin client for the PlayStation 3 -- now with lossless audio, high bitrate 1080p + surround sound support!!",
+      "developer": "vortigauntlet",
+      "metadata_source": "https://github.com/vortigauntlet/JellyFin-PS3-LosslessAudio",
+      "min_fw": "1.80",
+      "app_ver": "03.23",
+      "sha256": "f368370a773fccddd624a89323aed32210677f818381dd21a4b056ecca130eb5",
+      "release_date": "2026-10-19",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/jellyfin-ps3-lossless-audio.png",
+      "store_url": "https://store.brewology.com/ps3/jellyfin-ps3-lossless-audio/",
+      "downloads": 253,
+      "store_date": "2026-10-19"
+    },
+    "https://github.com/ez2torta/kof02um-ps3/releases/download/ps3-release-2026-12-06-r9/kof02um-ps3-1080-r9.pkg": {
+      "title_id": "KOF0J2108",
+      "content_id": "UP0001-KOF0J2108_00-0000000000000000",
+      "region": "ALL",
+      "name": "kof02um-ps3",
+      "version": "2026",
+      "release": "12-06-2026",
+      "size": 27335248,
+      "homebrew_category": "Games",
+      "description": "KOF 2002 UM — PS3 port releases (PKG + instructions)",
+      "developer": "ez2torta",
+      "metadata_source": "https://github.com/ez2torta/kof02um-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "01e83d84db133182fc9b3debe0596cb1f330962fd02142b3f5665289b23b8e7c",
+      "release_date": "2026-12-06",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/kof02um-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/kof02um-ps3/",
+      "store_date": "2026-12-06"
+    },
+    "https://github.com/AcidGunner/Larry-with-a-Magic-Scarf/releases/download/v0.05a/LWaMC-PlayStation3.pkg": {
+      "title_id": "LWMC00000",
+      "content_id": "IV0000-LWMC00000_00-LARRYWITHASCARFJ",
+      "region": "ALL",
+      "name": "Larry with a Magic Scarf",
+      "version": "0.05a",
+      "release": "11-27-2025",
+      "size": 15476000,
+      "homebrew_category": "Games",
+      "description": "Source code for Larry with a Magic Scarf JAM version",
+      "developer": "AcidGunner",
+      "metadata_source": "https://github.com/AcidGunner/Larry-with-a-Magic-Scarf",
+      "min_fw": "3.40",
+      "app_ver": "01.00",
+      "sha256": "d837c93626d789c9ca0e6af6c3d556305080f5ef46fa06f6ae2baad226c69dbb",
+      "release_date": "2025-11-27",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/larry-with-a-magic-scarf.png",
+      "store_url": "https://store.brewology.com/ps3/larry-with-a-magic-scarf/",
+      "store_date": "2025-11-27"
     },
     "https://download.prologica.org/packages/ps3/lifewithplaystation-latest.pkg": {
       "title_id": "NPIA00002",
@@ -733,7 +1283,7 @@
       "developer": "aldostools",
       "min_fw": "3.00",
       "app_ver": "01.30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NPIA00002.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/life-with-playstation-revival-1-30.png"
     },
     "https://download.prologica.org/packages/ps3/lifewithplaystation-update.pkg": {
       "title_id": "NPIA00002",
@@ -745,8 +1295,28 @@
       "homebrew_category": "Other",
       "developer": "aldostools",
       "min_fw": "3.00",
-      "app_ver": "01.30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NPIA00002.png"
+      "app_ver": "01.30"
+    },
+    "https://github.com/theheroGAC/Lighthouse-PS3/releases/download/1.00/BanjoKazooie-PS3.pkg": {
+      "title_id": "BKPS30000",
+      "content_id": "UP0001-BKPS30000_00-0000000000000000",
+      "region": "ALL",
+      "name": "Lighthouse-PS3",
+      "version": "1.00",
+      "release": "12-06-2026",
+      "size": 10009344,
+      "homebrew_category": "Games",
+      "description": "A Banjo-Kazooie PC/PS3 port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer.",
+      "developer": "theheroGAC",
+      "metadata_source": "https://github.com/theheroGAC/Lighthouse-PS3",
+      "min_fw": "3.40",
+      "app_ver": "01.00",
+      "sha256": "d13afcace877049c80a7abe91fec3f80cad62469c85a6a2a7a8beb9ec4bd74d8",
+      "release_date": "2026-12-06",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/lighthouse-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/lighthouse-ps3/",
+      "downloads": 112,
+      "store_date": "2026-12-06"
     },
     "https://github.com/LittleBigPatcherTeam/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew/releases/download/v4.000/LittleBigPatcher-for-Custom-Servers-PS3-Homebrew.pkg": {
       "title_id": "LBPCSPPHB",
@@ -764,7 +1334,7 @@
       "app_ver": "01.00",
       "sha256": "275d38dc8bf635df421ffb3a42b7726fc3ed08d05589d7ab883496a5cdfe62a0",
       "release_date": "2026-01-04",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LBPCSPPHB.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/littlebigpatcher.png"
     },
     "https://github.com/Zarh/ManaGunZ/releases/download/nightly/ManaGunZ_v1.42_nightly_4a11fa4.pkg": {
       "title_id": "MANAGUNZ0",
@@ -782,7 +1352,10 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-01-23",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/MANAGUNZ0.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/managunz.png",
+      "store_url": "https://store.brewology.com/ps3/managunz/",
+      "downloads": 867095,
+      "store_date": "2022-09-01"
     },
     "https://github.com/Zarh/ManaGunZ/releases/download/nightly/FileManager_v1.42_nightly_4a11fa4.pkg": {
       "title_id": "FILEMANAG",
@@ -800,7 +1373,49 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-01-23",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/FILEMANAG.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/managunz-file-manager.png"
+    },
+    "https://github.com/animekai/Mapper-PS3/releases/download/v1.0/MapperPS3.pkg": {
+      "title_id": "MAPPERPS3",
+      "content_id": "UP0001-MAPPERPS3_00-0000000000000000",
+      "region": "ALL",
+      "name": "Mapper-PS3",
+      "version": "1.0",
+      "release": "11-22-2026",
+      "size": 2162768,
+      "homebrew_category": "Utilities",
+      "description": "Es una app simple hecha con IA, para mappear los mandos de ps3, sus botones, y se registra tanto en pantalla como en un log",
+      "developer": "animekai",
+      "metadata_source": "https://github.com/animekai/Mapper-PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "890617cc2641c168d63b296af637a289c8728baa6ee2cc4bfd710820b8add3b1",
+      "release_date": "2026-11-22",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/mapper-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/mapper-ps3/",
+      "downloads": 238,
+      "store_date": "2026-11-22"
+    },
+    "https://github.com/stingziz0u/mk64-ps3/releases/download/1.2/mk64-1.2.pkg": {
+      "title_id": "MK64PS300",
+      "content_id": "UP0001-MK64PS300_00-0000000000000000",
+      "region": "ALL",
+      "name": "mk64-ps3",
+      "version": "1.2",
+      "release": "11-16-2026",
+      "size": 737424,
+      "homebrew_category": "Games",
+      "description": "A homebrew port of the Mario Kart 64 decompilation running natively on the PS3",
+      "developer": "stingziz0u",
+      "metadata_source": "https://github.com/stingziz0u/mk64-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "75feed1ecebe3e8af8f29ff739b845a482f44da633bbf305b5dac9c1b903c061",
+      "release_date": "2026-11-16",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/mk64-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/mk64-ps3/",
+      "downloads": 1073,
+      "store_date": "2026-11-16"
     },
     "https://github.com/nopeman321/monochrome-ps3/releases/download/v2.5.0/monochrome_ps3.pkg": {
       "title_id": "MONO00024",
@@ -818,7 +1433,50 @@
       "app_ver": "01.00",
       "sha256": "8678943d304c7ccdd1d921a258e9b0d2bf1282f12416f3b8ac68b9a4f48a0a07",
       "release_date": "2026-12-08",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/MONO00024.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/monochrome-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/monochrome-ps3/",
+      "downloads": 165,
+      "store_date": "2026-12-08"
+    },
+    "https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.0-beta2/moonlight-ps3-20261210_162814.pkg": {
+      "title_id": "MNLT00001",
+      "content_id": "UP0001-MNLT00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Moonlight PS3",
+      "version": "1.6.0-beta2",
+      "release": "12-10-2026",
+      "size": 1136128,
+      "homebrew_category": "Utilities",
+      "description": "PS3 implementation of Moonlight client.",
+      "developer": "Cruslan",
+      "metadata_source": "https://github.com/Cruslan/PS3-Moonlight",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "02f796b96a4e1c9c49f02856118a523c1255b965ae9a7d12cba06f3c3640464c",
+      "release_date": "2026-12-10",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/moonlight-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/moonlight-ps3/",
+      "downloads": 424,
+      "store_date": "2026-12-03"
+    },
+    "https://github.com/vortigauntlet/PS3-Moonlight/releases/download/v2.0.0/Moonlight-PS3-2.0.0.pkg": {
+      "title_id": "MNLT00001",
+      "content_id": "UP0001-MNLT00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Moonlight PS3 (vortigauntlet)",
+      "version": "2.0.0",
+      "release": "10-06-2026",
+      "size": 943424,
+      "homebrew_category": "Utilities",
+      "description": "My fork of PS3 Moonlight that adds 1080p60, surround and 4:3 support",
+      "developer": "vortigauntlet",
+      "metadata_source": "https://github.com/vortigauntlet/PS3-Moonlight",
+      "min_fw": "1.80",
+      "app_ver": "02.00",
+      "sha256": "928d9643c2942cd50d3ef37ccf4a32ad319928651a3ce1a8eaa1c11f3b881099",
+      "release_date": "2026-10-06",
+      "store_url": "https://store.brewology.com/ps3/moonlight-ps3-vortigauntlet/",
+      "store_date": "2026-10-06"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02020_Move_Downloaded_Package.pkg": {
       "title_id": "LINK02020",
@@ -835,7 +1493,27 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02020.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/move-downloaded-packages.png"
+    },
+    "https://github.com/Sessim/movebeat-ps3/releases/download/v0.2.1/movebeat.pkg": {
+      "title_id": "MOVEBEAT1",
+      "content_id": "UP0001-MOVEBEAT1_00-0000000000000000",
+      "region": "ALL",
+      "name": "MoveBeat PS3",
+      "version": "0.2.1",
+      "release": "10-20-2026",
+      "size": 1547680,
+      "homebrew_category": "Games",
+      "description": "Homebrew rhythm game for PS3 with two PS Move controllers and the PS Eye; plays BeatSaver maps",
+      "developer": "Sessim",
+      "metadata_source": "https://github.com/Sessim/movebeat-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "2cb3ed97addbd0c4d38b67a77e72188b4c8f796b099f15ed68333bee0b40c7da",
+      "release_date": "2026-10-20",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/movebeat-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/movebeat-ps3/",
+      "store_date": "2026-10-20"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg": {
       "title_id": "HTSS00003",
@@ -851,7 +1529,10 @@
       "app_ver": "07.00",
       "sha256": "29c06c623b2846d1e9b5717df08397b9c077a90d242d33086bdff557d638e93f",
       "release_date": "2026-08-17",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/HTSS00003.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/movian-m7.png",
+      "store_url": "https://store.brewology.com/ps3/movian-m7/",
+      "downloads": 1171119,
+      "store_date": "2026-08-14"
     },
     "https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.1.0/movian-next.pkg": {
       "title_id": "HTSS00004",
@@ -869,7 +1550,10 @@
       "app_ver": "01.00",
       "sha256": "d5138478b8d6ac36d7282ad761d5e83dbfbc4468830c9d2e77d47127efe68907",
       "release_date": "2026-12-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/HTSS00004.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/movian-next.png",
+      "store_url": "https://store.brewology.com/ps3/movian-next/",
+      "downloads": 855,
+      "store_date": "2026-12-03"
     },
     "https://github.com/theheroGAC/MSX4PS3/releases/download/1.00/MSX4PS3.pkg": {
       "title_id": "FMSX00001",
@@ -887,7 +1571,9 @@
       "app_ver": "01.00",
       "sha256": "d596535f62b729d28d175281e19c07de538530f424fda787ee77fa62f272aada",
       "release_date": "2026-11-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/FMSX00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/msx4ps3.png",
+      "store_url": "https://store.brewology.com/ps3/msx4ps3/",
+      "store_date": "2026-11-01"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_multi_gameboot_req_dev_blind_enabled.pkg": {
       "title_id": "INSTALLER",
@@ -929,7 +1615,12 @@
       "console_only": true,
       "app_ver": "04.75",
       "release_date": "2024-12-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BLES80608.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/multiman-mod.png",
+      "store_url": "https://store.brewology.com/ps3/multiman/",
+      "downloads": 16517561,
+      "month_rank": 1,
+      "month_downloads": 43102,
+      "store_date": "2024-08-04"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02012_multiMAN.Themes.pkg": {
       "title_id": "LINK02012",
@@ -939,14 +1630,13 @@
       "version": "1.00",
       "release": "01-11-2025",
       "size": 7456,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02012.png"
+      "release_date": "2025-01-11"
     },
     "https://github.com/daedra000/nzp-ps3/releases/download/v2.0.2-preview/nzp-ps3-p3.pkg": {
       "title_id": "NZPP00001",
@@ -964,7 +1654,31 @@
       "app_ver": "01.00",
       "sha256": "30f2ad2ee44c3c0c445b73115ab62259ced28360d51462efc2db007e7fe89116",
       "release_date": "2026-10-31",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NZPP00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/nazi-zombies-portable.png",
+      "store_url": "https://store.brewology.com/ps3/nazi-zombies-portable/",
+      "downloads": 499,
+      "store_date": "2026-11-19"
+    },
+    "https://github.com/Gadega/Nebulega/releases/download/v0.2.0-alpha/Nebulega.pkg": {
+      "title_id": "SMGP00001",
+      "content_id": "UP0001-SMGP00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "Nebulega",
+      "version": "0.2.0-alpha",
+      "release": "11-28-2026",
+      "size": 9871088,
+      "homebrew_category": "Games",
+      "description": "Nebulega - Nebula for the PS3: Super Mario Galaxy running natively on the PlayStation 3. No game files included.",
+      "developer": "Gadega",
+      "metadata_source": "https://github.com/Gadega/Nebulega",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "8c22196b1c7cdf01c66b4e5fc50d3e67b6acd6e18df6f2a111b8a9b5f008be20",
+      "release_date": "2026-11-28",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/nebulega.png",
+      "store_url": "https://store.brewology.com/ps3/nebulega/",
+      "downloads": 285,
+      "store_date": "2026-12-01"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/NeonLounge.pkg": {
       "title_id": "SVIZ00001",
@@ -980,7 +1694,53 @@
       "app_ver": "01.21",
       "sha256": "64c4786e2e6426b2c06c67a58dbf30e344e6b0987c3a7040e510db484138b307",
       "release_date": "2026-11-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SVIZ00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/neon-lounge.png",
+      "store_url": "https://store.brewology.com/ps3/neon-lounge/",
+      "downloads": 797,
+      "store_date": "2026-11-29"
+    },
+    "https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.2/NFS3-v1.3.2-PS3-NFS300001-nodata.pkg": {
+      "title_id": "NFS300001",
+      "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
+      "region": "ALL",
+      "name": "NFS3",
+      "version": "1.3.2",
+      "release": "12-11-2026",
+      "size": 3917952,
+      "homebrew_category": "Games",
+      "description": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+      "developer": "Buyukcaglar",
+      "metadata_source": "https://github.com/Buyukcaglar/NFS3",
+      "min_fw": "3.55",
+      "app_ver": "01.32",
+      "sha256": "743ccdec073a3266cdc2fb5992d10ecfd6c0bbdac32f152aeb8af5ffa57a46e7",
+      "release_date": "2026-12-11",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/nfs3.png",
+      "store_url": "https://store.brewology.com/ps3/nfs3/",
+      "downloads": 310,
+      "new_rank": 3,
+      "store_date": "2026-12-11"
+    },
+    "https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg": {
+      "title_id": "NFSSE0001",
+      "content_id": "UP0001-NFSSE0001_00-NFSSEPS3NATIVE01",
+      "region": "ALL",
+      "name": "NFSSE",
+      "version": "1.6.5",
+      "release": "12-07-2026",
+      "size": 3131152,
+      "homebrew_category": "Games",
+      "description": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program. Bring your own game files.",
+      "developer": "Buyukcaglar",
+      "metadata_source": "https://github.com/Buyukcaglar/NFSSE",
+      "min_fw": "3.55",
+      "app_ver": "01.65",
+      "sha256": "f06b5693833631bcf31e3eca2829ffddecc4ace3b4d1719af46a1c12f13a417e",
+      "release_date": "2026-12-07",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/nfsse.png",
+      "store_url": "https://store.brewology.com/ps3/nfsse/",
+      "downloads": 564,
+      "store_date": "2026-12-07"
     },
     "https://github.com/Mayo1970/NotDC-PS3/releases/download/0.8.3/notdc_ps3.pkg": {
       "title_id": "NOTDC0000",
@@ -998,7 +1758,10 @@
       "app_ver": "00.83",
       "sha256": "10fe317e464792a5eab0b39fd689eae81a2194eba08c1cfc37e4efe817161200",
       "release_date": "2026-11-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NOTDC0000.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/notdc.png",
+      "store_url": "https://store.brewology.com/ps3/notdc/",
+      "downloads": 1291,
+      "store_date": "2026-11-01"
     },
     "https://github.com/ez2torta/NotDC-PS3/releases/download/0.2/notdc_aw_ps3.pkg": {
       "title_id": "NOTDCAW01",
@@ -1016,7 +1779,10 @@
       "app_ver": "00.01",
       "sha256": "0f059a4c8979c57a2e5c0521d9bd541961c4c298c17c5de31780b2199a9e6ad6",
       "release_date": "2026-12-06",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NOTDCAW01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/notdc-aw-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/notdc-aw/",
+      "downloads": 103,
+      "store_date": "2026-12-06"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/NovaBrowser.pkg": {
       "title_id": "CRBR00001",
@@ -1032,7 +1798,10 @@
       "app_ver": "01.00",
       "sha256": "b32601f59996c80bf24fb16d18ddc8ca47e9820301f74df88df20e206581ad38",
       "release_date": "2026-11-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/CRBR00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/novabrowser.png",
+      "store_url": "https://store.brewology.com/ps3/nova-browser/",
+      "downloads": 847,
+      "store_date": "2026-11-21"
     },
     "https://github.com/kaspars1985/novuss-ps3/releases/download/v1.2/NOVUSS.pkg": {
       "title_id": "NOVU00001",
@@ -1050,7 +1819,51 @@
       "app_ver": "01.00",
       "sha256": "5ecefc89ad6eaa807cf630aa74d252ae495bd530ed0a397c166e90e0bcd63e46",
       "release_date": "2026-11-05",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NOVU00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/novuss.png",
+      "store_url": "https://store.brewology.com/ps3/novuss-baltic-billiards/",
+      "store_date": "2026-11-05"
+    },
+    "https://github.com/animekai/OpenLara-PS3-Port/releases/download/v1.0/OpenLara_PS3_v0.1_1203-1707.pkg": {
+      "title_id": "OPENLARA0",
+      "content_id": "UP0001-OPENLARA0_00-0000000000000000",
+      "region": "ALL",
+      "name": "OpenLara-PS3-Port",
+      "version": "1.0",
+      "release": "12-03-2026",
+      "size": 3562736,
+      "homebrew_category": "Games",
+      "description": "Port Experimental de OpenLara para ps3",
+      "developer": "animekai",
+      "metadata_source": "https://github.com/animekai/OpenLara-PS3-Port",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "ed0d66f42e9bed8421513661aba7bd4e2779ed88cd8abb412271a819fbb43ec6",
+      "release_date": "2026-12-03",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/openlara-ps3-port.png",
+      "store_url": "https://store.brewology.com/ps3/openlara-ps3-port/",
+      "downloads": 102,
+      "store_date": "2026-12-03"
+    },
+    "https://github.com/sergiou87/open-supaplex/releases/download/v7.2.2/OpenSupaplex.pkg": {
+      "title_id": "OSPX00001",
+      "content_id": "UP0001-OSPX00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "OpenSupaplex",
+      "version": "7.2.2",
+      "release": "03-30-2026",
+      "size": 10568992,
+      "homebrew_category": "Games",
+      "description": "Reverse engineering Supaplex",
+      "developer": "sergiou87",
+      "metadata_source": "https://github.com/sergiou87/open-supaplex",
+      "min_fw": "1.80",
+      "app_ver": "07.22",
+      "sha256": "5fd6ae4dce4c0488c409cc662e2d2ce8ce3f41566423709b1da4bd383e0e29ba",
+      "release_date": "2026-03-30",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/opensupaplex.png",
+      "store_url": "https://store.brewology.com/ps3/opensupaplex/",
+      "downloads": 5051,
+      "store_date": "2026-03-30"
     },
     "https://github.com/C2V4ZA/ORBIT/releases/download/v1.5.1/Orbit-PS3-1.5.1.pkg": {
       "title_id": "ORB000001",
@@ -1065,7 +1878,51 @@
       "developer": "C2V4ZA",
       "metadata_source": "https://github.com/C2V4ZA/ORBIT",
       "sha256": "87fc844e6e1dfbd97bbe0aaaf530544d0bc15a02a950497c92ab2783bc0e1231",
-      "release_date": "2026-12-04"
+      "release_date": "2026-12-04",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/orbit.png",
+      "store_url": "https://store.brewology.com/ps3/orbit/",
+      "downloads": 640,
+      "store_date": "2026-12-04"
+    },
+    "https://github.com/Erob19qw3e/Orbital-ps3/releases/download/orbital2/Orbital-PS3-v0.28.pkg": {
+      "title_id": "P3ORBIT01",
+      "content_id": "UP0001-P3ORBIT01_00-0000000000000000",
+      "region": "ALL",
+      "name": "Orbital",
+      "version": "0.28",
+      "release": "10-17-2026",
+      "size": 3890160,
+      "homebrew_category": "Games",
+      "description": "This is a ps3 game created thanks to chatgpt. I like this game and i wanted to make it public.",
+      "developer": "Erob19qw3e",
+      "metadata_source": "https://github.com/Erob19qw3e/Orbital-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.28",
+      "sha256": "fc32a8ae1fe40724ffdc0f7a1ef696f879d77091acbfab62c60b3375585f2fca",
+      "release_date": "2026-10-17",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/orbital.png",
+      "store_url": "https://store.brewology.com/ps3/orbital/",
+      "store_date": "2026-10-17"
+    },
+    "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.1/outrunners-v1.1.pkg": {
+      "title_id": "OUTR00001",
+      "content_id": "UP0001-OUTR00001_00-0000000000000001",
+      "region": "ALL",
+      "name": "OutRunners",
+      "version": "1.1",
+      "release": "12-06-2026",
+      "size": 671808,
+      "homebrew_category": "Games",
+      "description": "native port Outrunners for PS3",
+      "developer": "fendimaharsi0-sketch",
+      "metadata_source": "https://github.com/fendimaharsi0-sketch/outrunners-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "f502157e0f288d5e63ab53c963c81a1fc25e14e944a1cf5e5e885b970f3c1e08",
+      "release_date": "2026-12-06",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/outrunners.png",
+      "store_url": "https://store.brewology.com/ps3/outrunners-ps3/",
+      "store_date": "2026-12-06"
     },
     "https://github.com/richard1222/PCStream-PS3/releases/download/v1.10/PCStream-PS3-v1.10.pkg": {
       "title_id": "STRM00003",
@@ -1083,7 +1940,10 @@
       "app_ver": "01.10",
       "sha256": "1d725acd5384eae9af25c01812f18277cb2587ac497a4408478fe35b5ee5a08b",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/STRM00003.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pc-stream-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/pcstream-ps3/",
+      "downloads": 449,
+      "store_date": "2026-11-26"
     },
     "https://github.com/theheroGAC/PCE4PS3/releases/download/1.03/PCE4PS3.pkg": {
       "title_id": "PCE4PS300",
@@ -1101,7 +1961,10 @@
       "app_ver": "01.03",
       "sha256": "aaa8726d885274f17e7b9cc2a65ad252380991c4b36e6227e960c5bf79f84af9",
       "release_date": "2026-11-15",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PCE4PS300.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pce4ps3.png",
+      "store_url": "https://store.brewology.com/ps3/pce4ps3/",
+      "downloads": 488,
+      "store_date": "2026-11-15"
     },
     "https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.09-beta/pcsx-rearmed-ps3-v1.09_beta.pkg": {
       "title_id": "PCSR00002",
@@ -1119,7 +1982,30 @@
       "app_ver": "01.00",
       "sha256": "27a54daa249479dc58952d566f547a8c4f0f994d094ef83c483597cda2bd21a4",
       "release_date": "2026-12-09",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PCSR00002.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pcsx-rearmed-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/another-pcsx-rearmed-for-ps3/",
+      "downloads": 303,
+      "store_date": "2026-12-09"
+    },
+    "https://github.com/theheroGAC/perfect_dark/releases/download/1.00/PerfectDark-PS3.pkg": {
+      "title_id": "PDRKPS300",
+      "content_id": "UP0001-PDRKPS300_00-0000000000000000",
+      "region": "ALL",
+      "name": "Perfect Dark",
+      "version": "1.00",
+      "release": "11-28-2026",
+      "size": 1840896,
+      "homebrew_category": "Games",
+      "description": "work in progress port of n64decomp/perfect_dark to modern platforms",
+      "developer": "theheroGAC",
+      "metadata_source": "https://github.com/theheroGAC/perfect_dark",
+      "min_fw": "3.40",
+      "app_ver": "01.15",
+      "sha256": "61bd04f97dcc16c9b46ed7dad03b7369ed1cdf28959e1586c5918e0d89e11d2d",
+      "release_date": "2026-11-28",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/perfect-dark.png",
+      "store_url": "https://store.brewology.com/ps3/perfect-dark/",
+      "store_date": "2026-11-28"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pfbneo.pkg": {
       "title_id": "PFBN00001",
@@ -1136,7 +2022,7 @@
       "app_ver": "01.00",
       "sha256": "939004047c11f30024ff38e5aca2e7d11339e71f2dc06de11940782e340405e7",
       "release_date": "2026-10-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PFBN00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pfbneo-ps3.png"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pgba.pkg": {
       "title_id": "PGBA00001",
@@ -1153,7 +2039,7 @@
       "app_ver": "01.00",
       "sha256": "e703108232fd5eda00413915390338343a701d7fde13565fabd2bc525e214d0b",
       "release_date": "2026-11-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PGBA00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pgba-ps3.png"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pgen.pkg": {
       "title_id": "PGEN00001",
@@ -1170,7 +2056,7 @@
       "app_ver": "01.00",
       "sha256": "f725914682a0105eaef2896833289194a8a4dd3f0120fa5a296b82c029ca8635",
       "release_date": "2026-10-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PGEN00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pgen-ps3.png"
     },
     "https://github.com/theheroGAC/picodrive-PS3/releases/download/1.02-PS3/PicoDrive.pkg": {
       "title_id": "PICO00001",
@@ -1188,7 +2074,10 @@
       "app_ver": "01.02",
       "sha256": "01069c6a5cae1f673e0a2299a5178b7d4b1826fc25f55745af0716a36611b4c9",
       "release_date": "2026-10-31",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PICO00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/picodrive-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/picodrive/",
+      "downloads": 753,
+      "store_date": "2026-10-31"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/homeologylab_pshome.pkg": {
       "title_id": "NPIA00005",
@@ -1204,7 +2093,7 @@
       "console_only": true,
       "app_ver": "01.88",
       "release_date": "2025-04-18",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NPIA00005.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/playstation-home-online.png"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pnes.pkg": {
       "title_id": "PNES00001",
@@ -1221,7 +2110,7 @@
       "app_ver": "01.00",
       "sha256": "6c36034ec592784f2da788bce5cf8b96255e6ef69a71ef37c015aa96a9fe2c75",
       "release_date": "2026-10-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PNES00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/pnes-ps3.png"
     },
     "https://github.com/stingziz0u/POSTAL-PS3/releases/download/1.0.1/postal-ps3-1.0.1.pkg": {
       "title_id": "POSTALPS3",
@@ -1239,7 +2128,10 @@
       "app_ver": "01.00",
       "sha256": "edb4b3ecd17ba3c434dbe37800dc4efb9566e7f82e1c3545c2dd30c912f2ae01",
       "release_date": "2026-12-06",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/POSTALPS3.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/postal.png",
+      "store_url": "https://store.brewology.com/ps3/postal-ps3/",
+      "downloads": 255,
+      "store_date": "2026-12-06"
     },
     "https://github.com/Calyps0man/ppsspp/releases/download/ppsspp_for_ps3_0.2_313/PPSSPP_PS3_build_313_HEN-experimental.pkg": {
       "title_id": "PPSSPP001",
@@ -1254,7 +2146,11 @@
       "developer": "Calyps0man",
       "metadata_source": "https://github.com/Calyps0man/ppsspp",
       "sha256": "b5bfa2cd127ddfa650e9c6a9054d414dfdb35a01c103333d2ac39601a45149a9",
-      "release_date": "2026-10-29"
+      "release_date": "2026-10-29",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/ppsspp-for-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/ppsspp-for-ps3/",
+      "downloads": 3308,
+      "store_date": "2026-10-29"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/prepISO_1.33.pkg": {
       "title_id": "BLES80616",
@@ -1272,7 +2168,7 @@
       "app_ver": "01.33",
       "sha256": "76ea45ead6e94f1e2569d9ec904fa330dc65971a926253818b531766743a2b3c",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BLES80616.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/prepiso.png"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg": {
       "title_id": "PRSM00001",
@@ -1288,7 +2184,7 @@
       "app_ver": "01.00",
       "sha256": "2ff465f26f4c14b343917c9fbbcc1ebd94043670733aac8c86fdc6c17c0ce833",
       "release_date": "2026-12-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PRSM00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/prism.png"
     },
     "https://github.com/Tomi1451/ps3-dashboard/releases/download/latest/PS_Dashboard.pkg": {
       "title_id": "PSDB00001",
@@ -1305,7 +2201,10 @@
       "app_ver": "01.00",
       "sha256": "d99b3d97554a9c72f61a6956ae2d9f74d35e25d6983d0994796fd85430741c56",
       "release_date": "2026-11-18",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSDB00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps-dashboard.png",
+      "store_url": "https://store.brewology.com/ps3/ps-dashboard/",
+      "downloads": 340,
+      "store_date": "2026-11-17"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PS2_Classics_Launcher.pkg": {
       "title_id": "PS2U10000",
@@ -1323,7 +2222,10 @@
       "console_only": true,
       "sha256": "f052e88d09f59d4739a85924fe6c377f3f412b20dcd80cd576dfa9fb389640e6",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS2U10000.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps2-classics-launcher.png",
+      "store_url": "https://store.brewology.com/ps3/ps2-iso-launcher/",
+      "downloads": 328609,
+      "store_date": "2015-05-15"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PS2CONFIG.pkg": {
       "title_id": "PS2CONFIG",
@@ -1340,7 +2242,27 @@
       "console_only": true,
       "sha256": "67616699892f92a7cab372efc2f1bcdc2d352c2cad8bbf68bbbfcd7e0f443e92",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS2CONFIG.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps2-config-database.png"
+    },
+    "https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3/releases/download/v0.2-beta/ps2-widescreen-manager-v0.2-beta.pkg": {
+      "title_id": "PS2W00001",
+      "content_id": "UP0001-PS2W00001_00-0000000000000001",
+      "region": "ALL",
+      "name": "PS2 Widescreen Manager",
+      "version": "0.2-beta",
+      "release": "11-23-2026",
+      "size": 5069824,
+      "homebrew_category": "Utilities",
+      "description": "PS2 Widescreen Manager for PS3",
+      "developer": "fendimaharsi0-sketch",
+      "metadata_source": "https://github.com/fendimaharsi0-sketch/ps2-widescreen-manager-for-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "d9b40e8c635eba8862c5ed5d00190bbe22621cd2668f3e0cebd9acf2114ec596",
+      "release_date": "2026-11-23",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps2-widescreen-manager.png",
+      "store_url": "https://store.brewology.com/ps3/ps2-widescreen-manager-for-ps3/",
+      "store_date": "2026-11-23"
     },
     "https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS0000000000.pkg": {
       "title_id": "BLES80608",
@@ -1350,12 +2272,11 @@
       "version": "1.0",
       "release": "11-13-2024",
       "size": 423740832,
-      "homebrew_category": "Other",
+      "homebrew_category": "Media",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
-      "release_date": "2024-11-13",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BLES80608.png"
+      "release_date": "2024-11-13"
     },
     "https://github.com/lucasdaddiego/ps3-health/releases/download/v2.4.0/PS3-Health-v2.4.0.pkg": {
       "title_id": "HDSH00001",
@@ -1374,7 +2295,30 @@
       "app_ver": "02.40",
       "sha256": "a17621258b3c4245f408c48befafb61a1a487178529d54c784025c130f58dc6c",
       "release_date": "2026-10-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/HDSH00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3-health.png",
+      "store_url": "https://store.brewology.com/ps3/ps3-health/",
+      "downloads": 1925,
+      "store_date": "2026-10-29"
+    },
+    "https://github.com/lmirel/ps3_kara/releases/download/v0.2/UP0001-KARA01010_00-1010101010101010.pkg": {
+      "title_id": "KARA01010",
+      "content_id": "UP0001-KARA01010_00-1010101010101010",
+      "region": "ALL",
+      "name": "PS3 Kara",
+      "version": "0.2",
+      "release": "05-24-2020",
+      "size": 2909616,
+      "homebrew_category": "Utilities",
+      "description": "Kara, a Karaoke game",
+      "developer": "tps",
+      "metadata_source": "https://github.com/lmirel/ps3_kara",
+      "min_fw": "4.00",
+      "app_ver": "01.00",
+      "release_date": "2020-05-24",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3-kara.png",
+      "store_url": "https://store.brewology.com/ps3/ps3-kara/",
+      "downloads": 4682,
+      "store_date": "2020-05-23"
     },
     "https://github.com/gowithme-club/ps3-playtime-tracker/releases/download/v1.3.2/gowithme.club_v1.3.2.pkg": {
       "title_id": "GOWITHME0",
@@ -1392,7 +2336,7 @@
       "app_ver": "01.32",
       "sha256": "75ede2943c5d9a9ed487e280abd236eb77fb381d3db8684296ec8ce7e86fd307",
       "release_date": "2026-12-06",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/GOWITHME0.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3-playtime-tracker.png"
     },
     "https://github.com/Ganitzsh/ps3-savesync/releases/download/v0.1.0/savesync.gnpdrm.pkg": {
       "title_id": "NP0SVSYNC",
@@ -1409,8 +2353,7 @@
       "min_fw": "3.40",
       "app_ver": "01.00",
       "sha256": "ef70405cec6f9ebb8f224ad270e4c424a63fefbf4445992c1c8cf20821af45d0",
-      "release_date": "2026-04-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NP0SVSYNC.png"
+      "release_date": "2026-04-30"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02000_PS3Toolset.com.pkg": {
       "title_id": "LINK02000",
@@ -1420,14 +2363,13 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 7104,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02000.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/daedra000/ps3world-app/releases/download/v1.2.6/PS3WorldApp-v1.2.6.pkg": {
       "title_id": "PSWD00001",
@@ -1445,7 +2387,7 @@
       "app_ver": "01.00",
       "sha256": "ce513104f0aa69ea4c8782d378845a489e2a5ff6276748e1bc94882313087283",
       "release_date": "2026-12-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSWD00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3-world-store.png"
     },
     "https://github.com/bucanero/ps3loadx/releases/download/v1.2/ps3loadx.pkg": {
       "title_id": "PSL145310",
@@ -1462,7 +2404,30 @@
       "min_fw": "1.80",
       "app_ver": "01.02",
       "release_date": "2020-08-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSL145310.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3loadx.png",
+      "store_url": "https://store.brewology.com/ps3/ps3loadx/",
+      "downloads": 8650,
+      "store_date": "2011-01-01"
+    },
+    "https://github.com/trashy12-boop/PS3ME/releases/download/V01.23/PS3ME_01.23_XMB_Heartbeat.pkg": {
+      "title_id": "PS3ME0001",
+      "content_id": "UP0001-PS3ME0001_00-0000000000000001",
+      "region": "ALL",
+      "name": "PS3ME",
+      "version": "01.23",
+      "release": "11-01-2026",
+      "size": 9855808,
+      "homebrew_category": "Emulators",
+      "developer": "Trashy12",
+      "metadata_source": "https://github.com/trashy12-boop/PS3ME",
+      "min_fw": "1.80",
+      "app_ver": "01.23",
+      "sha256": "ac6e7dded949b1e7ed3e0c7ac065aa9f6962da44df6af6fbf792b790eb23ce03",
+      "release_date": "2026-11-01",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3me.png",
+      "store_url": "https://store.brewology.com/ps3/ps3me/",
+      "downloads": 216,
+      "store_date": "2026-11-01"
     },
     "https://github.com/akram-vzx/ps3mio/releases/download/v0.9.6/ps3mio.pkg": {
       "title_id": "PS3M00001",
@@ -1480,7 +2445,9 @@
       "app_ver": "01.00",
       "sha256": "bcc5bde9daca890adbafd4114437c70dbe4f5c284ba1eceee17ed15f32cfcd10",
       "release_date": "2026-12-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS3M00001.png"
+      "store_url": "https://store.brewology.com/ps3/ps3mio/",
+      "downloads": 831,
+      "store_date": "2026-12-10"
     },
     "https://github.com/tbwcjw/ps3vecx/releases/download/v1.00/ps3vecX_01.00.pkg": {
       "title_id": "PS3VECX01",
@@ -1498,7 +2465,10 @@
       "app_ver": "01.00",
       "sha256": "aa140635db12d7aad6011892519490ea6b884eb88c06e2f68003b7f401b233fa",
       "release_date": "2026-11-09",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS3VECX01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps3vecx.png",
+      "store_url": "https://store.brewology.com/ps3/ps3vecx-tbwcjw/",
+      "downloads": 103,
+      "store_date": "2026-11-09"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02001_PS3Xploit.me.pkg": {
       "title_id": "LINK02001",
@@ -1508,14 +2478,13 @@
       "version": "1.00",
       "release": "01-11-2025",
       "size": 7008,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02001.png"
+      "release_date": "2025-01-11"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02005_Flashwriter.pkg": {
       "title_id": "LINK02005",
@@ -1525,14 +2494,13 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 7728,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02005.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_psn_icons.pkg": {
       "title_id": "INSTALLER",
@@ -1562,7 +2530,10 @@
       "app_ver": "01.00",
       "sha256": "9c7a5f3eae36b08ef6fa0715b61daee343160eac33c3d03fa30ccbe41fc8f7fc",
       "release_date": "2026-10-30",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSNE00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psnes-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/pemu-ps3/",
+      "downloads": 1410,
+      "store_date": "2026-10-30"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PSP_Minis_Launcher.pkg": {
       "title_id": "PSPM66820",
@@ -1581,7 +2552,7 @@
       "app_ver": "01.00",
       "sha256": "3767d6849ddb3bbd1223998d9636e0aaff1e7b89fa24fd3efed4fc1fca00618a",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSPM66820.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psp-minis-launcher.png"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/PSP_Remasters_Launcher.pkg": {
       "title_id": "PSPC66820",
@@ -1600,7 +2571,28 @@
       "app_ver": "01.00",
       "sha256": "58c59e0d40594f98e7f63a4b0257619b085e59a6a9fff480ac9b39cb41a49618",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSPC66820.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psp-remasters-launcher.png"
+    },
+    "https://github.com/khant735/PS3-PSU-Manager/releases/download/stage6v-phase2-run-61/ps3psumanager.pkg": {
+      "title_id": "PSU000001",
+      "content_id": "UP0001-PSU000001_00-0000000000000000",
+      "region": "ALL",
+      "name": "PSU Manager",
+      "version": "61",
+      "release": "11-15-2026",
+      "size": 3184944,
+      "homebrew_category": "Utilities",
+      "description": "PS3 homebrew application for managing PS2 save files, featuring PSU extraction and creation, animated 3D save icon previews, format conversion, file browsing, renaming, and an integrated HTTPS downloader with homebrew and save catalogues.",
+      "developer": "khant735",
+      "metadata_source": "https://github.com/khant735/PS3-PSU-Manager",
+      "min_fw": "1.80",
+      "app_ver": "01.64",
+      "sha256": "6862b7416c73eb27f1928c4b0feae93d453ef0c596b162b0bba62ade0940037a",
+      "release_date": "2026-11-15",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psu-manager.png",
+      "store_url": "https://store.brewology.com/ps3/psu-manager/",
+      "downloads": 188,
+      "store_date": "2026-11-15"
     },
     "https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS00000RETRO.pkg": {
       "title_id": "BLES80608",
@@ -1610,12 +2602,11 @@
       "version": "1.0",
       "release": "11-09-2024",
       "size": 665116880,
-      "homebrew_category": "Other",
+      "homebrew_category": "Media",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
-      "release_date": "2024-11-09",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BLES80608.png"
+      "release_date": "2024-11-09"
     },
     "https://github.com/aldostools/Resources/releases/download/1.0/EP0001-BLES80608_00-COVERS000000003D.pkg": {
       "title_id": "BLES80608",
@@ -1625,12 +2616,11 @@
       "version": "1.0",
       "release": "11-09-2024",
       "size": 521008976,
-      "homebrew_category": "Other",
+      "homebrew_category": "Media",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.40",
-      "release_date": "2024-11-09",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BLES80608.png"
+      "release_date": "2024-11-09"
     },
     "https://github.com/bjornwiberg/psx-ripper/releases/download/v1.4.4/psxripper-1.4.4.pkg": {
       "title_id": "PSXR00001",
@@ -1648,7 +2638,7 @@
       "app_ver": "01.04",
       "sha256": "3e557e55c935c0084348f23c640165b83236b66492493a5a652c0ebcd61fa37c",
       "release_date": "2026-11-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PSXR00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psx-ripper.png"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/psxonps3.pkg": {
       "title_id": "PCSR00001",
@@ -1665,7 +2655,10 @@
       "app_ver": "01.00",
       "sha256": "c9d16836e9af3d302db72c93a5da92a2f70fc78b67c3c7e87f6adf86d6fe58ea",
       "release_date": "2026-11-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PCSR00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/psxonps3.png",
+      "store_url": "https://store.brewology.com/ps3/pcsx-rearmed-for-ps3/",
+      "downloads": 1199,
+      "store_date": "2026-11-11"
     },
     "https://github.com/trashy12-boop/Puffle3/releases/download/V1.08/Puffle3_01.08_v4.pkg": {
       "title_id": "RFLP00001",
@@ -1683,7 +2676,9 @@
       "app_ver": "01.08",
       "sha256": "164b7dbcf631addb8dbaee68c36654fb24d4a3320af4639bb08c4bf2d7a02fcf",
       "release_date": "2026-11-08",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RFLP00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/puffle3.png",
+      "store_url": "https://store.brewology.com/ps3/puffle3/",
+      "store_date": "2026-11-08"
     },
     "https://github.com/Tha14/qDNSm/releases/download/v1.5.2/qDNSm-Installer.pkg": {
       "title_id": "NPUB72381",
@@ -1702,7 +2697,72 @@
       "app_ver": "01.00",
       "sha256": "5d27bc2fa854a9a1b3ab76a1b0b33d11b3f8ca3813fe872c28e546787bc64e1a",
       "release_date": "2026-12-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/NPUB72381.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/qdnsm.png",
+      "store_url": "https://store.brewology.com/ps3/qdnsm/",
+      "downloads": 1575,
+      "store_date": "2026-12-02"
+    },
+    "https://github.com/stingziz0u/re3-PS3/releases/download/v1.6.3alpha/re3-ps3-1.6.3-alpha.pkg": {
+      "title_id": "RE3PS3000",
+      "content_id": "UP0001-RE3PS3000_00-0000000000000000",
+      "region": "ALL",
+      "name": "re3-PS3",
+      "version": "1.6.3alpha",
+      "release": "11-30-2026",
+      "size": 3178992,
+      "homebrew_category": "Games",
+      "developer": "stingziz0u",
+      "metadata_source": "https://github.com/stingziz0u/re3-PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "b0970eeea8db5bfb36457feba20189765d7815e567adb129c9d49352f00461c4",
+      "release_date": "2026-11-30",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/re3-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/re3-ps3/",
+      "downloads": 911,
+      "store_date": "2026-11-30"
+    },
+    "https://github.com/Joonie86/Rebug-Toolbox/releases/download/2.03.06/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg.946.v02.03.06_brewology_com.pkg": {
+      "title_id": "RBGTLBOX2",
+      "content_id": "UP0001-RBGTLBOX2_00-0000000000000000",
+      "region": "ALL",
+      "name": "Rebug Toolbox Multi",
+      "version": "2.03.06",
+      "release": "07-04-2021",
+      "size": 1137712,
+      "homebrew_category": "Utilities",
+      "description": "Source for the latest Rebug CFW Toolbox",
+      "developer": "Joonie86",
+      "metadata_source": "https://github.com/Joonie86/Rebug-Toolbox",
+      "min_fw": "3.40",
+      "console_only": true,
+      "app_ver": "02.02",
+      "release_date": "2021-07-04",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/rebug-toolbox-multi.png",
+      "store_url": "https://store.brewology.com/ps3/rebug-toolbox-multi/",
+      "downloads": 279197,
+      "store_date": "2022-07-24"
+    },
+    "https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.5alpha/res-ps3-1.5.5-alpha.pkg": {
+      "title_id": "RESPS3000",
+      "content_id": "UP0001-RESPS3000_00-0000000000000000",
+      "region": "ALL",
+      "name": "reLCS PS3",
+      "version": "1.5.5alpha",
+      "release": "12-11-2026",
+      "size": 3955152,
+      "homebrew_category": "Games",
+      "developer": "stingziz0u",
+      "metadata_source": "https://github.com/stingziz0u/reLCS-PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "dd5d1930c6ba439507710a945fb22a78e864445395eab3b956e68a4844c556cb",
+      "release_date": "2026-12-11",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/relcs-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/relcs-ps3/",
+      "downloads": 910,
+      "new_rank": 5,
+      "store_date": "2026-12-11"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK02025_Reload_XMB.pkg": {
       "title_id": "LINK02025",
@@ -1719,7 +2779,7 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02025.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/reload-xmb.png"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/renpy-player.pkg": {
       "title_id": "RENPLAY01",
@@ -1736,7 +2796,10 @@
       "app_ver": "01.91",
       "sha256": "96face229b0556fd8570475b117d25a2be7ef4d1ce09a135280c3c8ed74abac4",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RENPLAY01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/renpy-player.png",
+      "store_url": "https://store.brewology.com/ps3/renpy-player/",
+      "downloads": 1516,
+      "store_date": "2026-09-11"
     },
     "https://github.com/daedra000/Resonant-PS3/releases/download/v1/Resonant-1.0.0.pkg": {
       "title_id": "RSNT26033",
@@ -1754,7 +2817,10 @@
       "app_ver": "01.00",
       "sha256": "d6ed916c176ea2be27ce1a950b08af8ca3b409c92a058c574cdf89da5484f22a",
       "release_date": "2026-11-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RSNT26033.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/resonant.png",
+      "store_url": "https://store.brewology.com/ps3/resonant-for-plex/",
+      "downloads": 151,
+      "store_date": "2026-11-02"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg": {
       "title_id": "RETROARCH",
@@ -1768,7 +2834,7 @@
       "metadata_source": "https://github.com/aldostools/Resources",
       "app_ver": "01.00",
       "release_date": "2024-11-17",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RETROARCH.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retroarch-community-edition.png"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_PS3_Overlays_by_Videogames_SCZ.pkg": {
       "title_id": "INSTALLER",
@@ -1798,7 +2864,7 @@
       "app_ver": "01.00",
       "sha256": "a821bbe003b1004ba638fb36bebfa3319ab1f33891fb86cd6c935e666fe7e856",
       "release_date": "2026-10-27",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK02013.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retrogames-v2.png"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/RetroPlay1.pkg": {
       "title_id": "RGPS10001",
@@ -1814,7 +2880,27 @@
       "app_ver": "01.00",
       "sha256": "c41193d77e6c3fc46e0406f2cb632d9506268bad92e0fa1a5fcc4b0788cd124a",
       "release_date": "2026-11-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RGPS10001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retroplay-1.png"
+    },
+    "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg": {
+      "title_id": "REVCPS300",
+      "content_id": "UP0001-REVCPS300_00-0000000000000000",
+      "region": "ALL",
+      "name": "reVC-PS3",
+      "version": "1.7.4ALPHA",
+      "release": "11-30-2026",
+      "size": 3464064,
+      "homebrew_category": "Games",
+      "developer": "stingziz0u",
+      "metadata_source": "https://github.com/stingziz0u/reVC-PS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "68ad442efae0a012c0341b59ade3696ce1726d42078500cf372dfecb198e058f",
+      "release_date": "2026-11-30",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/revc-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/revc-ps3/",
+      "downloads": 1356,
+      "store_date": "2026-11-30"
     },
     "https://github.com/stingziz0u/rott-ps3/releases/download/v1.1/rott-ps3-1.1.pkg": {
       "title_id": "RISETRIAD",
@@ -1832,7 +2918,10 @@
       "app_ver": "01.00",
       "sha256": "1e0caec941632f004ec2d06a4657803db9670f52a88919719a8627f082c0f656",
       "release_date": "2026-10-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/RISETRIAD.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/rise-of-the-triad.png",
+      "store_url": "https://store.brewology.com/ps3/rott-ps3/",
+      "downloads": 165,
+      "store_date": "2026-09-27"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01004_RSX_Default_Clock.pkg": {
       "title_id": "LINK01004",
@@ -1850,7 +2939,7 @@
       "app_ver": "01.00",
       "sha256": "ba82da8ba009520f14e9e6a7df210b5a0f92832dc9db56f50b186b7299ee505a",
       "release_date": "2026-10-28",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01004.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/rsx-default-clock.png"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01005_RSX_Overclock.pkg": {
       "title_id": "LINK01005",
@@ -1867,8 +2956,26 @@
       "console_only": true,
       "app_ver": "01.00",
       "sha256": "c7c9131b4f6a0484530ae376f6fd2803d83cbdb38c3ec6c84d3512a95942371e",
-      "release_date": "2026-10-28",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01005.png"
+      "release_date": "2026-10-28"
+    },
+    "https://github.com/Calyps0man/RSX_Diagnostics/releases/download/SYS_diagnostics_1.12/PS3_System_Diagnostics_1.12_Test.pkg": {
+      "title_id": "SYSD00001",
+      "content_id": "UP0001-SYSD00001_00-SYSTEMDIAGNO0001",
+      "region": "ALL",
+      "name": "RSX_Diagnostics",
+      "version": "1.12",
+      "release": "11-19-2026",
+      "size": 599536,
+      "homebrew_category": "Utilities",
+      "description": "PS3 System diagnostics tests",
+      "developer": "Calyps0man",
+      "metadata_source": "https://github.com/Calyps0man/RSX_Diagnostics",
+      "sha256": "53f523a771c36526c08dc813de9a99d5dc6ab2556c20bbbd4a06eae180bfcc4e",
+      "release_date": "2026-11-19",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/rsx-diagnostics.png",
+      "store_url": "https://store.brewology.com/ps3/rsx-diagnostics/",
+      "downloads": 161,
+      "store_date": "2026-11-19"
     },
     "https://github.com/richard1222/SaberPlugins/releases/download/v1.00/SaberPlugins-v1.00.pkg": {
       "title_id": "SPLG00001",
@@ -1886,24 +2993,10 @@
       "app_ver": "01.00",
       "sha256": "65363cfb64b667464ff7bdb1450de9813f44208d2bba3cf9da695de47379cf7b",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SPLG00001.png"
-    },
-    "https://github.com/aldostools/Resources/releases/download/Addons/BootGallery.pkg": {
-      "title_id": "BGAL00001",
-      "content_id": "UP0001-BGAL00001_00-BOOTGALLERY00001",
-      "region": "ALL",
-      "name": "Saber Plugins",
-      "version": "1.00",
-      "release": "11-29-2026",
-      "size": 16866128,
-      "homebrew_category": "Utilities",
-      "metadata_source": "https://github.com/aldostools/Resources",
-      "min_fw": "1.80",
-      "console_only": true,
-      "app_ver": "01.00",
-      "sha256": "5bcba425ab83fc57cc52c05daa10dd677fa231841df36c536a2b553907e608eb",
-      "release_date": "2026-11-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/BGAL00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/saber-plugins.png",
+      "store_url": "https://store.brewology.com/ps3/saberplugins/",
+      "downloads": 146,
+      "store_date": "2026-11-26"
     },
     "https://github.com/richard1222/SaberFetch/releases/download/v1.00/SaberFetch-v1.00.pkg": {
       "title_id": "DWNL00001",
@@ -1920,7 +3013,10 @@
       "app_ver": "01.00",
       "sha256": "71d5ab28879441238945b8c60c66f001e179be666afe7f71ebf3913271e3d798",
       "release_date": "2026-11-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/DWNL00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/saberfetch.png",
+      "store_url": "https://store.brewology.com/ps3/saberfetch-2/",
+      "downloads": 132,
+      "store_date": "2026-11-26"
     },
     "https://github.com/ricowp81/Salsa64/releases/download/v0.2.16/salsa64.pkg": {
       "title_id": "SLSA00064",
@@ -1938,7 +3034,10 @@
       "app_ver": "01.00",
       "sha256": "2c65b653a1b64c4d0ffe94ac4921a52c4a08d0091a9ae13872dfc16cefe38267",
       "release_date": "2026-11-02",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SLSA00064.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/salsa64.png",
+      "store_url": "https://store.brewology.com/ps3/salsa64/",
+      "downloads": 2911,
+      "store_date": "2026-11-02"
     },
     "https://github.com/ricowp81/SalsaDS/releases/download/v0.0.5/salsads-v0.0.5-preview.pkg": {
       "title_id": "SLDS00009",
@@ -1956,7 +3055,10 @@
       "app_ver": "01.00",
       "sha256": "030991e19add9726d6fb35159fe92ec0caf768651d182135ae8a0f86f9564440",
       "release_date": "2026-11-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SLDS00009.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/salsads.png",
+      "store_url": "https://store.brewology.com/ps3/salsads/",
+      "downloads": 977,
+      "store_date": "2026-11-11"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/scummvm-ps3.pkg": {
       "title_id": "SCUM12000",
@@ -1970,7 +3072,10 @@
       "min_fw": "1.80",
       "sha256": "2f59cfee63b75514963ec7fe38da93b7c6377bab5b1cb2f4e4b54ca6bc818d56",
       "release_date": "2026-10-16",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SCUM12000.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/scummvm.png",
+      "store_url": "https://store.brewology.com/ps3/scummvm/",
+      "downloads": 91676,
+      "store_date": "2026-10-15"
     },
     "https://github.com/theheroGAC/SDLPoP-PS3/releases/download/1.00/SDLPoP.PS3.pkg": {
       "title_id": "SDLP30001",
@@ -1988,7 +3093,30 @@
       "app_ver": "01.00",
       "sha256": "5712a4bc4f3c8ccbc79e65c59f62128a53c0a6abfbca756e3641f769c4ad7e65",
       "release_date": "2026-11-14",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SDLP30001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/sdlpop.png",
+      "store_url": "https://store.brewology.com/ps3/sdlpop-ps3/",
+      "store_date": "2026-11-14"
+    },
+    "https://github.com/DropSonic0/segasonic-port-ps3/releases/download/releases/SEGASONIC.pkg": {
+      "title_id": "SEGASONIC",
+      "content_id": "UP0001-SEGASONIC_00-0000000000000000",
+      "region": "ALL",
+      "name": "segasonic-port-ps3",
+      "version": "1.00",
+      "release": "10-31-2026",
+      "size": 2224512,
+      "homebrew_category": "Utilities",
+      "description": "Native port of SegaSonic The Hedgehog (Sega arcade, 1993) for PC and consoles, built on the verified C decompilation cheviman/segasonic-decomp. Bring your own ROM.",
+      "developer": "DropSonic0",
+      "metadata_source": "https://github.com/DropSonic0/segasonic-port-ps3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "0e5e0a28b8807eda9b0e1baf43251b8c18fe1c7cce3a6e60c1637d8a38f0f88d",
+      "release_date": "2026-10-31",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/segasonic-port-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/segasonic-port-ps3/",
+      "downloads": 175,
+      "store_date": "2026-12-02"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/Simple_File_Manager_MOD.pkg": {
       "title_id": "PS3SFM001",
@@ -2004,7 +3132,10 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2024-12-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/PS3SFM001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/simple-file-manager-mod.png",
+      "store_url": "https://store.brewology.com/ps3/simple-file-manager/",
+      "downloads": 81194,
+      "store_date": "2024-11-24"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/spookyflow.pkg": {
       "title_id": "SPKF00001",
@@ -2020,7 +3151,10 @@
       "app_ver": "01.21",
       "sha256": "fac69c52f3c2f824a88b7bf1ab1eb3b897dc8110b2bbb326c0359c8ed2dd308d",
       "release_date": "2026-11-19",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SPKF00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/spookyflow.png",
+      "store_url": "https://store.brewology.com/ps3/spookyflow/",
+      "downloads": 5254,
+      "store_date": "2026-11-18"
     },
     "https://github.com/vortigauntlet/Spotify-PS3/releases/download/v1.0.0/Spotify-PS3-5b4442a.pkg": {
       "title_id": "SPPS30000",
@@ -2038,7 +3172,31 @@
       "app_ver": "03.22",
       "sha256": "915466e42b7553619500b5e183ad8f25e006647b0e1518f49fe88bfd96bf978e",
       "release_date": "2026-10-19",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SPPS30000.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/spotify-ps3.png",
+      "store_url": "https://store.brewology.com/ps3/spotify-ps3/",
+      "downloads": 606,
+      "store_date": "2026-10-19"
+    },
+    "https://github.com/blckbearx/SMW-PS3/releases/download/1.8_r12/Super_Mario_War-1.8_r12.pkg": {
+      "title_id": "SMW00PS33",
+      "content_id": "UP0001-SMW00PS33_00-0000000000000000",
+      "region": "ALL",
+      "name": "Super Mario War",
+      "version": "1.8_r12",
+      "release": "11-26-2025",
+      "size": 21850608,
+      "homebrew_category": "Games",
+      "description": "Super Mario War game for the PS3. Original port by Lachrymose3.",
+      "developer": "blckbearx",
+      "metadata_source": "https://github.com/blckbearx/SMW-PS3",
+      "min_fw": "1.80",
+      "app_ver": "18.12",
+      "sha256": "44120465813551cda1731f15917d1949f977dafd6f4a7593a306d3800e481fb5",
+      "release_date": "2025-11-26",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/super-mario-war.png",
+      "store_url": "https://store.brewology.com/ps3/super-mario-war/",
+      "downloads": 12704,
+      "store_date": "2025-11-25"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK0SWAP_Swap_Buttons.pkg": {
       "title_id": "LINK0SWAP",
@@ -2055,7 +3213,7 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK0SWAP.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/swap-buttons.png"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/swarm.pkg": {
       "title_id": "SWARM0001",
@@ -2072,7 +3230,31 @@
       "app_ver": "01.91",
       "sha256": "2fed5467a9410445e94e923f065de39d8dec916344f5b0816c8cf43994e38b09",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/SWARM0001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/swarm-torrent-client.png",
+      "store_url": "https://store.brewology.com/ps3/swarm/",
+      "downloads": 2326,
+      "store_date": "2026-09-11"
+    },
+    "https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/download/v1.0.0/TEE-PS3-Benchmark-v1.0.0.pkg": {
+      "title_id": "TEEBENCH1",
+      "content_id": "UP0001-TEEBENCH1_00-0000000000000000",
+      "region": "ALL",
+      "name": "TEE Benchmark",
+      "version": "1.0.0",
+      "release": "11-22-2026",
+      "size": 2626528,
+      "homebrew_category": "Utilities",
+      "description": "Benchmark and full-load stress test for the PlayStation 3 - PPU, SPEs, RAM and RSX, every result checked",
+      "developer": "TheErsysEnding",
+      "metadata_source": "https://github.com/TheErsysEnding/TEE-PS3-Benchmark",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "da60b091d0a7713699ae3b4d65d06246230a8f3d379f1f526ec0f58810d85faf",
+      "release_date": "2026-11-22",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-benchmark.png",
+      "store_url": "https://store.brewology.com/ps3/tee-benchmark-ps3/",
+      "downloads": 480,
+      "store_date": "2026-11-22"
     },
     "https://github.com/TheErsysEnding/TEE-Media-Player-PS3/releases/download/v0.0.2/TEE-Media-Player-PS3-V0.0.2.pkg": {
       "title_id": "TEEM00001",
@@ -2090,7 +3272,50 @@
       "app_ver": "00.02",
       "sha256": "1bbb52130a90c2c45e2d50c13ebcf90dbf13d35a6bcee217c52c44ffb43366ef",
       "release_date": "2026-12-04",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/TEEM00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-media-player.png"
+    },
+    "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming/releases/download/v1.1.1/TEE-Remote-Play-v1.1.0.pkg": {
+      "title_id": "TEECRPMX1",
+      "content_id": "HB0001-TEECRPMX1_00-TEECELLRPMAX0001",
+      "region": "ALL",
+      "name": "TEE Remote Play",
+      "version": "1.1.1",
+      "release": "10-01-2026",
+      "size": 442656,
+      "homebrew_category": "Utilities",
+      "description": "TEE PS3 Remoteplay — PC games on PS3, streaming. Play your PC games on a PlayStation 3 with the PS3 controller: Linux server (.deb), the PS3 app (.pkg), Windows server to follow. Up to 1080p60, ~25 ms.",
+      "developer": "TheErsysEnding",
+      "metadata_source": "https://github.com/TheErsysEnding/TEE-PS3-Remoteplay-PC-games-on-PS3-Streaming",
+      "min_fw": "4.75",
+      "app_ver": "01.00",
+      "sha256": "f5a2f4120d3c4b87923d3cf0e164794451f2a92b7c7d89ba469a8857bab12a4f",
+      "release_date": "2026-10-01",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/cell-stream.png",
+      "store_url": "https://store.brewology.com/ps3/tee-remote-play/",
+      "downloads": 367,
+      "store_date": "2026-10-24"
+    },
+    "https://github.com/TheErsysEnding/TEE-Witch-PS3/releases/download/v1.0.0/TEE-Witch-PS3-V1.0.0-HEN-CFW.pkg": {
+      "title_id": "TEEW00001",
+      "content_id": "HB0001-TEEW00001_00-TEEWITCHPS300001",
+      "region": "ALL",
+      "name": "TEE Witch PS3 Twitch Player",
+      "version": "1.0.0",
+      "release": "11-22-2026",
+      "size": 1871328,
+      "homebrew_category": "Utilities",
+      "description": "Live streams, past broadcasts and clips from Twitch on the PS3 - up to 1080p60 on the SPEs, in 22 languages. Homebrew for PS3HEN, CFW and DEX.",
+      "developer": "TheErsysEnding",
+      "metadata_source": "https://github.com/TheErsysEnding/TEE-Witch-PS3",
+      "min_fw": "4.75",
+      "console_only": true,
+      "app_ver": "01.00",
+      "sha256": "dea1494222ccd96e779343db2917d24f6f77e78c153bfe57fa2eec85c6a29af5",
+      "release_date": "2026-11-22",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-witch-ps3-twitch-player.png",
+      "store_url": "https://store.brewology.com/ps3/tee-witch-ps3-twitch-stream-player/",
+      "downloads": 189,
+      "store_date": "2026-11-22"
     },
     "https://github.com/TheErsysEnding/TEE-Vanced-PS3/releases/download/v4.0.0/TEE-Vanced-PS3-V4-HEN-CFW.pkg": {
       "title_id": "TEEV00001",
@@ -2108,7 +3333,30 @@
       "app_ver": "01.74",
       "sha256": "00faf0c6844f4858312db2a9bcde1684c502aae3bd2416702dfd3847e88a3504",
       "release_date": "2026-11-29",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/TEEV00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-vanced-yt-player.png",
+      "store_url": "https://store.brewology.com/ps3/tee-vanced-yt-player/",
+      "downloads": 2655,
+      "store_date": "2026-11-29"
+    },
+    "https://github.com/DropSonic0/th06/releases/download/Releases/TOUHOU-KOUMAYOU-PS3.pkg": {
+      "title_id": "TH06PORT0",
+      "content_id": "UP0001-TH06PORT0_00-0000000000000000",
+      "region": "ALL",
+      "name": "th06",
+      "version": "1.00",
+      "release": "07-29-2026",
+      "size": 7590128,
+      "homebrew_category": "Games",
+      "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
+      "developer": "DropSonic0",
+      "metadata_source": "https://github.com/DropSonic0/th06",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "b323cdb4f2f6b90e8becf763eff1f052c750b0f58fd6f3adeaaca4c8470fca61",
+      "release_date": "2026-07-29",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/th06.png",
+      "store_url": "https://store.brewology.com/ps3/th06/",
+      "store_date": "2026-07-29"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/thermal-bench.pkg": {
       "title_id": "THERMAL01",
@@ -2126,7 +3374,10 @@
       "app_ver": "01.91",
       "sha256": "56a53f9094e6a951152c65d27a0a6fb70540b65740980789cc4166c341925dc7",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/THERMAL01.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/thermal-bench.png",
+      "store_url": "https://store.brewology.com/ps3/thermal-bench/",
+      "downloads": 2297,
+      "store_date": "2026-09-11"
     },
     "https://github.com/stingziz0u/tyrquakecell/releases/download/v1.6.1/TyrQuake.pkg": {
       "title_id": "TYRQ00001",
@@ -2144,7 +3395,10 @@
       "app_ver": "01.00",
       "sha256": "b3881ced94f58381a8d3889d4228fe357e435e405d4ad3c4421cb90fc1e0ae9c",
       "release_date": "2026-10-28",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/TYRQ00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tyrquake.png",
+      "store_url": "https://store.brewology.com/ps3/tyrquakecell/",
+      "downloads": 944,
+      "store_date": "2026-10-26"
     },
     "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/uae4all2hd_PS3.pkg": {
       "title_id": "UAEH00001",
@@ -2157,7 +3411,31 @@
       "developer": "theheroGAC",
       "metadata_source": "https://github.com/aldostools/Resources",
       "sha256": "e9efb9840796ce636a55c9860e74faa303749ecb00bc98e728651c5542cbc051",
-      "release_date": "2026-10-23"
+      "release_date": "2026-10-23",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/uae4all2-hd.png",
+      "store_url": "https://store.brewology.com/ps3/uae4all2-hd/",
+      "downloads": 433,
+      "store_date": "2026-10-18"
+    },
+    "https://github.com/animekai/UFOTESTER-DEADPIXELPS3/releases/download/v0.1-1127-2225/Test-Fixers_PS3_v0.1_1127-2225.pkg": {
+      "title_id": "TESTFIX01",
+      "content_id": "UP0001-TESTFIX01_00-0000000000000000",
+      "region": "ALL",
+      "name": "UFOTESTER-DEADPIXELPS3",
+      "version": "0.1-1127-2225",
+      "release": "11-28-2026",
+      "size": 167872,
+      "homebrew_category": "Utilities",
+      "description": "FPS Tester And Dead Pixels Fixer for PS3",
+      "developer": "animekai",
+      "metadata_source": "https://github.com/animekai/UFOTESTER-DEADPIXELPS3",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "4601c6ea9ac1917365b8fa0d34e13e27c7ffbda82e781f1c39dcd2b2022d089c",
+      "release_date": "2026-11-28",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ufotester-deadpixelps3.png",
+      "store_url": "https://store.brewology.com/ps3/ufotester-deadpixelps3/",
+      "store_date": "2026-11-28"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/Ultimate_Toolbox_v2.03_FULL_version.pkg": {
       "title_id": "ULTOOLBOX",
@@ -2174,7 +3452,7 @@
       "console_only": true,
       "app_ver": "01.00",
       "release_date": "2022-05-17",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ULTOOLBOX.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ultimate-toolbox-v2-03-full-4-84-4-88.png"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/Ultimate_Toolbox_for_4.89-4.91_BETA.pkg": {
       "title_id": "ULTOOLBOX",
@@ -2190,8 +3468,7 @@
       "min_fw": "4.89",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2024-06-01",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ULTOOLBOX.png"
+      "release_date": "2024-06-01"
     },
     "https://github.com/theheroGAC/VICE4PS3/releases/download/1.00/VICE4PS3.pkg": {
       "title_id": "VICEP3001",
@@ -2209,7 +3486,10 @@
       "app_ver": "01.00",
       "sha256": "60112e2431d67c168a66f5a30d680d27244ec589a1d140fed7965220bb873ac0",
       "release_date": "2026-11-07",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/VICEP3001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/vice4ps3.png",
+      "store_url": "https://store.brewology.com/ps3/vice4ps3/",
+      "downloads": 184,
+      "store_date": "2026-11-07"
     },
     "https://github.com/nyirsh/vitals/releases/download/2.5/ps3-vitals-app.pkg": {
       "title_id": "VTLS00001",
@@ -2228,7 +3508,27 @@
       "app_ver": "02.05",
       "sha256": "731a3d7ed8212e32bb6f135527d622c6eb17d3bbe445aad0df130f0768d1e1b8",
       "release_date": "2026-12-08",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/VTLS00001.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/vitals.png"
+    },
+    "https://github.com/VTSTech/vLaunchSELF/releases/download/1.0.1/vLaunchSELF.pkg": {
+      "title_id": "VTSTECH02",
+      "content_id": "UP0001-VTSTECH02_00-0000000000000000",
+      "region": "ALL",
+      "name": "vLaunchSELF",
+      "version": "1.0.1",
+      "release": "08-20-2026",
+      "size": 160960,
+      "homebrew_category": "Utilities",
+      "description": "A PS3 file browser with ELF/SELF launching capability.",
+      "developer": "VTSTech",
+      "metadata_source": "https://github.com/VTSTech/vLaunchSELF",
+      "min_fw": "1.80",
+      "app_ver": "01.01",
+      "sha256": "4d100fefe0cd9de16b4d17a2bfd9d05f1748ab63d7ddc98a87640a6adb02e686",
+      "release_date": "2026-08-20",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/vlaunchself.png",
+      "store_url": "https://store.brewology.com/ps3/vlaunchself/",
+      "store_date": "2026-08-20"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01001_webMAN_Coverflow.pkg": {
       "title_id": "LINK01001",
@@ -2238,14 +3538,13 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 7216,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01001.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01002_webMAN_File_Manager.pkg": {
       "title_id": "LINK01002",
@@ -2255,14 +3554,13 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 6912,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01002.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg": {
       "title_id": "UPDWEBMOD",
@@ -2281,7 +3579,12 @@
       "app_ver": "01.00",
       "sha256": "ffffa4b5356fbdcc9a737011a553793557edf0282e854cb85c961b5eff48a7a8",
       "release_date": "2026-10-10",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/UPDWEBMOD.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/webman-mod.png",
+      "store_url": "https://store.brewology.com/ps3/webman-mod/",
+      "downloads": 5689242,
+      "month_rank": 2,
+      "month_downloads": 36099,
+      "store_date": "2026-12-10"
     },
     "https://github.com/aldostools/Resources/releases/download/Launchers/load_wmm.pkg": {
       "title_id": "LOADWMMOD",
@@ -2291,14 +3594,13 @@
       "version": "1.00",
       "release": "05-26-2024",
       "size": 64688,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2024-05-26",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LOADWMMOD.png"
+      "release_date": "2024-05-26"
     },
     "https://github.com/aldostools/Resources/releases/download/WebApps/LINK01000_webMAN_Setup.pkg": {
       "title_id": "LINK01000",
@@ -2308,14 +3610,13 @@
       "version": "1.00",
       "release": "01-03-2025",
       "size": 7216,
-      "homebrew_category": "Other",
+      "homebrew_category": "Utilities",
       "developer": "aldostools",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "3.70",
       "console_only": true,
       "app_ver": "01.00",
-      "release_date": "2025-01-03",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/LINK01000.png"
+      "release_date": "2025-01-03"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_xmb_lines.pkg": {
       "title_id": "INSTALLER",
@@ -2346,7 +3647,10 @@
       "app_ver": "01.00",
       "sha256": "084a07df27765770461bd6382cb3d8991a2515fd2eec4cb0b613fc10af96ae25",
       "release_date": "2026-10-13",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/QUAKE2PS3.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/yamagi-quake-ii.png",
+      "store_url": "https://store.brewology.com/ps3/yamagi-quake2-ps3/",
+      "downloads": 554,
+      "store_date": "2026-10-12"
     },
     "https://github.com/mohasi/ps3-dev/releases/download/191-3541f8d/yo-player.pkg": {
       "title_id": "YOPLAYER1",
@@ -2363,7 +3667,10 @@
       "app_ver": "01.91",
       "sha256": "7c1b1e62c9b13e0c99c72545e483fb3333f176971a2abf0e58ddb3e906fc9472",
       "release_date": "2026-09-11",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/YOPLAYER1.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/player002.png",
+      "store_url": "https://store.brewology.com/ps3/yo-player/",
+      "downloads": 10632,
+      "store_date": "2026-09-11"
     }
   }
 }
