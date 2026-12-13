@@ -471,6 +471,14 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/aldostools/Resources/releases/download/Launchers/ps2-widescreen-manager.pkg|5069824|2026-12-09T17:05:28Z": {
+"content_id": "UP0001-PS2W00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "PS2 Widescreen Manager",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg|238496|2025-01-24T19:03:47Z": {
 "content_id": "CUSTOM-INSTALLER_00-0000000000000000",
 "debug": true,
@@ -823,7 +831,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14426368|2026-12-10T01:27:51Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14434256|2026-12-13T01:41:14Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",

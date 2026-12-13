@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T23:02:45+00:00",
+ "generated": "2026-12-13T13:34:31+00:00",
  "counts": {
   "author": 134,
   "pinned": 34,
-  "mirror": 25
+  "mirror": 26
  },
  "failed": [
   {
@@ -101,6 +101,29 @@
    "confidence": "exact",
    "origins": [
     "webman:mod129"
+   ]
+  },
+  {
+   "id": "ps2-netemu-ps2-widescreen-manager",
+   "name": "[PS2 NETEMU] PS2 Widescreen Manager",
+   "category": "Other",
+   "version": "1.00",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "Launchers",
+   "file": "ps2-widescreen-manager.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/Launchers/ps2-widescreen-manager.pkg",
+   "size": 5069824,
+   "sha256": "d9b40e8c635eba8862c5ed5d00190bbe22621cd2668f3e0cebd9acf2114ec596",
+   "title_id": "PS2W00001",
+   "content_id": "UP0001-PS2W00001_00-0000000000000001",
+   "published": "2026-12-09",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/Launchers",
+   "prerelease": false,
+   "console_only": true,
+   "confidence": "none",
+   "origins": [
+    "webman:mod12D"
    ]
   },
   {
@@ -4352,8 +4375,8 @@
    "tag": "1.47.50",
    "file": "webMAN_MOD_1.47.50_Installer.pkg",
    "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
-   "size": 14426368,
-   "sha256": "ffffa4b5356fbdcc9a737011a553793557edf0282e854cb85c961b5eff48a7a8",
+   "size": 14434256,
+   "sha256": "50960ba12919567b82069b935743ed17cebd7643ddc3a1591ce3a6f0ab55f80e",
    "title_id": "UPDWEBMOD",
    "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
    "published": "2026-10-10",
