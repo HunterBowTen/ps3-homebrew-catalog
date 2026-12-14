@@ -1,6 +1,6 @@
 # PS3 homebrew catalog
 
-A homebrew app list for [PKG Manager](https://github.com/HunterBowTen/ps3-pkg-manager) that follows each app's newest release on its author's GitHub. The list is rebuilt every 6 hours.
+A homebrew app list for [PKG Manager](https://github.com/HunterBowTen/ps3-pkg-manager) that follows each app's newest release on its author's GitHub. The list is rebuilt once a day.
 
 PKG Manager 1.3.0 and later use it as the Homebrew tab's built-in list (`kHomebrewCatalog` in the app's `source/store/endpoints.h`), so this repository is meant to live at `HunterBowTen/ps3-homebrew-catalog`. The list address:
 
@@ -27,7 +27,7 @@ Apps that are also on Brewology carry its store data:
 | 1. Sources | `catalog/sources.json` | One entry per app: the author's repo and an asset pattern, or a fixed file URL. Edited by hand and by the sync. |
 | 2. Sync | `tools/sync.py` | Reads the upstream lists and adds new apps, follows moved files, and marks apps an upstream dropped. Saves Brewology's icons. |
 | 3. Resolve | `tools/resolve.py` | Finds each app's newest release and matching `.pkg`, reads the package header (content ID, PARAM.SFO, firmware), and writes the list. |
-| 4. Publish | `.github/workflows/catalog.yml` | Runs steps 2 and 3 every 6 hours and commits `catalog/`. |
+| 4. Publish | `.github/workflows/catalog.yml` | Runs steps 2 and 3 once a day and commits `catalog/`. |
 
 Outputs:
 
