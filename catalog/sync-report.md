@@ -1,8 +1,8 @@
-# Sync 2026-12-13
+# Sync 2026-12-14
 
-## webman (1)
+## topics (1)
 
 | Change | Source | Detail |
 | --- | --- | --- |
-| added | `ps2-netemu-ps2-widescreen-manager` | [PS2 NETEMU] PS2 Widescreen Manager |
+| added | `fenixstore` | rhntn/FenixStore (v0.55.0) |
 
