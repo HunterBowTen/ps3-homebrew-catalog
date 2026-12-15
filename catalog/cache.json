@@ -31,11 +31,11 @@
 "min_fw": "3.55",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.5/NFSSE-v1.6.5-PS3-NFSSE0001-nodata.pkg|3131152|2026-12-07T13:38:07Z": {
+"https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.6/NFSSE-v1.6.6-PS3-NFSSE0001-nodata.pkg|3134032|2026-12-15T09:07:08Z": {
 "content_id": "UP0001-NFSSE0001_00-NFSSEPS3NATIVE01",
 "debug": true,
 "sfo_title": "The Need for Speed: Special Edition",
-"app_ver": "01.65",
+"app_ver": "01.66",
 "min_fw": "3.55",
 "icon": true
 },
@@ -983,7 +983,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.09-beta/pcsx-rearmed-ps3-v1.09_beta.pkg|18703760|2026-12-09T08:55:07Z": {
+"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.10-beta/pcsx-rearmed-ps3-v1.10_beta.pkg|18729936|2026-12-15T14:26:24Z": {
 "content_id": "UP0001-PCSR00002_00-0000000000000001",
 "debug": true,
 "sfo_title": "Another PCSX-ReARMed for PS3",

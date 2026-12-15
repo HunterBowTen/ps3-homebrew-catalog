@@ -4,5 +4,5 @@
 
 | Change | Source | Detail |
 | --- | --- | --- |
-| added | `phosphor-ps3` | kachisoft/Phosphor-PS3 (v1.0.0) |
+| added | `fenixsendtops` | rhntn/FenixSendToPS (v01.00) |
 
