@@ -64,6 +64,22 @@ class TagVersion(unittest.TestCase):
         self.assertEqual(tag_version("latest"), "")
 
 
+class Author(unittest.TestCase):
+    def test_text(self):
+        self.assertEqual(resolve.author_text("bucanero", "Damián Parrino"), "bucanero (Damián Parrino)")
+        self.assertEqual(resolve.author_text("theheroGAC", ""), "theheroGAC")
+        self.assertEqual(resolve.author_text("Tha14", "Tha_14"), "Tha14")
+        self.assertEqual(resolve.author_text("DropSonic0", "DropSonic"), "DropSonic0")
+        self.assertEqual(resolve.author_text("gowithme-club", "gowithme.club"), "gowithme-club")
+        self.assertEqual(resolve.author_text("MontyMcK", "Monty McKeefry"), "MontyMcK (Monty McKeefry)")
+
+    def test_login(self):
+        r = resolve.Resolver({}, owners={"aldostools": "aldostools"})
+        self.assertEqual(resolve.author_login(r, {"github": {"repo": "bucanero/pkgi-ps3"}}, "x"), "bucanero")
+        self.assertEqual(resolve.author_login(r, {"url": "https://x/y.pkg"}, "AldosTools"), "aldostools")
+        self.assertEqual(resolve.author_login(r, {"url": "https://x/y.pkg"}, "Robo Hobo"), "")
+
+
 class Matching(unittest.TestCase):
     def test_norm_name(self):
         self.assertEqual(norm_name("PS3 ezRemote Client v1.2"), norm_name("ezRemote Client"))

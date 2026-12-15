@@ -34,17 +34,25 @@ CACHE = os.path.join(CATALOG, "cache.json")
 
 
 class Resolver:
-    def __init__(self, cache, brewology=None):
+    def __init__(self, cache, brewology=None, owners=None):
         self.cache = cache
         self.brewology = brewology or {"apps": {}}
+        self.owners = owners or {}      # lowercase login -> login of every active source's GitHub repo owner
         self.releases = {}
         self.repos = {}
+        self.users = {}
 
     # --- GitHub -------------------------------------------------------------------------------------------
     def repo_info(self, repo):
         if repo not in self.repos:
             self.repos[repo] = pkgfile.github(f"/repos/{repo}") or {}
         return self.repos[repo]
+
+    def user_name(self, login):
+        """The name on a GitHub user's or organization's profile, or ''."""
+        if login not in self.users:
+            self.users[login] = " ".join(((pkgfile.github(f"/users/{login}") or {}).get("name") or "").split())
+        return self.users[login]
 
     def release_list(self, repo, mode):
         key = (repo.lower(), mode)
@@ -234,6 +242,22 @@ def brewology_fields(export, store):
     return out
 
 
+def author_login(r, src, listed):
+    """The author's GitHub login: the owner of the app's repo, or a listed author who owns a repo in the catalog."""
+    repo = (src.get("github") or {}).get("repo")
+    if repo:
+        return repo.split("/")[0]
+    return r.owners.get(listed.strip().lower(), "")
+
+
+def author_text(login, name):
+    """'login (Name)'; the login alone when the profile has no name or the name only repeats the login."""
+    plain = lambda s: "".join(ch for ch in s.casefold() if ch.isalnum())
+    if not plain(name or "") or plain(name) in plain(login):
+        return login
+    return f"{login} ({name})"
+
+
 def build(src, r, icons_dir, icon_base_url):
     facts, problem = resolve_one(r, src, icons_dir)
     meta, icon = {}, None
@@ -270,12 +294,16 @@ def build(src, r, icons_dir, icon_base_url):
 
     repo = src.get("github", {}).get("repo") or facts.get("repo")
     info = r.repo_info(repo) if repo and facts["via"] == "author" else {}
+    store = brewology_slug(src)
+    listed = src.get("developer") or (r.brewology["apps"].get(store) or {}).get("author") or ""   # webMAN's, else Brewology's
+    login = author_login(r, src, listed)
+    author_name = r.user_name(login) if login else ""
     entry = {
         "title_id": title_id, "content_id": content_id, "region": "ALL", "name": src["name"],
         "version": version, "release": mmddyyyy(facts["published"]), "size": facts["size"],
         "homebrew_category": src.get("category", "Other"),
         "description": src.get("description") or (info.get("description") or "").strip(),
-        "developer": src.get("developer") or ((info.get("owner") or {}).get("login", "")),
+        "developer": author_text(login, author_name) if login else listed,
         "metadata_source": info.get("html_url") or (f"https://github.com/{repo}" if repo else ""),
     }
     if meta.get("min_fw"):
@@ -296,14 +324,14 @@ def build(src, r, icons_dir, icon_base_url):
             os.path.exists(os.path.join(icons_dir, src["cover_from"] + ".png")):
         # a package with no icon of its own (webMAN's add-on installers) shows its parent app's
         entry["cover_url"] = f"{icon_base_url.rstrip('/')}/{src['cover_from']}.png"
-    store = brewology_slug(src)
     if store and icon_base_url and not entry.get("cover_url") and icons_dir and \
             os.path.exists(os.path.join(icons_dir, BREWOLOGY_ICONS, store + ".png")):
         entry["cover_url"] = f"{icon_base_url.rstrip('/')}/{BREWOLOGY_ICONS}/{store}.png"
     entry.update(brewology_fields(r.brewology, store))
     entry = {k: v for k, v in entry.items() if v not in ("", None)}
     detail = {"id": src["id"], "name": src["name"], "category": entry["homebrew_category"], "version": version,
-              "via": facts["via"], "repo": repo, "tag": facts.get("tag"), "file": facts["file"],
+              "via": facts["via"], "repo": repo, "author_login": login or None, "author_name": author_name or None,
+              "tag": facts.get("tag"), "file": facts["file"],
               "url": facts["url"], "size": facts["size"], "sha256": facts["sha256"] or None,
               "title_id": title_id, "content_id": content_id, "published": facts["published"][:10] or None,
               "notes_url": facts["notes_url"] or None, "prerelease": facts.get("prerelease", False),
@@ -350,6 +378,8 @@ def main():
     for s in sources:
         if s.get("category", "Other") not in CATEGORIES:
             ap.error(f"{s['id']}: unknown category {s['category']!r}")
+    owners = {s["github"]["repo"].split("/")[0].lower(): s["github"]["repo"].split("/")[0]
+              for s in sources if (s.get("github") or {}).get("repo")}
     if args.only:
         q = args.only.lower()
         sources = [s for s in sources if q in s["id"] or q in s["name"].lower()
@@ -357,7 +387,7 @@ def main():
     cache = {}
     if os.path.exists(CACHE):
         cache = json.load(open(CACHE, encoding="utf-8"))
-    r = Resolver(cache, load_brewology())
+    r = Resolver(cache, load_brewology(), owners)
     log = lambda m: print(m, file=sys.stderr)
 
     data, apps, failed = {}, [], []

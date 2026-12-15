@@ -10,6 +10,8 @@ https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog
 
 PKG Manager reads three fields of each entry beyond the usual ones: `sha256` (a finished download that does not match is deleted), `app_ver` (PARAM.SFO's `APP_VER`, compared with the installed copy to show **Update available**) and `release_date` (marks the entry as already resolved, so the console makes no GitHub API calls for it).
 
+`developer` (the **Credits** line on the app's page) names the author: the GitHub login that owns the app's repository, then the name on that GitHub profile when it says more than the login, for example `bucanero (Damián Parrino)`. An app with no repository keeps the author webMAN MOD or Brewology gives, turned into the same form when it is the login of one of the catalog's repository owners (`aldostools (Aldo Vargas)`). `index.json` keeps both parts as `author_login` and `author_name`.
+
 Apps that are also on Brewology carry its store data:
 
 | Field | Meaning |
