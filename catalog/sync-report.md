@@ -1,8 +1,8 @@
-# Sync 2026-12-14
+# Sync 2026-12-15
 
 ## topics (1)
 
 | Change | Source | Detail |
 | --- | --- | --- |
-| added | `fenixstore` | rhntn/FenixStore (v0.55.0) |
+| added | `phosphor-ps3` | kachisoft/Phosphor-PS3 (v1.0.0) |
 
