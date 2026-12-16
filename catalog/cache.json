@@ -71,11 +71,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.1.0/movian-next.pkg|7872048|2026-12-03T09:09:16Z": {
+"https://github.com/Cruslan/PS3-Movian-Next/releases/download/v1.2.0/movian-next.pkg|7992304|2026-12-16T09:20:05Z": {
 "content_id": "UP0001-HTSS00004_00-0000000000000000",
 "debug": true,
 "sfo_title": "Movian Next",
-"app_ver": "01.00",
+"app_ver": "01.20",
 "min_fw": "1.80",
 "icon": true
 },
@@ -983,7 +983,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.10-beta/pcsx-rearmed-ps3-v1.10_beta.pkg|18729936|2026-12-15T14:26:24Z": {
+"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.09-beta/pcsx-rearmed-ps3-v1.09_beta.pkg|18703760|2026-12-09T08:55:07Z": {
 "content_id": "UP0001-PCSR00002_00-0000000000000001",
 "debug": true,
 "sfo_title": "Another PCSX-ReARMed for PS3",
@@ -1287,13 +1287,13 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/stingziz0u/CellBandicoot/releases/download/0.1/cellbandicoot-0.1.pkg|696352|2026-12-08T17:25:26Z": {
+"https://github.com/stingziz0u/CellBandicoot/releases/download/0.2/cellbandicoot-0.2.pkg|716448|2026-12-16T02:11:53Z": {
 "content_id": "UP0001-CRASH1PS3_00-0000000000000000",
 "debug": false,
-"sfo_title": "CellBandicoot",
-"app_ver": "01.00",
-"min_fw": "1.80",
-"icon": true
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/stingziz0u/EDuke32-PS3/releases/download/1.2.1/eduke32-ps3-1.2.1.pkg|4262560|2026-11-29T22:49:29Z": {
 "content_id": "UP0001-DUKE3DPS3_00-0000000000000000",
