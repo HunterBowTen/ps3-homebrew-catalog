@@ -375,13 +375,13 @@
 "min_fw": "4.75",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/NeonLounge.pkg|33755248|2026-11-29T20:42:04Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/NeonLounge.pkg|34713360|2026-12-16T15:35:55Z": {
 "content_id": "UP0001-SVIZ00001_00-NEONLOUNGE000001",
-"debug": true,
-"sfo_title": "Neon Lounge",
-"app_ver": "01.21",
-"min_fw": "1.80",
-"icon": true
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/aldostools/Resources/releases/download/Addons/NovaBrowser.pkg|3757552|2026-11-29T16:49:34Z": {
 "content_id": "UP0001-CRBR00001_00-0000000000000000",
@@ -391,7 +391,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12590832|2026-12-15T01:06:34Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12610592|2026-12-16T15:30:17Z": {
 "content_id": "UP0001-PRSM00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Prism Launcher",
@@ -831,7 +831,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14496768|2026-12-14T20:42:59Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14497728|2026-12-16T23:41:33Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
