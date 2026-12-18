@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.3/NFS3-v1.3.3-PS3-NFS300001-nodata.pkg|3918464|2026-12-15T01:06:00Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.5/NFS3-v1.3.5-PS3-NFS300001-nodata.pkg|3918784|2026-12-18T07:06:26Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.33",
+"app_ver": "01.35",
 "min_fw": "3.55",
 "icon": true
 },
@@ -391,7 +391,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12610592|2026-12-16T15:30:17Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12723024|2026-12-17T23:02:12Z": {
 "content_id": "UP0001-PRSM00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Prism Launcher",
@@ -911,11 +911,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.15/ps3-ezremote-client.pkg|26301936|2026-08-07T02:27:01Z": {
+"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.16/ps3-ezremote-client.pkg|26754112|2026-12-17T11:27:32Z": {
 "content_id": "UP0001-RMTC00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "ezRemote Client",
-"app_ver": "01.15",
+"app_ver": "01.16",
 "min_fw": "1.80",
 "icon": true
 },
@@ -1039,13 +1039,13 @@
 "min_fw": "1.50",
 "icon": true
 },
-"https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.6/JellyFin-PS3.pkg|5575424|2026-12-04T00:02:35Z": {
+"https://github.com/jw-notes/JellyFin-PS3/releases/download/v3.6.7/JellyFin-PS3.pkg|5576384|2026-12-17T18:17:13Z": {
 "content_id": "UP0001-JFPS30000_00-0000000000000000",
 "debug": false,
-"sfo_title": "JellyFin [PS]",
-"app_ver": "03.66",
-"min_fw": "1.80",
-"icon": true
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/kadorna1/DevilutionX-ps3/releases/download/ps3-port-2026.11.06/devilutionx-ps3-gnpdrm.pkg|17725824|2026-11-06T14:41:36Z": {
 "content_id": "UP0001-DEVILUT00_00-0000000000000000",
@@ -1359,13 +1359,13 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.5alpha/res-ps3-1.5.5-alpha.pkg|3955152|2026-12-11T05:36:26Z": {
+"https://github.com/stingziz0u/reLCS-PS3/releases/download/1.5.6alpha/res-ps3-1.5.6-alpha.pkg|3957136|2026-12-17T17:07:09Z": {
 "content_id": "UP0001-RESPS3000_00-0000000000000000",
 "debug": false,
-"sfo_title": "reLCS",
-"app_ver": "01.00",
-"min_fw": "1.80",
-"icon": true
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg|3464064|2026-11-30T00:49:48Z": {
 "content_id": "UP0001-REVCPS300_00-0000000000000000",
