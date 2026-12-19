@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.5/NFS3-v1.3.5-PS3-NFS300001-nodata.pkg|3918784|2026-12-18T07:06:26Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.6/NFS3-v1.3.6-PS3-NFS300001-nodata.pkg|3919104|2026-12-18T21:51:03Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.35",
+"app_ver": "01.36",
 "min_fw": "3.55",
 "icon": true
 },
@@ -223,7 +223,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Tha14/qDNSm/releases/download/v1.5.2/qDNSm-Installer.pkg|524448|2026-12-01T21:33:50Z": {
+"https://github.com/Tha14/qDNSm/releases/download/v1.5.3/qDNSm-Installer.pkg|482048|2026-12-18T17:37:01Z": {
 "content_id": "UP0001-NPUB72381_00-0000000000000000",
 "debug": true,
 "sfo_title": "qDNSm installer",
