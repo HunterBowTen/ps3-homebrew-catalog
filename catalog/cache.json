@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.6/NFS3-v1.3.6-PS3-NFS300001-nodata.pkg|3919104|2026-12-18T21:51:03Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.7/NFS3-v1.3.7-PS3-NFS300001-nodata.pkg|3924800|2026-12-20T20:59:09Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.36",
+"app_ver": "01.37",
 "min_fw": "3.55",
 "icon": true
 },
@@ -63,11 +63,11 @@
 "min_fw": "",
 "icon": false
 },
-"https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.0-beta2/moonlight-ps3-20261210_162814.pkg|1136128|2026-12-10T13:32:36Z": {
+"https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.1-beta2/moonlight-ps3-20261220_220905.pkg|1147456|2026-12-20T19:15:29Z": {
 "content_id": "UP0001-MNLT00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Moonlight PS3",
-"app_ver": "01.00",
+"app_ver": "01.60",
 "min_fw": "1.80",
 "icon": true
 },
@@ -127,10 +127,10 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Gadega/duskdega/releases/download/v0.1.0-beta/Duskdega.pkg|9497520|2026-11-28T07:56:20Z": {
+"https://github.com/Gadega/duskdega/releases/download/v0.2.0-beta/Duskdega.pkg|9801648|2026-12-21T05:03:21Z": {
 "content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
 "debug": true,
-"sfo_title": "Dusklight",
+"sfo_title": "Duskdega",
 "app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
@@ -991,7 +991,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.1/outrunners-v1.1.pkg|671808|2026-12-06T10:48:53Z": {
+"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.2/outrunners-v1.2.pkg|681792|2026-12-21T02:26:02Z": {
 "content_id": "UP0001-OUTR00001_00-0000000000000001",
 "debug": true,
 "sfo_title": "OutRunners PS3",
