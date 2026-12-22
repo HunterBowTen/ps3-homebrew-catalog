@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.7/NFS3-v1.3.7-PS3-NFS300001-nodata.pkg|3924800|2026-12-20T20:59:09Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.8/NFS3-v1.3.8-PS3-NFS300001-nodata.pkg|3924800|2026-12-22T09:02:10Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.37",
+"app_ver": "01.38",
 "min_fw": "3.55",
 "icon": true
 },
@@ -128,6 +128,14 @@
 "icon": true
 },
 "https://github.com/Gadega/duskdega/releases/download/v0.2.0-beta/Duskdega.pkg|9801648|2026-12-21T05:03:21Z": {
+"content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
+"debug": true,
+"sfo_title": "Duskdega",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
+"https://github.com/Gadega/duskdega/releases/download/v0.2.0-beta/Duskdega.pkg|9801648|2026-12-21T16:56:34Z": {
 "content_id": "UP0001-DUSK00001_00-DUSKLIGHTPS30000",
 "debug": true,
 "sfo_title": "Duskdega",
@@ -375,6 +383,14 @@
 "min_fw": "4.75",
 "icon": true
 },
+"https://github.com/aldostools/Resources/releases/download/Addons/ManaGunZ_Mod.pkg|179169312|2026-12-20T15:55:19Z": {
+"content_id": "EP0001-MANAGUNZM_00-0000000000000000",
+"debug": true,
+"sfo_title": "ManaGunZ Mod",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/aldostools/Resources/releases/download/Addons/NeonLounge.pkg|34713360|2026-12-16T15:35:55Z": {
 "content_id": "UP0001-SVIZ00001_00-NEONLOUNGE000001",
 "debug": false,
@@ -391,7 +407,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12723024|2026-12-17T23:02:12Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12825200|2026-12-21T21:15:15Z": {
 "content_id": "UP0001-PRSM00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Prism Launcher",
@@ -501,6 +517,14 @@
 "sfo_title": "Cell64 03.23",
 "app_ver": "03.23",
 "min_fw": "3.43",
+"icon": true
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/PlayCube.pkg|3287840|2026-12-16T23:19:48Z": {
+"content_id": "UP0001-SCZG00001_00-0000000000000000",
+"debug": true,
+"sfo_title": "PlayCube",
+"app_ver": "01.00",
+"min_fw": "1.80",
 "icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroArch_CE.pkg|635667536|2024-11-17T02:52:21Z": {
@@ -831,7 +855,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14500496|2026-12-19T21:45:18Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14502720|2026-12-21T20:35:51Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
@@ -983,7 +1007,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.09-beta/pcsx-rearmed-ps3-v1.09_beta.pkg|18703760|2026-12-09T08:55:07Z": {
+"https://github.com/fendimaharsi0-sketch/another_pcsx_rearmed_for_ps3/releases/download/v1.11-beta/pcsx-rearmed-ps3-v1.11_beta.pkg|18738448|2026-12-22T07:06:00Z": {
 "content_id": "UP0001-PCSR00002_00-0000000000000001",
 "debug": true,
 "sfo_title": "Another PCSX-ReARMed for PS3",

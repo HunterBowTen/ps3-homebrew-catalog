@@ -1,14 +1,17 @@
-# Sync 2026-12-21
+# Sync 2026-12-22
+
+## webman (4)
+
+| Change | Source | Detail |
+| --- | --- | --- |
+| added | `managunz-mod` | ManaGunZ MOD |
+| linked | `ps3-pkg-manager` | PKGManager |
+| linked | `dreamshelf` | DreamShelf |
+| added | `playcube` | PlayCube by Videogames SCZ |
 
 ## topics (1)
 
 | Change | Source | Detail |
 | --- | --- | --- |
-| added | `ps2-disc-cache` | ItzBigmega/PS2-Disc-Cache (PS2_disc_on_PS3) |
-
-## brewology (1)
-
-| Change | Source | Detail |
-| --- | --- | --- |
-| linked | `ps2-disc-cache` | PS2 Disc Cache |
+| added | `dualshock-tester` | adlak00/dualshock-tester (v1.1) |
 
