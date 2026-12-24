@@ -191,11 +191,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.0/ioquake3_ps3.pkg|1448256|2026-11-04T21:52:58Z": {
+"https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.1/ioquake3_ps3.pkg|1448576|2026-12-23T11:23:47Z": {
 "content_id": "UP0001-IOQ3PS300_00-0000000000000000",
 "debug": true,
 "sfo_title": "ioQuake3",
-"app_ver": "01.00",
+"app_ver": "02.10",
 "min_fw": "1.80",
 "icon": true
 },
