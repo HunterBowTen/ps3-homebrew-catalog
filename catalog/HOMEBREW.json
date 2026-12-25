@@ -36,6 +36,19 @@
       "sha256": "bd21596a4f5c869d0c6a30d55dadb31da8ad8f421adde5a07b6d1e8302554c1e",
       "release_date": "2026-12-14"
     },
+    "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20261220-req_dev_blind_enabled.pkg": {
+      "title_id": "INSTALLER",
+      "content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+      "region": "ALL",
+      "name": "[PS2 GXEMU] Install ps2_gxemu 20261220 with FAN control, Antialiasing, PNATCH compatibiliy & Lower input lag",
+      "release": "12-21-2026",
+      "size": 6396016,
+      "homebrew_category": "Other",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "console_only": true,
+      "sha256": "0ef1646785b541e1d5d5f0e35756ab6403fd9b496b5e61ca39393ae19c8771b3",
+      "release_date": "2026-12-21"
+    },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg": {
       "title_id": "INSTALLER",
       "content_id": "CUSTOM-INSTALLER_00-0000000000000000",
@@ -1544,6 +1557,21 @@
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/movebeat-ps3.png",
       "store_url": "https://store.brewology.com/ps3/movebeat-ps3/",
       "store_date": "2026-10-20"
+    },
+    "https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg": {
+      "title_id": "HTSS00005",
+      "content_id": "UP0001-HTSS00005_00-0000000000000000",
+      "region": "ALL",
+      "name": "Movian HEVC",
+      "version": "1.00",
+      "release": "12-22-2026",
+      "size": 8574064,
+      "homebrew_category": "Media",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "min_fw": "1.80",
+      "app_ver": "01.00",
+      "sha256": "3cd1fc7e6855ed50111b1cbee0fead714249bdd5e7fbc95e34a78aa96fe99e6a",
+      "release_date": "2026-12-22"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg": {
       "title_id": "HTSS00003",
@@ -3544,23 +3572,23 @@
       "downloads": 184,
       "store_date": "2026-11-07"
     },
-    "https://github.com/nyirsh/vitals/releases/download/2.5/ps3-vitals-app.pkg": {
+    "https://github.com/nyirsh/vitals/releases/download/2.6/ps3-vitals-app.pkg": {
       "title_id": "VTLS00001",
       "content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
       "region": "ALL",
       "name": "Vitals",
-      "version": "2.5",
-      "release": "12-08-2026",
-      "size": 6627968,
+      "version": "2.6",
+      "release": "12-24-2026",
+      "size": 18307216,
       "homebrew_category": "Utilities",
       "description": "Modern TLS and URL redirection for the console's own network features.",
       "developer": "nyirsh (Davide Villa)",
       "metadata_source": "https://github.com/nyirsh/vitals",
       "min_fw": "1.80",
       "console_only": true,
-      "app_ver": "02.05",
-      "sha256": "731a3d7ed8212e32bb6f135527d622c6eb17d3bbe445aad0df130f0768d1e1b8",
-      "release_date": "2026-12-08",
+      "app_ver": "02.06",
+      "sha256": "a7efd0554eb604ff6552ee826566a8f8c9d2672799567adbc44774fb7e4a37d2",
+      "release_date": "2026-12-24",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/vitals.png"
     },
     "https://github.com/VTSTech/vLaunchSELF/releases/download/1.0.1/vLaunchSELF.pkg": {
@@ -3622,7 +3650,7 @@
       "name": "webMAN MOD",
       "version": "1.47.50",
       "release": "10-10-2026",
-      "size": 14503280,
+      "size": 15556800,
       "homebrew_category": "Utilities",
       "description": "Background plugin for CFW and HEN: web control panel, FTP server, game mounting from HDD, USB and network, fan control and XMB integration.",
       "developer": "aldostools (Aldo Vargas)",
@@ -3630,7 +3658,7 @@
       "min_fw": "3.40",
       "console_only": true,
       "app_ver": "01.00",
-      "sha256": "cc2c226e3f8e9ed4291f46b0c70376abc51f7e5f0954033ed7ef9b6111880c8e",
+      "sha256": "0d805492c300ca682254bbe8c379ee04ce45324ca1bb58988935273ca086f139",
       "release_date": "2026-10-10",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/webman-mod.png",
       "store_url": "https://store.brewology.com/ps3/webman-mod/",

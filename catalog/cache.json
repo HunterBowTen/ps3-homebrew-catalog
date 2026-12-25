@@ -455,6 +455,14 @@
 "min_fw": "",
 "icon": false
 },
+"https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg|8574064|2026-12-22T16:33:52Z": {
+"content_id": "UP0001-HTSS00005_00-0000000000000000",
+"debug": true,
+"sfo_title": "Movian HEVC",
+"app_ver": "01.00",
+"min_fw": "1.80",
+"icon": true
+},
 "https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg|9585104|2026-08-17T22:51:52Z": {
 "content_id": "UP0001-HTSS00003_00-0000000000000000",
 "debug": true,
@@ -494,6 +502,14 @@
 "app_ver": "01.00",
 "min_fw": "1.80",
 "icon": true
+},
+"https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20261220-req_dev_blind_enabled.pkg|6396016|2026-12-21T18:30:23Z": {
+"content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+"debug": true,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_gxemu_configs_only.pkg|238496|2025-01-24T19:03:47Z": {
 "content_id": "CUSTOM-INSTALLER_00-0000000000000000",
@@ -855,7 +871,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|14503280|2026-12-23T04:15:23Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15556800|2026-12-24T23:11:12Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
@@ -1167,11 +1183,11 @@
 "min_fw": "1.90",
 "icon": true
 },
-"https://github.com/nyirsh/vitals/releases/download/2.5/ps3-vitals-app.pkg|6627968|2026-12-08T22:13:11Z": {
+"https://github.com/nyirsh/vitals/releases/download/2.6/ps3-vitals-app.pkg|18307216|2026-12-24T20:24:48Z": {
 "content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
 "debug": true,
 "sfo_title": "vitals",
-"app_ver": "02.05",
+"app_ver": "02.06",
 "min_fw": "1.80",
 "icon": true
 },

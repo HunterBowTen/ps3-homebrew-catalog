@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-24T10:35:42+00:00",
+ "generated": "2026-12-25T10:44:52+00:00",
  "counts": {
   "author": 134,
-  "pinned": 34,
-  "mirror": 28
+  "mirror": 30,
+  "pinned": 34
  },
  "failed": [
   {
@@ -60,6 +60,28 @@
    "confidence": "exact",
    "origins": [
     "webman:mod114"
+   ]
+  },
+  {
+   "id": "ps2-gxemu-install-ps2-gxemu-20261220-with-fan-co",
+   "name": "[PS2 GXEMU] Install ps2_gxemu 20261220 with FAN control, Antialiasing, PNATCH compatibiliy & Lower input lag",
+   "category": "Other",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "MODS",
+   "file": "install_ps2_emulators_20261220-req_dev_blind_enabled.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20261220-req_dev_blind_enabled.pkg",
+   "size": 6396016,
+   "sha256": "0ef1646785b541e1d5d5f0e35756ab6403fd9b496b5e61ca39393ae19c8771b3",
+   "title_id": "INSTALLER",
+   "content_id": "CUSTOM-INSTALLER_00-0000000000000000",
+   "published": "2026-12-21",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/MODS",
+   "prerelease": false,
+   "console_only": true,
+   "confidence": "none",
+   "origins": [
+    "webman:mod138"
    ]
   },
   {
@@ -1997,6 +2019,29 @@
    "confidence": "brewology",
    "origins": [
     "brewology:movebeat-ps3"
+   ]
+  },
+  {
+   "id": "movian-hevc",
+   "name": "Movian HEVC",
+   "category": "Media",
+   "version": "1.00",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "Addons",
+   "file": "movian-hevc.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg",
+   "size": 8574064,
+   "sha256": "3cd1fc7e6855ed50111b1cbee0fead714249bdd5e7fbc95e34a78aa96fe99e6a",
+   "title_id": "HTSS00005",
+   "content_id": "UP0001-HTSS00005_00-0000000000000000",
+   "published": "2026-12-22",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "none",
+   "origins": [
+    "webman:player105"
    ]
   },
   {
@@ -4588,20 +4633,20 @@
    "id": "vitals",
    "name": "Vitals",
    "category": "Utilities",
-   "version": "2.5",
+   "version": "2.6",
    "via": "author",
    "repo": "nyirsh/vitals",
    "author_login": "nyirsh",
    "author_name": "Davide Villa",
-   "tag": "2.5",
+   "tag": "2.6",
    "file": "ps3-vitals-app.pkg",
-   "url": "https://github.com/nyirsh/vitals/releases/download/2.5/ps3-vitals-app.pkg",
-   "size": 6627968,
-   "sha256": "731a3d7ed8212e32bb6f135527d622c6eb17d3bbe445aad0df130f0768d1e1b8",
+   "url": "https://github.com/nyirsh/vitals/releases/download/2.6/ps3-vitals-app.pkg",
+   "size": 18307216,
+   "sha256": "a7efd0554eb604ff6552ee826566a8f8c9d2672799567adbc44774fb7e4a37d2",
    "title_id": "VTLS00001",
    "content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
-   "published": "2026-12-08",
-   "notes_url": "https://github.com/nyirsh/vitals/releases/tag/2.5",
+   "published": "2026-12-24",
+   "notes_url": "https://github.com/nyirsh/vitals/releases/tag/2.6",
    "prerelease": false,
    "console_only": true,
    "confidence": "curated",
@@ -4694,8 +4739,8 @@
    "tag": "1.47.50",
    "file": "webMAN_MOD_1.47.50_Installer.pkg",
    "url": "https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg",
-   "size": 14503280,
-   "sha256": "cc2c226e3f8e9ed4291f46b0c70376abc51f7e5f0954033ed7ef9b6111880c8e",
+   "size": 15556800,
+   "sha256": "0d805492c300ca682254bbe8c379ee04ce45324ca1bb58988935273ca086f139",
    "title_id": "UPDWEBMOD",
    "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
    "published": "2026-10-10",
