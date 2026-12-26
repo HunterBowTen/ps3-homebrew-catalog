@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.8/NFS3-v1.3.8-PS3-NFS300001-nodata.pkg|3924800|2026-12-22T09:02:10Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.9/NFS3-v1.3.9-PS3-NFS300001-nodata.pkg|3924864|2026-12-25T17:05:59Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.38",
+"app_ver": "01.39",
 "min_fw": "3.55",
 "icon": true
 },
@@ -935,11 +935,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/bucanero/apollo-ps3/releases/download/v2.4.0/apollo-ps3.pkg|6256160|2026-10-16T20:48:50Z": {
+"https://github.com/bucanero/apollo-ps3/releases/download/v2.5.0/apollo-ps3.pkg|6590080|2026-12-21T12:52:12Z": {
 "content_id": "UP0001-NP0APOLLO_00-0000000000000000",
 "debug": true,
 "sfo_title": "Apollo Save Tool",
-"app_ver": "02.40",
+"app_ver": "02.50",
 "min_fw": "3.40",
 "icon": true
 },
@@ -1199,7 +1199,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.29/ps1_netemu_v2.29.pkg|1222448|2026-12-14T21:11:17Z": {
+"https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.28/ps1_netemu_v2.28.pkg|1222432|2026-11-20T09:47:02Z": {
 "content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
 "debug": false,
 "sfo_title": "",
