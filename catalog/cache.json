@@ -191,11 +191,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.1/ioquake3_ps3.pkg|1448576|2026-12-23T11:23:47Z": {
+"https://github.com/Mayo1970/IoQuake3-PS3/releases/download/2.2/ioquake3_ps3.pkg|1449408|2026-12-26T14:36:31Z": {
 "content_id": "UP0001-IOQ3PS300_00-0000000000000000",
 "debug": true,
 "sfo_title": "ioQuake3",
-"app_ver": "02.10",
+"app_ver": "02.20",
 "min_fw": "1.80",
 "icon": true
 },
@@ -239,11 +239,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/TheErsysEnding/TEE-Media-Player-PS3/releases/download/v0.0.2/TEE-Media-Player-PS3-V0.0.2.pkg|4098480|2026-12-04T02:14:55Z": {
+"https://github.com/TheErsysEnding/TEE-Media-Player-PS3/releases/download/v0.3/TEE-Media-Player-PS3-V0.3.pkg|6081136|2026-12-26T20:48:37Z": {
 "content_id": "UP0001-TEEM00001_00-0000000000000000",
 "debug": true,
-"sfo_title": "TEE Media Player PS3 V0.0.2",
-"app_ver": "00.02",
+"sfo_title": "TEE Media Player PS3 V0.3",
+"app_ver": "00.30",
 "min_fw": "1.80",
 "icon": true
 },
@@ -383,7 +383,7 @@
 "min_fw": "4.75",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/ManaGunZ_Mod.pkg|179169312|2026-12-20T15:55:19Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/ManaGunZ_Mod.pkg|209576480|2026-12-26T15:14:07Z": {
 "content_id": "EP0001-MANAGUNZM_00-0000000000000000",
 "debug": true,
 "sfo_title": "ManaGunZ Mod",
@@ -455,7 +455,7 @@
 "min_fw": "",
 "icon": false
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg|8574064|2026-12-22T16:33:52Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg|8583408|2026-12-26T15:04:34Z": {
 "content_id": "UP0001-HTSS00005_00-0000000000000000",
 "debug": true,
 "sfo_title": "Movian HEVC",
@@ -871,7 +871,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15556800|2026-12-24T23:11:12Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15233232|2026-12-27T04:58:02Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
@@ -951,11 +951,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.17/ps3-ezremote-client.pkg|26853248|2026-12-23T09:47:39Z": {
+"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.18/ps3-ezremote-client.pkg|28139040|2026-12-27T05:02:00Z": {
 "content_id": "UP0001-RMTC00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "ezRemote Client",
-"app_ver": "01.17",
+"app_ver": "01.18",
 "min_fw": "1.80",
 "icon": true
 },
@@ -1047,11 +1047,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/gowithme-club/ps3-playtime-tracker/releases/download/v1.3.2/gowithme.club_v1.3.2.pkg|340032|2026-12-06T23:35:05Z": {
+"https://github.com/gowithme-club/ps3-playtime-tracker/releases/download/v1.4.0/gowithme.club_v1.4.0.pkg|358048|2026-12-26T13:48:08Z": {
 "content_id": "UP0001-GOWITHME0_00-0000000000000000",
 "debug": true,
 "sfo_title": "gowithme.club",
-"app_ver": "01.32",
+"app_ver": "01.40",
 "min_fw": "1.90",
 "icon": true
 },
@@ -1183,11 +1183,11 @@
 "min_fw": "1.90",
 "icon": true
 },
-"https://github.com/nyirsh/vitals/releases/download/2.6/ps3-vitals-app.pkg|18307216|2026-12-24T20:24:48Z": {
+"https://github.com/nyirsh/vitals/releases/download/2.8/ps3-vitals-app.pkg|18308288|2026-12-26T17:43:27Z": {
 "content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
 "debug": true,
 "sfo_title": "vitals",
-"app_ver": "02.06",
+"app_ver": "02.08",
 "min_fw": "1.80",
 "icon": true
 },
