@@ -1031,7 +1031,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.2/outrunners-v1.2.pkg|681792|2026-12-21T02:26:02Z": {
+"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.3/outrunners-v1.3.pkg|681792|2026-12-27T16:07:53Z": {
 "content_id": "UP0001-OUTR00001_00-0000000000000001",
 "debug": true,
 "sfo_title": "OutRunners PS3",
@@ -1191,21 +1191,21 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.0/hometidy_ps3_v1.4.0.pkg|1532144|2026-12-07T13:40:40Z": {
+"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.2/hometidy_ps3_v1.4.2.pkg|1546672|2026-12-27T19:05:37Z": {
 "content_id": "UP0001-HTDY00001_00-0000000000000000",
-"debug": false,
-"sfo_title": "HomeTidy",
-"app_ver": "01.40",
-"min_fw": "1.80",
-"icon": true
-},
-"https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.28/ps1_netemu_v2.28.pkg|1222432|2026-11-20T09:47:02Z": {
-"content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
 "debug": false,
 "sfo_title": "",
 "app_ver": "",
 "min_fw": "",
 "icon": false
+},
+"https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.30/ps1_netemu_v2.30.pkg|1222448|2026-12-27T18:04:13Z": {
+"content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
+"debug": true,
+"sfo_title": "PS1 Emulator Patch",
+"app_ver": "02.30",
+"min_fw": "1.80",
+"icon": true
 },
 "https://github.com/orenatobr/ps2-netemu-v2/releases/download/v2.16/ps2_netemu_v2.16.pkg|2883488|2026-11-24T07:18:47Z": {
 "content_id": "UP0001-PS2NMPTCH_00-0000000000000000",

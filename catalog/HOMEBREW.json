@@ -20,21 +20,24 @@
       "downloads": 420,
       "store_date": "2026-12-04"
     },
-    "https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.28/ps1_netemu_v2.28.pkg": {
+    "https://github.com/orenatobr/ps1-netemu-v2/releases/download/v2.30/ps1_netemu_v2.30.pkg": {
       "title_id": "PS1NMPTCH",
       "content_id": "UP0001-PS1NMPTCH_00-0000000000000000",
       "region": "ALL",
       "name": "[PS1 NETEMU] Install ps1_netemu patcher by orenatobr",
-      "version": "2.28",
-      "release": "11-20-2026",
-      "size": 1222432,
+      "version": "2.30",
+      "release": "12-27-2026",
+      "size": 1222448,
       "homebrew_category": "Other",
       "description": "Patched PS3 PS1 emulator (ps1_netemu): Full Screen edge to edge, analog mode, vibration, a memory card per game, no dithering",
       "developer": "orenatobr (Renato F Pereira)",
       "metadata_source": "https://github.com/orenatobr/ps1-netemu-v2",
+      "min_fw": "1.80",
       "console_only": true,
-      "sha256": "53fffec35b0b8ea5979c5038a4dae387eb4a7963bfc567b1464c3567acb5a5f9",
-      "release_date": "2026-11-20"
+      "app_ver": "02.30",
+      "sha256": "1029dcc74052d9b581f1ff68440dff40f4aefb964100b55a162755c94c3e2853",
+      "release_date": "2026-12-27",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/ps1-netemu-install-ps1-netemu-patcher.png"
     },
     "https://github.com/aldostools/Resources/releases/download/MODS/install_ps2_emulators_20261220-req_dev_blind_enabled.pkg": {
       "title_id": "INSTALLER",
@@ -1039,24 +1042,22 @@
       "downloads": 723,
       "store_date": "2026-11-13"
     },
-    "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.0/hometidy_ps3_v1.4.0.pkg": {
+    "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.2/hometidy_ps3_v1.4.2.pkg": {
       "title_id": "HTDY00001",
       "content_id": "UP0001-HTDY00001_00-0000000000000000",
       "region": "ALL",
       "name": "HomeTidy",
-      "version": "1.4.0",
-      "release": "12-07-2026",
-      "size": 1532144,
+      "version": "1.4.2",
+      "release": "12-27-2026",
+      "size": 1546672,
       "homebrew_category": "Utilities",
       "description": "Sorts the game list and marks games as completed (CFW with webMAN MOD).",
       "developer": "orenatobr (Renato F Pereira)",
       "metadata_source": "https://github.com/orenatobr/hometidy-ps3",
-      "min_fw": "1.80",
       "console_only": true,
-      "app_ver": "01.40",
-      "sha256": "bc17f02e78b3879ad569c1a9d92684de24d029022ffc273263c144cd4304e253",
-      "release_date": "2026-12-07",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/hometidy.png",
+      "sha256": "2ed655d677c9306093b9599f006b89d48ae91c28eaa5ce3efe5bd619bf4d2531",
+      "release_date": "2026-12-27",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/hometidy.png",
       "store_url": "https://store.brewology.com/ps3/hometidy/",
       "downloads": 765,
       "store_date": "2026-12-07"
@@ -1963,13 +1964,13 @@
       "store_url": "https://store.brewology.com/ps3/orbital/",
       "store_date": "2026-10-17"
     },
-    "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.2/outrunners-v1.2.pkg": {
+    "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.3/outrunners-v1.3.pkg": {
       "title_id": "OUTR00001",
       "content_id": "UP0001-OUTR00001_00-0000000000000001",
       "region": "ALL",
       "name": "OutRunners",
-      "version": "1.2",
-      "release": "12-21-2026",
+      "version": "1.3",
+      "release": "12-27-2026",
       "size": 681792,
       "homebrew_category": "Games",
       "description": "native port Outrunners for PS3",
@@ -1977,8 +1978,8 @@
       "metadata_source": "https://github.com/fendimaharsi0-sketch/outrunners-ps3",
       "min_fw": "1.80",
       "app_ver": "01.00",
-      "sha256": "668b65c366473c270291f39a144d2a42faddf9aed82873d30ce99d8a1f847d1d",
-      "release_date": "2026-12-21",
+      "sha256": "31a20d007e928bb4d4c0f58d322e7383578b6cd73fbf716443fa572cbe761cf6",
+      "release_date": "2026-12-27",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/outrunners.png",
       "store_url": "https://store.brewology.com/ps3/outrunners-ps3/",
       "store_date": "2026-12-06"
