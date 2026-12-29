@@ -63,7 +63,7 @@
 "min_fw": "",
 "icon": false
 },
-"https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.1-beta2/moonlight-ps3-20261220_220905.pkg|1147456|2026-12-20T19:15:29Z": {
+"https://github.com/Cruslan/PS3-Moonlight/releases/download/v1.6.2-beta1/moonlight-ps3-20261228_201017.pkg|1141888|2026-12-28T17:16:48Z": {
 "content_id": "UP0001-MNLT00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Moonlight PS3",
@@ -871,7 +871,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15233232|2026-12-27T04:58:02Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15236192|2026-12-29T03:27:46Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
@@ -991,9 +991,9 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/darekus/cclesteps3/releases/download/v1.2.1/celeste-classic-ps3.pkg|14099376|2026-12-09T20:41:30Z": {
+"https://github.com/darekus/cclesteps3/releases/download/v1.2.3/celeste-classic-ps3.pkg|16697856|2026-12-29T08:17:13Z": {
 "content_id": "UP0001-CCLE00001_00-0000000000000000",
-"debug": false,
+"debug": true,
 "sfo_title": "Celeste Classic",
 "app_ver": "01.00",
 "min_fw": "1.80",
@@ -1183,15 +1183,15 @@
 "min_fw": "1.90",
 "icon": true
 },
-"https://github.com/nyirsh/vitals/releases/download/2.8/ps3-vitals-app.pkg|18308288|2026-12-26T17:43:27Z": {
+"https://github.com/nyirsh/vitals/releases/download/2.9/ps3-vitals-app.pkg|18308368|2026-12-28T19:20:07Z": {
 "content_id": "UP0001-VTLS00001_00-VITALSTLSTOOLKIT",
 "debug": true,
 "sfo_title": "vitals",
-"app_ver": "02.08",
+"app_ver": "02.09",
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.4.2/hometidy_ps3_v1.4.2.pkg|1546672|2026-12-27T19:05:37Z": {
+"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.5.0/hometidy_ps3_v1.5.0.pkg|1554512|2026-12-29T08:09:38Z": {
 "content_id": "UP0001-HTDY00001_00-0000000000000000",
 "debug": false,
 "sfo_title": "",
