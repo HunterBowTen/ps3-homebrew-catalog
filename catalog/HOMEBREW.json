@@ -1565,14 +1565,14 @@
       "region": "ALL",
       "name": "Movian HEVC",
       "version": "1.00",
-      "release": "12-26-2026",
-      "size": 8583408,
+      "release": "12-29-2026",
+      "size": 8591920,
       "homebrew_category": "Media",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
       "app_ver": "01.00",
-      "sha256": "35f3d553856e77ca773bfafc1b1d976c631ccd789eb03ee829a2eedcb6cece88",
-      "release_date": "2026-12-26"
+      "sha256": "bb9e7bb1dc56e0169d504301669e81c6b15ac28f48af6f892d22c404f17e1229",
+      "release_date": "2026-12-29"
     },
     "https://github.com/aldostools/Resources/releases/download/Addons/movianM7-deank-playstation3.pkg": {
       "title_id": "HTSS00003",
@@ -2254,15 +2254,15 @@
       "region": "ALL",
       "name": "Prism",
       "version": "1.00",
-      "release": "12-21-2026",
-      "size": 12825200,
+      "release": "12-29-2026",
+      "size": 12950688,
       "homebrew_category": "Utilities",
       "developer": "Bananafuzzbuddy",
       "metadata_source": "https://github.com/aldostools/Resources",
       "min_fw": "1.80",
       "app_ver": "01.00",
-      "sha256": "5ea456d910a19771b7d7ccac7a637e4745e61a7fc42af2ad0c80038f54d67349",
-      "release_date": "2026-12-21",
+      "sha256": "f5d5d83c3f18a77375c3a81f9339fb1e7624f477958b1a84e6116c350964c2a9",
+      "release_date": "2026-12-29",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/prism.png"
     },
     "https://github.com/Tomi1451/ps3-dashboard/releases/download/latest/PS_Dashboard.pkg": {
@@ -2961,6 +2961,21 @@
       "release_date": "2026-11-01",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retroplay-1.png"
     },
+    "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroRSX.pkg": {
+      "title_id": "RRSX00001",
+      "content_id": "UP0001-RRSX00001_00-0000000000000001",
+      "region": "ALL",
+      "name": "RetroRSX",
+      "version": "3.00",
+      "release": "12-27-2026",
+      "size": 265405376,
+      "homebrew_category": "Emulators",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "app_ver": "03.00",
+      "sha256": "1455e3e36051de0b31e6e83bae125294ec8676bdc379dbd3eee8d5307cd3c08d",
+      "release_date": "2026-12-27",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retrorsx.png"
+    },
     "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg": {
       "title_id": "REVCPS300",
       "content_id": "UP0001-REVCPS300_00-0000000000000000",
@@ -3316,6 +3331,22 @@
       "store_url": "https://store.brewology.com/ps3/swarm/",
       "downloads": 2326,
       "store_date": "2026-09-11"
+    },
+    "https://github.com/aldostools/Resources/releases/download/Addons/TEE-4K-1440p-Patcher.pkg": {
+      "title_id": "TEEH00001",
+      "content_id": "HB0001-TEEH00001_00-TEEHIRES00000001",
+      "region": "ALL",
+      "name": "TEE 4K / 1440p Patcher",
+      "version": "1.20",
+      "release": "12-26-2026",
+      "size": 321072,
+      "homebrew_category": "Media",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "min_fw": "4.75",
+      "app_ver": "01.20",
+      "sha256": "f2891699077603eb9b329afa805f5c0022fb399d850cf98b177b2a252204fb04",
+      "release_date": "2026-12-26",
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/tee-4k-1440p-patcher.png"
     },
     "https://github.com/TheErsysEnding/TEE-PS3-Benchmark/releases/download/v1.0.0/TEE-PS3-Benchmark-v1.0.0.pkg": {
       "title_id": "TEEBENCH1",
@@ -3753,6 +3784,18 @@
       "store_url": "https://store.brewology.com/ps3/yo-player/",
       "downloads": 10632,
       "store_date": "2026-09-11"
+    },
+    "https://github.com/aldostools/Resources/releases/download/Addons/zftpd-ps3.pkg": {
+      "title_id": "ZFTPD0001",
+      "content_id": "UP0001-ZFTPD0001_00-0000000000000000",
+      "region": "ALL",
+      "name": "zftpd + http server",
+      "release": "12-29-2026",
+      "size": 947728,
+      "homebrew_category": "Utilities",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "sha256": "d56e0971b255e8b580a56fa1f738d7b4e076d6886460ec67a025f86d15cb3f01",
+      "release_date": "2026-12-29"
     }
   }
 }

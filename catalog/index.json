@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-29T11:15:06+00:00",
+ "generated": "2026-12-30T10:55:07+00:00",
  "counts": {
   "author": 134,
-  "mirror": 30,
+  "mirror": 33,
   "pinned": 34
  },
  "failed": [
@@ -2031,11 +2031,11 @@
    "tag": "Addons",
    "file": "movian-hevc.pkg",
    "url": "https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg",
-   "size": 8583408,
-   "sha256": "35f3d553856e77ca773bfafc1b1d976c631ccd789eb03ee829a2eedcb6cece88",
+   "size": 8591920,
+   "sha256": "bb9e7bb1dc56e0169d504301669e81c6b15ac28f48af6f892d22c404f17e1229",
    "title_id": "HTSS00005",
    "content_id": "UP0001-HTSS00005_00-0000000000000000",
-   "published": "2026-12-26",
+   "published": "2026-12-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
    "console_only": false,
@@ -2912,11 +2912,11 @@
    "tag": "Addons",
    "file": "Prism.pkg",
    "url": "https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg",
-   "size": 12825200,
-   "sha256": "5ea456d910a19771b7d7ccac7a637e4745e61a7fc42af2ad0c80038f54d67349",
+   "size": 12950688,
+   "sha256": "f5d5d83c3f18a77375c3a81f9339fb1e7624f477958b1a84e6116c350964c2a9",
    "title_id": "PRSM00001",
    "content_id": "UP0001-PRSM00001_00-0000000000000000",
-   "published": "2026-12-21",
+   "published": "2026-12-29",
    "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
    "prerelease": false,
    "console_only": false,
@@ -3861,6 +3861,29 @@
    ]
   },
   {
+   "id": "retrorsx",
+   "name": "RetroRSX",
+   "category": "Emulators",
+   "version": "3.00",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "RetroArch_CE",
+   "file": "RetroRSX.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroRSX.pkg",
+   "size": 265405376,
+   "sha256": "1455e3e36051de0b31e6e83bae125294ec8676bdc379dbd3eee8d5307cd3c08d",
+   "title_id": "RRSX00001",
+   "content_id": "UP0001-RRSX00001_00-0000000000000001",
+   "published": "2026-12-27",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/RetroArch_CE",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "none",
+   "origins": [
+    "webman:emu100"
+   ]
+  },
+  {
    "id": "revc-ps3",
    "name": "reVC-PS3",
    "category": "Games",
@@ -4306,6 +4329,29 @@
    "origins": [
     "webman:mgr025",
     "brewology:swarm"
+   ]
+  },
+  {
+   "id": "tee-4k-1440p-patcher",
+   "name": "TEE 4K / 1440p Patcher",
+   "category": "Media",
+   "version": "1.20",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "Addons",
+   "file": "TEE-4K-1440p-Patcher.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/Addons/TEE-4K-1440p-Patcher.pkg",
+   "size": 321072,
+   "sha256": "f2891699077603eb9b329afa805f5c0022fb399d850cf98b177b2a252204fb04",
+   "title_id": "TEEH00001",
+   "content_id": "HB0001-TEEH00001_00-TEEHIRES00000001",
+   "published": "2026-12-26",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "none",
+   "origins": [
+    "webman:playerQHD"
    ]
   },
   {
@@ -4874,6 +4920,28 @@
    "origins": [
     "webman:player003",
     "brewology:yo-player"
+   ]
+  },
+  {
+   "id": "zftpd-http-server",
+   "name": "zftpd + http server",
+   "category": "Utilities",
+   "via": "mirror",
+   "repo": "aldostools/Resources",
+   "tag": "Addons",
+   "file": "zftpd-ps3.pkg",
+   "url": "https://github.com/aldostools/Resources/releases/download/Addons/zftpd-ps3.pkg",
+   "size": 947728,
+   "sha256": "d56e0971b255e8b580a56fa1f738d7b4e076d6886460ec67a025f86d15cb3f01",
+   "title_id": "ZFTPD0001",
+   "content_id": "UP0001-ZFTPD0001_00-0000000000000000",
+   "published": "2026-12-29",
+   "notes_url": "https://github.com/aldostools/Resources/releases/tag/Addons",
+   "prerelease": false,
+   "console_only": false,
+   "confidence": "none",
+   "origins": [
+    "webman:mgr019"
    ]
   }
  ]

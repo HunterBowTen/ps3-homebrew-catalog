@@ -407,7 +407,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12825200|2026-12-21T21:15:15Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/Prism.pkg|12950688|2026-12-29T18:03:02Z": {
 "content_id": "UP0001-PRSM00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "Prism Launcher",
@@ -429,6 +429,14 @@
 "sfo_title": "Simple File Manager",
 "app_ver": "01.00",
 "min_fw": "3.40",
+"icon": true
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/TEE-4K-1440p-Patcher.pkg|321072|2026-12-26T15:18:38Z": {
+"content_id": "HB0001-TEEH00001_00-TEEHIRES00000001",
+"debug": true,
+"sfo_title": "TEE 4K/1440p/120Hz Patcher",
+"app_ver": "01.20",
+"min_fw": "4.75",
 "icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/Addons/ezDNS.pkg|435904|2026-10-25T20:23:56Z": {
@@ -455,7 +463,7 @@
 "min_fw": "",
 "icon": false
 },
-"https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg|8583408|2026-12-26T15:04:34Z": {
+"https://github.com/aldostools/Resources/releases/download/Addons/movian-hevc.pkg|8591920|2026-12-29T19:59:27Z": {
 "content_id": "UP0001-HTSS00005_00-0000000000000000",
 "debug": true,
 "sfo_title": "Movian HEVC",
@@ -486,6 +494,14 @@
 "app_ver": "01.21",
 "min_fw": "3.40",
 "icon": true
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/zftpd-ps3.pkg|947728|2026-12-29T12:56:27Z": {
+"content_id": "UP0001-ZFTPD0001_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/aldostools/Resources/releases/download/Launchers/load_wmm.pkg|64688|2024-05-26T03:59:38Z": {
 "content_id": "EP0001-LOADWMMOD_00-0000000000000000",
@@ -558,6 +574,14 @@
 "app_ver": "",
 "min_fw": "",
 "icon": false
+},
+"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroRSX.pkg|265405376|2026-12-27T23:51:25Z": {
+"content_id": "UP0001-RRSX00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "RetroRSX",
+"app_ver": "03.00",
+"min_fw": "",
+"icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pfbneo.pkg|12840000|2026-10-30T22:00:46Z": {
 "content_id": "UP0001-PFBN00001_00-0000000000000000",
