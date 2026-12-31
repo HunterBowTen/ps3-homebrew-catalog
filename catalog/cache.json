@@ -151,11 +151,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/HunterBowTen/retroarch-ps3/releases/download/v0.3.0/retrorsx-0.3.0-full.pkg|265405376|2026-12-27T21:45:11Z": {
+"https://github.com/HunterBowTen/retroarch-ps3/releases/download/v0.4.0/retrorsx-0.4.0-full.pkg|275086976|2026-12-31T07:14:33Z": {
 "content_id": "UP0001-RRSX00001_00-0000000000000001",
 "debug": true,
 "sfo_title": "RetroRSX",
-"app_ver": "03.00",
+"app_ver": "04.00",
 "min_fw": "",
 "icon": true
 },
@@ -999,11 +999,11 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.18/ps3-ezremote-client.pkg|28139040|2026-12-27T05:02:00Z": {
+"https://github.com/cy33hc/ps3-ezremote-client/releases/download/1.19/ps3-ezremote-client.pkg|28250640|2026-12-31T08:09:01Z": {
 "content_id": "UP0001-RMTC00001_00-0000000000000000",
 "debug": true,
 "sfo_title": "ezRemote Client",
-"app_ver": "01.18",
+"app_ver": "01.19",
 "min_fw": "1.80",
 "icon": true
 },
