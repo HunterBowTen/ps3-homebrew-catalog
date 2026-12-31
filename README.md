@@ -17,7 +17,7 @@ Apps that are also on Brewology carry its store data:
 | Field | Meaning |
 | --- | --- |
 | `new_rank` | Position in Brewology's **New this week** (1 is the newest). |
-| `month_rank`, `month_downloads` | Position and count in **Most downloaded this month**. |
+| `month_rank`, `month_downloads` | Position and count in **Most downloaded this month**. An app with `"pin": true` in `sources.json` takes rank 1 and the others move down by one. |
 | `downloads` | Downloads on Brewology, all time. |
 | `store_date` | The release date Brewology shows. |
 | `store_url` | The app's Brewology page. |

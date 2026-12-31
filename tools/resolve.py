@@ -222,6 +222,20 @@ def resolve_one(r, src, icons_dir):
             "stamp": modified, "published": "", "sha256": "", "notes_url": ""}, problem
 
 
+def pin_ranks(data):
+    """Pinned apps take the first month ranks, in catalog order; every other rank moves down by their count.
+
+    PKG Manager orders Homebrew by month_rank, so this puts a pinned app first in every version of the app."""
+    pinned = [e for e in data.values() if e.pop("pin", False)]
+    if not pinned:
+        return
+    for e in data.values():
+        if e.get("month_rank"):
+            e["month_rank"] += len(pinned)
+    for n, e in enumerate(pinned, 1):
+        e["month_rank"] = n
+
+
 def brewology_fields(export, store):
     """Brewology's counts and home page ranks for an app: what PKG Manager needs for its sections."""
     app = export["apps"].get(store) if store else None
@@ -310,6 +324,10 @@ def build(src, r, icons_dir, icon_base_url):
         entry["min_fw"] = meta["min_fw"]
     if console_only(src):
         entry["console_only"] = True            # PKG Manager greys it out in RPCS3
+    if src.get("featured"):
+        entry["featured"] = True                # PKG Manager lists it first in its category, with a label
+    if src.get("pin"):
+        entry["pin"] = True                     # pin_ranks() turns this into the first month_rank
     if meta.get("app_ver"):
         entry["app_ver"] = meta["app_ver"]      # PARAM.SFO APP_VER: what PKG Manager compares with the installed copy
     if facts["sha256"]:
@@ -410,6 +428,7 @@ def main():
         log(f"{detail['via']:<8} {src['id']:<28} {entry.get('version', ''):<16} {entry['size']:>11}{flag}")
 
     one_cover_each(data, args.icons, args.icon_base_url, log)
+    pin_ranks(data)
     data = dict(sorted(data.items(), key=lambda kv: kv[1]["name"].lower()))
     os.makedirs(args.output_dir, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")

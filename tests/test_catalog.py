@@ -256,6 +256,14 @@ class BrewologyExport(unittest.TestCase):
         self.assertEqual(resolve.brewology_fields(export, "pkgi")["month_rank"], 1)
         self.assertEqual(resolve.brewology_fields(export, "pkgi")["month_downloads"], 8458)
 
+    def test_pinned_app_takes_the_first_month_rank(self):
+        data = {"a": {"name": "A", "month_rank": 1}, "b": {"name": "B", "pin": True},
+                "c": {"name": "C"}, "d": {"name": "D", "month_rank": 2}}
+        resolve.pin_ranks(data)
+        self.assertEqual(data["b"], {"name": "B", "month_rank": 1})
+        self.assertEqual((data["a"]["month_rank"], data["d"]["month_rank"]), (2, 3))
+        self.assertNotIn("month_rank", data["c"])
+
     def test_resolve_refuses_unhosted_file(self):
         r = resolve.Resolver({}, brew_export())
         with self.assertRaises(ValueError):
