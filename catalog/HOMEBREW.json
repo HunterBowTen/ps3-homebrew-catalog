@@ -179,7 +179,7 @@
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/apollo-save-tool.png",
       "store_url": "https://store.brewology.com/ps3/apollo-save-tool/",
       "downloads": 705501,
-      "month_rank": 3,
+      "month_rank": 4,
       "month_downloads": 11271,
       "store_date": "2026-10-17"
     },
@@ -506,6 +506,18 @@
       "store_url": "https://store.brewology.com/ps3/cellbandicoot/",
       "downloads": 119,
       "store_date": "2026-12-08"
+    },
+    "https://github.com/aldostools/Resources/releases/download/Addons/CellTV.pkg": {
+      "title_id": "CLTV00001",
+      "content_id": "UP0001-CLTV00001_00-0000000000000000",
+      "region": "ALL",
+      "name": "CellTV",
+      "release": "12-29-2026",
+      "size": 2210112,
+      "homebrew_category": "Media",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "sha256": "51e7c41084b98ec06448887b90b4ce7ff8e87883dcd5fd8b13d0185741949f23",
+      "release_date": "2026-12-29"
     },
     "https://github.com/aldostools/Resources/releases/download/XMB_Randomizers/install_coldboot_sounds.pkg": {
       "title_id": "INSTALLER",
@@ -1042,21 +1054,21 @@
       "downloads": 723,
       "store_date": "2026-11-13"
     },
-    "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.5.0/hometidy_ps3_v1.5.0.pkg": {
+    "https://github.com/orenatobr/hometidy-ps3/releases/download/v1.5.2/hometidy_ps3_v1.5.2.pkg": {
       "title_id": "HTDY00001",
       "content_id": "UP0001-HTDY00001_00-0000000000000000",
       "region": "ALL",
       "name": "HomeTidy",
-      "version": "1.5.0",
-      "release": "12-29-2026",
-      "size": 1554512,
+      "version": "1.5.2",
+      "release": "12-30-2026",
+      "size": 1554416,
       "homebrew_category": "Utilities",
       "description": "Sorts the game list and marks games as completed (CFW with webMAN MOD).",
       "developer": "orenatobr (Renato F Pereira)",
       "metadata_source": "https://github.com/orenatobr/hometidy-ps3",
       "console_only": true,
-      "sha256": "4492afce5f43852c8092844053eefb2a7644184a1ab51021eeaec6c62725eb8b",
-      "release_date": "2026-12-29",
+      "sha256": "f4d6f87cf27ebe6bf8d5d71692a15844b7e22c4ca13328f11ecc95e95ca51be3",
+      "release_date": "2026-12-30",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/brewology/hometidy.png",
       "store_url": "https://store.brewology.com/ps3/hometidy/",
       "downloads": 765,
@@ -1197,7 +1209,7 @@
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/irisman.png",
       "store_url": "https://store.brewology.com/ps3/irisman/",
       "downloads": 2727672,
-      "month_rank": 4,
+      "month_rank": 5,
       "month_downloads": 9693,
       "store_date": "2024-11-29"
     },
@@ -1679,7 +1691,7 @@
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/multiman-mod.png",
       "store_url": "https://store.brewology.com/ps3/multiman/",
       "downloads": 16517561,
-      "month_rank": 1,
+      "month_rank": 2,
       "month_downloads": 43102,
       "store_date": "2024-08-04"
     },
@@ -1964,22 +1976,22 @@
       "store_url": "https://store.brewology.com/ps3/orbital/",
       "store_date": "2026-10-17"
     },
-    "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.3/outrunners-v1.3.pkg": {
+    "https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.4/outrunners-v1.4.pkg": {
       "title_id": "OUTR00001",
       "content_id": "UP0001-OUTR00001_00-0000000000000001",
       "region": "ALL",
       "name": "OutRunners",
-      "version": "1.3",
-      "release": "12-27-2026",
-      "size": 681792,
+      "version": "1.4",
+      "release": "12-30-2026",
+      "size": 694464,
       "homebrew_category": "Games",
       "description": "native port Outrunners for PS3",
       "developer": "fendimaharsi0-sketch",
       "metadata_source": "https://github.com/fendimaharsi0-sketch/outrunners-ps3",
       "min_fw": "1.80",
       "app_ver": "01.00",
-      "sha256": "31a20d007e928bb4d4c0f58d322e7383578b6cd73fbf716443fa572cbe761cf6",
-      "release_date": "2026-12-27",
+      "sha256": "a154a878dbc3d6e3efed062420f5a2d78b6585f8f97448c7c91f92510966db31",
+      "release_date": "2026-12-30",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/outrunners.png",
       "store_url": "https://store.brewology.com/ps3/outrunners-ps3/",
       "store_date": "2026-12-06"
@@ -2961,20 +2973,24 @@
       "release_date": "2026-11-01",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retroplay-1.png"
     },
-    "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroRSX.pkg": {
+    "https://github.com/HunterBowTen/retroarch-ps3/releases/download/v0.3.0/retrorsx-0.3.0-full.pkg": {
       "title_id": "RRSX00001",
       "content_id": "UP0001-RRSX00001_00-0000000000000001",
       "region": "ALL",
       "name": "RetroRSX",
-      "version": "3.00",
+      "version": "0.3.0",
       "release": "12-27-2026",
       "size": 265405376,
       "homebrew_category": "Emulators",
-      "metadata_source": "https://github.com/aldostools/Resources",
+      "description": "RetroArch for the PS3 with 46 cores: PlayStation 1, DOS, arcade and classic consoles, played with the PS3 controller.",
+      "developer": "HunterBowTen (Andrii Kravchynskyi)",
+      "metadata_source": "https://github.com/HunterBowTen/retroarch-ps3",
+      "featured": true,
       "app_ver": "03.00",
       "sha256": "1455e3e36051de0b31e6e83bae125294ec8676bdc379dbd3eee8d5307cd3c08d",
       "release_date": "2026-12-27",
-      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retrorsx.png"
+      "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/retrorsx.png",
+      "month_rank": 1
     },
     "https://github.com/stingziz0u/reVC-PS3/releases/download/v1.7.4ALPHA/revc-ps3-1.7.4-alpha.pkg": {
       "title_id": "REVCPS300",
@@ -3583,6 +3599,18 @@
       "app_ver": "01.00",
       "release_date": "2024-06-01"
     },
+    "https://github.com/aldostools/Resources/releases/download/Addons/ps3-usbformat.pkg": {
+      "title_id": "USBFMT001",
+      "content_id": "UP0001-USBFMT001_00-0000000000000000",
+      "region": "ALL",
+      "name": "USB Format Tool",
+      "release": "12-29-2026",
+      "size": 911024,
+      "homebrew_category": "Utilities",
+      "metadata_source": "https://github.com/aldostools/Resources",
+      "sha256": "be0dcbe89c9da2eb3a48a40a5b4fb4319a9d87be98a17b1d45dde9179200a1d1",
+      "release_date": "2026-12-29"
+    },
     "https://github.com/theheroGAC/VICE4PS3/releases/download/1.00/VICE4PS3.pkg": {
       "title_id": "VICEP3001",
       "content_id": "UP0001-VICEP3001_00-0000000000000000",
@@ -3682,7 +3710,7 @@
       "name": "webMAN MOD",
       "version": "1.47.50",
       "release": "10-10-2026",
-      "size": 15236192,
+      "size": 15238544,
       "homebrew_category": "Utilities",
       "description": "Background plugin for CFW and HEN: web control panel, FTP server, game mounting from HDD, USB and network, fan control and XMB integration.",
       "developer": "aldostools (Aldo Vargas)",
@@ -3690,12 +3718,12 @@
       "min_fw": "3.40",
       "console_only": true,
       "app_ver": "01.00",
-      "sha256": "fa6ecc561bebd666555828fabcab4c6443790c57ef69b0c970a60c2ce787b995",
+      "sha256": "83df8f05f7204d58a5491bd083c718fc113e0ebfcb73f394de0415fcb220593e",
       "release_date": "2026-10-10",
       "cover_url": "https://raw.githubusercontent.com/HunterBowTen/ps3-homebrew-catalog/main/catalog/icons/webman-mod.png",
       "store_url": "https://store.brewology.com/ps3/webman-mod/",
       "downloads": 5689242,
-      "month_rank": 2,
+      "month_rank": 3,
       "month_downloads": 36099,
       "store_date": "2026-12-10"
     },
@@ -3790,12 +3818,12 @@
       "content_id": "UP0001-ZFTPD0001_00-0000000000000000",
       "region": "ALL",
       "name": "zftpd + http server",
-      "release": "12-29-2026",
+      "release": "12-30-2026",
       "size": 947728,
       "homebrew_category": "Utilities",
       "metadata_source": "https://github.com/aldostools/Resources",
-      "sha256": "d56e0971b255e8b580a56fa1f738d7b4e076d6886460ec67a025f86d15cb3f01",
-      "release_date": "2026-12-29"
+      "sha256": "a2fd9b93b369176297420d4a2f9ffe90825018764039a8527453244ccff810f0",
+      "release_date": "2026-12-30"
     }
   }
 }

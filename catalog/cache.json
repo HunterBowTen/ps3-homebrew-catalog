@@ -151,6 +151,14 @@
 "min_fw": "3.40",
 "icon": true
 },
+"https://github.com/HunterBowTen/retroarch-ps3/releases/download/v0.3.0/retrorsx-0.3.0-full.pkg|265405376|2026-12-27T21:45:11Z": {
+"content_id": "UP0001-RRSX00001_00-0000000000000001",
+"debug": true,
+"sfo_title": "RetroRSX",
+"app_ver": "03.00",
+"min_fw": "",
+"icon": true
+},
 "https://github.com/Joonie86/Rebug-Toolbox/releases/download/2.03.06/REBUG_TOOLBOX_02.03.06.MULTI.16.pkg.946.v02.03.06_brewology_com.pkg|1137712|2021-07-04T02:11:17Z": {
 "content_id": "UP0001-RBGTLBOX2_00-0000000000000000",
 "debug": true,
@@ -367,6 +375,14 @@
 "min_fw": "1.80",
 "icon": true
 },
+"https://github.com/aldostools/Resources/releases/download/Addons/CellTV.pkg|2210112|2026-12-29T15:10:46Z": {
+"content_id": "UP0001-CLTV00001_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
+},
 "https://github.com/aldostools/Resources/releases/download/Addons/DeepPlay.pkg|30445952|2026-12-09T15:27:42Z": {
 "content_id": "HB0001-DEEPPLAY1_00-DEEPPLAYHB000001",
 "debug": true,
@@ -487,6 +503,14 @@
 "min_fw": "3.40",
 "icon": true
 },
+"https://github.com/aldostools/Resources/releases/download/Addons/ps3-usbformat.pkg|911024|2026-12-29T13:46:54Z": {
+"content_id": "UP0001-USBFMT001_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
+},
 "https://github.com/aldostools/Resources/releases/download/Addons/spookyflow.pkg|1489904|2026-11-19T00:35:35Z": {
 "content_id": "UP0001-SPKF00001_00-0000000000000000",
 "debug": true,
@@ -496,6 +520,14 @@
 "icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/Addons/zftpd-ps3.pkg|947728|2026-12-29T12:56:27Z": {
+"content_id": "UP0001-ZFTPD0001_00-0000000000000000",
+"debug": false,
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
+},
+"https://github.com/aldostools/Resources/releases/download/Addons/zftpd-ps3.pkg|947728|2026-12-30T12:25:00Z": {
 "content_id": "UP0001-ZFTPD0001_00-0000000000000000",
 "debug": false,
 "sfo_title": "",
@@ -574,14 +606,6 @@
 "app_ver": "",
 "min_fw": "",
 "icon": false
-},
-"https://github.com/aldostools/Resources/releases/download/RetroArch_CE/RetroRSX.pkg|265405376|2026-12-27T23:51:25Z": {
-"content_id": "UP0001-RRSX00001_00-0000000000000001",
-"debug": true,
-"sfo_title": "RetroRSX",
-"app_ver": "03.00",
-"min_fw": "",
-"icon": true
 },
 "https://github.com/aldostools/Resources/releases/download/RetroArch_CE/pfbneo.pkg|12840000|2026-10-30T22:00:46Z": {
 "content_id": "UP0001-PFBN00001_00-0000000000000000",
@@ -895,7 +919,7 @@
 "min_fw": "",
 "icon": true
 },
-"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15236192|2026-12-29T03:27:46Z": {
+"https://github.com/aldostools/webMAN-MOD/releases/download/1.47.50/webMAN_MOD_1.47.50_Installer.pkg|15238544|2026-12-30T15:57:04Z": {
 "content_id": "EP0001-UPDWEBMOD_00-0000000000000000",
 "debug": true,
 "sfo_title": "webMAN MOD 1.47",
@@ -1055,7 +1079,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.3/outrunners-v1.3.pkg|681792|2026-12-27T16:07:53Z": {
+"https://github.com/fendimaharsi0-sketch/outrunners-ps3/releases/download/v1.4/outrunners-v1.4.pkg|694464|2026-12-30T06:44:06Z": {
 "content_id": "UP0001-OUTR00001_00-0000000000000001",
 "debug": true,
 "sfo_title": "OutRunners PS3",
@@ -1215,7 +1239,7 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.5.0/hometidy_ps3_v1.5.0.pkg|1554512|2026-12-29T08:09:38Z": {
+"https://github.com/orenatobr/hometidy-ps3/releases/download/v1.5.2/hometidy_ps3_v1.5.2.pkg|1554416|2026-12-30T12:13:41Z": {
 "content_id": "UP0001-HTDY00001_00-0000000000000000",
 "debug": false,
 "sfo_title": "",
