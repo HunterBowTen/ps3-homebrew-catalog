@@ -23,11 +23,11 @@
 "min_fw": "3.40",
 "icon": true
 },
-"https://github.com/Buyukcaglar/NFS3/releases/download/v1.3.9/NFS3-v1.3.9-PS3-NFS300001-nodata.pkg|3924864|2026-12-25T17:05:59Z": {
+"https://github.com/Buyukcaglar/NFS3/releases/download/v1.4.1/NFS3-v1.4.1-PS3-NFS300001-nodata.pkg|3927552|2027-01-01T06:46:32Z": {
 "content_id": "UP0001-NFS300001_00-NFS3PS3NATIVE001",
 "debug": true,
 "sfo_title": "Need for Speed III: Hot Pursuit",
-"app_ver": "01.39",
+"app_ver": "01.41",
 "min_fw": "3.55",
 "icon": true
 },
@@ -111,13 +111,13 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/Gabarsolon/ps3-240p/releases/download/v1.6.1/CRT-Toolset-1.6.1.pkg|379136|2026-11-21T17:51:31Z": {
+"https://github.com/Gabarsolon/ps3-240p/releases/download/v1.7.0/CRT-Toolset-1.7.0.pkg|458000|2026-12-31T14:29:56Z": {
 "content_id": "UP0001-PS240P001_00-PS3240PSWITCH001",
 "debug": false,
-"sfo_title": "CRT Toolset",
-"app_ver": "01.82",
-"min_fw": "1.80",
-"icon": true
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/Gadega/Nebulega/releases/download/v0.2.0-alpha/Nebulega.pkg|9871088|2026-11-28T21:46:12Z": {
 "content_id": "UP0001-SMGP00001_00-0000000000000000",
@@ -1255,13 +1255,13 @@
 "min_fw": "1.80",
 "icon": true
 },
-"https://github.com/orenatobr/ps2-netemu-v2/releases/download/v2.16/ps2_netemu_v2.16.pkg|2883488|2026-11-24T07:18:47Z": {
+"https://github.com/orenatobr/ps2-netemu-v2/releases/download/v2.18/ps2_netemu_v2.18.pkg|2883824|2027-01-01T10:36:58Z": {
 "content_id": "UP0001-PS2NMPTCH_00-0000000000000000",
 "debug": false,
-"sfo_title": "PS2 Emulator Patch",
-"app_ver": "02.16",
-"min_fw": "1.80",
-"icon": true
+"sfo_title": "",
+"app_ver": "",
+"min_fw": "",
+"icon": false
 },
 "https://github.com/patnog/crtube/releases/download/v2.4.3/crtube.pkg|1606736|2026-11-21T19:56:42Z": {
 "content_id": "UP0001-CRTUBE001_00-0000000000000000",
